@@ -1,0 +1,19 @@
+void main()
+{
+ object oPC=GetPCSpeaker();
+ int nQuest=GetLocalInt(GetModule(),"HARPERSPY");
+
+ if (nQuest < 1)
+  {
+   SendMessageToPC(oPC,"You have discovered evidence of a potential traitor among the Harpers.");
+  }
+
+ else
+  {
+   SendMessageToPC(oPC,"You have discovered further evidence of a potential traitor among the Harpers.");
+  }
+
+ SetLocalInt(GetModule(),"HARPERSPY",2);
+ GiveXPToCreature(oPC,150);
+ SetLocalInt(OBJECT_SELF,"PCTALK",1);
+}

@@ -1,0 +1,20 @@
+//Difficult UMD Check
+int StartingConditional()
+{
+ object oPC=GetPCSpeaker();
+
+ if (!GetHasSkill(SKILL_USE_MAGIC_DEVICE,oPC))
+  return FALSE;
+
+ int nBonus=GetSkillRank(SKILL_USE_MAGIC_DEVICE,oPC);
+ int nLevel=GetHitDice(oPC);
+ float fAdjust=IntToFloat(nLevel)/4.5;
+ int nAdjust=FloatToInt(fAdjust)+1;
+
+ int nDC=(nAdjust+nLevel+17);
+
+ if ((d20()+nBonus) >= nDC)
+  return TRUE;
+
+ return FALSE;
+}

@@ -1,0 +1,42 @@
+#include "prc_class_const"
+
+void main()
+{
+ object oPC=GetEnteringObject();
+ 
+	int nMage = GetLevelByClass(CLASS_TYPE_WIZARD, oPC)
+				+GetLevelByClass(CLASS_TYPE_PALEMASTER, oPC)
+				+GetLevelByClass(CLASS_TYPE_BARD, oPC)
+				+GetLevelByClass(CLASS_TYPE_SORCERER, oPC)	 
+				+GetLevelByClass(CLASS_TYPE_BEGUILER, oPC)
+				+GetLevelByClass(CLASS_TYPE_DREAD_NECROMANCER, oPC)
+				+GetLevelByClass(CLASS_TYPE_DUSKBLADE, oPC)
+				+GetLevelByClass(CLASS_TYPE_HEXBLADE, oPC)
+				+GetLevelByClass(CLASS_TYPE_WARMAGE, oPC)
+				+GetLevelByClass(CLASS_TYPE_WARLOCK, oPC)
+				+GetLevelByClass(CLASS_TYPE_DRAGONFIRE_ADEPT, oPC)
+				+GetLevelByClass(CLASS_TYPE_SHADOWCASTER, oPC);
+				
+ int nDone=GetLocalInt(GetArea(OBJECT_SELF),"ARCSPAWN");
+ location lSpawn=GetLocation(GetNearestObjectByTag("wp_arcspwn001"));
+ string sTag=GetLocalString(OBJECT_SELF,"MYSPAWN");
+ string sContainer;
+ object oChest;
+ effect eVis=EffectVisualEffect(VFX_DUR_GLOW_LIGHT_GREEN);
+
+ if (sTag=="pl_arctreas001")
+  sContainer="bookcase.";
+
+ else
+  sContainer="chest.";
+
+ if (GetIsPC(oPC) && nDone==FALSE && nMage >= 1)
+  {
+   object oChest=CreateObject(OBJECT_TYPE_PLACEABLE,sTag,lSpawn);
+   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eVis,oChest,10.0f);
+   DelayCommand(0.3,AssignCommand(oChest,SpeakString("A magical "+sContainer+"!")));
+   GiveXPToCreature(oPC,30+d6());
+   AssignCommand(oPC,SpeakString("Your familiarity with the arcane enables you to perceive a magically concealed "+sContainer));
+   SetLocalInt(GetArea(OBJECT_SELF),"ARCSPAWN",TRUE);
+  }
+}

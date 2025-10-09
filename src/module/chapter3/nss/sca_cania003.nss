@@ -1,0 +1,10 @@
+void main()
+{
+ object oPC=GetPCSpeaker();
+ int nLevel=GetHitDice(oPC);
+ int nXP=GetJournalQuestExperience("j_cania");
+ int nReward=(nXP*15)/nLevel;
+
+ GiveXPToCreature(oPC,nReward);
+ SetLocalInt(OBJECT_SELF,"PCTALK",3);
+}

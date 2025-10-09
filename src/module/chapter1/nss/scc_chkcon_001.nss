@@ -1,0 +1,18 @@
+//Concentration Check
+int StartingConditional()
+{
+ object oPC=GetPCSpeaker();
+ int nBonus=GetSkillRank(SKILL_CONCENTRATION,oPC);
+ int nLevel=GetHitDice(oPC);
+ float fAdjustA=IntToFloat(nLevel)/2.0;
+ float fAdjustB=IntToFloat(nLevel)/4.5;
+ int nAdjustA=FloatToInt(fAdjustA);
+ int nAdjustB=FloatToInt(fAdjustB)+1;
+
+ int nDC=(nAdjustA+nAdjustB+18);
+
+ if ((d20()+nBonus) >= nDC)
+  return TRUE;
+
+ return FALSE;
+}

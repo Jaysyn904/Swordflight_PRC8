@@ -1,0 +1,1 @@
+nasher unpack chapter3 --verbose -d

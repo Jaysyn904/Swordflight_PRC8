@@ -1,0 +1,1 @@
+nasher pack chapter3 --verbose

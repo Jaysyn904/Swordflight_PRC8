@@ -1,0 +1,53 @@
+void main()
+{
+ object oPC=GetFirstPC();
+ object oFoeA=GetObjectByTag("drow101");
+ object oFoeB=GetObjectByTag("drow102");
+ object oFoeC=GetObjectByTag("drow103");
+ object oFoeD=GetObjectByTag("drow104");
+ object oFoeE=GetObjectByTag("drow105");
+ object oFoeF=GetObjectByTag("drow106");
+ object oFoeG=GetObjectByTag("drow107");
+ object oFoeH=GetObjectByTag("drow108");
+ object oFoeI=GetObjectByTag("drow109");
+ object oFoeJ=GetObjectByTag("drow110");
+ object oMove=GetObjectByTag("wp_rnddarkE004");
+ object oArea=GetObjectByTag("ar_rndcave004");
+
+ SetLocalInt(OBJECT_SELF,"PCTALK",1);
+ GiveXPToCreature(oPC,1500);
+ GiveGoldToCreature(oPC,10000);
+ SetLocalInt(oArea,"DEATHCOUNT",10);
+
+ SetPlotFlag(oFoeA,TRUE);
+ SetPlotFlag(oFoeB,TRUE);
+ SetPlotFlag(oFoeC,TRUE);
+ SetPlotFlag(oFoeD,TRUE);
+ SetPlotFlag(oFoeE,TRUE);
+ SetPlotFlag(oFoeF,TRUE);
+ SetPlotFlag(oFoeG,TRUE);
+ SetPlotFlag(oFoeI,TRUE);
+ SetPlotFlag(oFoeJ,TRUE);
+
+ AssignCommand(oFoeA,ActionMoveToObject(oMove,TRUE));
+ AssignCommand(oFoeB,ActionMoveToObject(oMove,TRUE));
+ AssignCommand(oFoeC,ActionMoveToObject(oMove,TRUE));
+ AssignCommand(oFoeD,ActionMoveToObject(oMove,TRUE));
+ AssignCommand(oFoeE,ActionMoveToObject(oMove,TRUE));
+ AssignCommand(oFoeF,ActionMoveToObject(oMove,TRUE));
+ AssignCommand(oFoeG,ActionMoveToObject(oMove,TRUE));
+ AssignCommand(oFoeH,ActionMoveToObject(oMove,TRUE));
+ AssignCommand(oFoeI,ActionMoveToObject(oMove,TRUE));
+ AssignCommand(oFoeJ,ActionMoveToObject(oMove,TRUE));
+
+ DestroyObject(oFoeA,4.5);
+ DestroyObject(oFoeB,4.5);
+ DestroyObject(oFoeC,4.5);
+ DestroyObject(oFoeD,4.5);
+ DestroyObject(oFoeE,4.5);
+ DestroyObject(oFoeF,4.5);
+ DestroyObject(oFoeG,4.5);
+ DestroyObject(oFoeH,4.5);
+ DestroyObject(oFoeI,4.5);
+ DestroyObject(oFoeJ,4.5);
+}

@@ -1,0 +1,10 @@
+int StartingConditional()
+{
+ object oArea=GetObjectByTag("ar_warquest003");
+ int nCount=GetLocalInt(oArea,"KEGCOUNT");
+
+ if (nCount==3)
+  return TRUE;
+
+ return FALSE;
+}

@@ -1,0 +1,46 @@
+//Drunkeness Script (Wine)
+
+#include "x2_inc_switches"
+#include "s_library001"
+
+void main()
+{
+ int nEvent =GetUserDefinedItemEventNumber();
+ object oPC;
+ object oItem;
+
+ if (nEvent ==  X2_ITEM_EVENT_ACTIVATE)
+ {
+  oPC   = GetItemActivator();
+  oItem = GetItemActivated();
+  float fAlc=GetLocalFloat(GetModule(),"ALCOHOL")+4.0;
+  float fCon=IntToFloat(GetAbilityScore(oPC,ABILITY_CONSTITUTION));
+  int nDC=FloatToInt(fAlc);
+
+  AssignCommand(oPC,ActionSpeakString("*Ah...A fine vintage."));
+  //AssignCommand(oPC,ActionPlayAnimation(ANIMATION_FIREFORGET_DRINK));
+
+  if (fAlc > fCon)
+  {
+   int nSave=FortitudeSave(oPC,nDC,SAVING_THROW_TYPE_POISON);
+
+   switch (nSave)
+    {
+     case 0:
+     Intoxicate(oPC);
+     break;
+
+     case 1:
+     FloatingTextStringOnCreature("You hold your liqour well.",oPC);
+     GiveXPToCreature(oPC,2);
+     break;
+
+     case 2:
+     FloatingTextStringOnCreature("Your immunity to poison helps you hold your liquor.",oPC);
+     break;
+    }
+  }
+
+  SetLocalFloat(GetModule(),"ALCOHOL",fAlc);
+ }
+}

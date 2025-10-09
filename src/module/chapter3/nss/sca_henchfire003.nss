@@ -1,0 +1,18 @@
+//Fire henchman
+#include "x0_i0_henchman"
+
+void main()
+{
+ object oPC=GetPCSpeaker();
+ int nScale=GetModuleXPScale()-2;
+ string sTag=GetTag(OBJECT_SELF);
+ object oMod=GetModule();
+ object oJalk=GetObjectByTag("jalkesi001");
+
+ SetLocalInt(oJalk,"X2_HENCH_STEALTH_MODE",0);
+ AssignCommand(oJalk,ClearAllActions());
+ FireHenchman(oPC,oJalk);
+ SetPlotFlag(oJalk,TRUE);
+ SetModuleXPScale(nScale);
+ SendMessageToPC(oPC,"XP Scale Adjusted for Removed Henchman");
+}

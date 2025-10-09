@@ -1,0 +1,22 @@
+void main()
+{
+ object oLich=GetObjectByTag("alhoon001");
+ object oArea=GetObjectByTag("ar_nrcave005");
+ int nLocate=GetLocalInt(oArea,"INFIELD002");
+ effect eVis=EffectVisualEffect(VFX_FNF_SUMMON_MONSTER_3);
+ location lJump=GetLocation(GetObjectByTag("wp_alhoon001"));
+ int nDone=GetLocalInt(OBJECT_SELF,"JUMPDONE");
+
+ if (nDone==TRUE)
+  return;
+
+ if (nLocate < 1)
+  return;
+
+ if (!GetIsDead(oLich))
+  {
+   AssignCommand(oLich,JumpToLocation(lJump));
+   ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eVis,lJump);
+   SetLocalInt(OBJECT_SELF,"JUMPDONE",TRUE);
+  }
+}

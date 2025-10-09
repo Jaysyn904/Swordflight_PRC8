@@ -1,0 +1,22 @@
+#include "x2_inc_itemprop"
+
+void main()
+{
+ object oPC=GetPCSpeaker();
+ object oRing=GetItemPossessedBy(oPC,"arcring001");
+ effect eEnhance=EffectVisualEffect(VFX_FNF_ELECTRIC_EXPLOSION);
+ location lSelf=GetLocation(OBJECT_SELF);
+
+ if (!GetIsObjectValid(oRing))
+  {
+   SpeakString("You must have the ring in your possession.");
+   ActionPauseConversation();
+  }
+
+ else
+  {
+   IPSafeAddItemProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_CON,3));
+   ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eEnhance,lSelf);
+   GiveXPToCreature(oPC,75);
+  }
+}

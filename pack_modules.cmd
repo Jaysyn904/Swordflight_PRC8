@@ -1,0 +1,1 @@
+nasher pack modules --verbose -d
