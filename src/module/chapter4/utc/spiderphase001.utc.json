@@ -10,11 +10,11 @@
   },
   "Cha": {
     "type": "byte",
-    "value": 20
+    "value": 16
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 28.0
+    "value": 26.0
   },
   "ClassList": {
     "type": "list",
@@ -27,7 +27,7 @@
         },
         "ClassLevel": {
           "type": "short",
-          "value": 10
+          "value": 8
         }
       },
       {
@@ -57,11 +57,11 @@
   },
   "CRAdjust": {
     "type": "int",
-    "value": 4
+    "value": 3
   },
   "CurrentHitPoints": {
     "type": "short",
-    "value": 196
+    "value": 188
   },
   "DecayTime": {
     "type": "dword",
@@ -79,7 +79,7 @@
   },
   "Dex": {
     "type": "byte",
-    "value": 34
+    "value": 32
   },
   "Disarmable": {
     "type": "byte",
@@ -120,7 +120,7 @@
   },
   "FactionID": {
     "type": "word",
-    "value": 11
+    "value": 1
   },
   "FeatList": {
     "type": "list",
@@ -253,7 +253,7 @@
   },
   "HitPoints": {
     "type": "short",
-    "value": 196
+    "value": 188
   },
   "Int": {
     "type": "byte",
@@ -271,6 +271,30 @@
     "type": "byte",
     "value": 0
   },
+  "ItemList": {
+    "type": "list",
+    "value": [
+      {
+        "__struct_id": 0,
+        "Dropable": {
+          "type": "byte",
+          "value": 1
+        },
+        "InventoryRes": {
+          "type": "resref",
+          "value": "x2_it_poison031"
+        },
+        "Repos_PosX": {
+          "type": "word",
+          "value": 0
+        },
+        "Repos_Posy": {
+          "type": "word",
+          "value": 0
+        }
+      }
+    ]
+  },
   "LastName": {
     "type": "cexolocstring",
     "value": {}
@@ -285,7 +309,7 @@
   },
   "MaxHitPoints": {
     "type": "short",
-    "value": 256
+    "value": 244
   },
   "NaturalAC": {
     "type": "byte",
@@ -403,7 +427,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 20
+          "value": 18
         }
       },
       {
@@ -424,7 +448,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 20
+          "value": 10
         }
       },
       {
@@ -474,6 +498,34 @@
         "Rank": {
           "type": "byte",
           "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 10
         }
       },
       {
@@ -502,34 +554,6 @@
         "Rank": {
           "type": "byte",
           "value": 15
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 0
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 0
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 0
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 20
         }
       },
       {
@@ -618,21 +642,6 @@
         "Spell": {
           "type": "word",
           "value": 121
-        },
-        "SpellCasterLevel": {
-          "type": "byte",
-          "value": 15
-        },
-        "SpellFlags": {
-          "type": "byte",
-          "value": 1
-        }
-      },
-      {
-        "__struct_id": 4,
-        "Spell": {
-          "type": "word",
-          "value": 107
         },
         "SpellCasterLevel": {
           "type": "byte",

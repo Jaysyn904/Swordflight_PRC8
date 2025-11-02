@@ -4,7 +4,7 @@ void main()
 {
  object oPC=GetPCSpeaker();
  object oSelf=OBJECT_SELF;
- int nScale=GetModuleXPScale()-1;
+ int nScale=GetModuleXPScale()-2;
 
  ClearAllActions();
  FireHenchman(oPC);

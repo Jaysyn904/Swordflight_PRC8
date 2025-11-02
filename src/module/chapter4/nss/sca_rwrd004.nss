@@ -1,8 +1,9 @@
 void main()
 {
  object oPC=GetPCSpeaker();
- int nGold=3800+d100();
+ int nReward=GetLocalInt(OBJECT_SELF,"MYXP");
+ string sMessage=GetLocalString(OBJECT_SELF,"MYMESSAGE");
 
- GiveXPToCreature(oPC,80);
- GiveGoldToCreature(oPC,nGold);
+ SendMessageToPC(oPC,sMessage);
+ GiveXPToCreature(oPC,nReward);
 }

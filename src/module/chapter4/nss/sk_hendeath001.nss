@@ -31,7 +31,7 @@ void main()
  object oPC=GetFirstPC();
  float fTime;
  int nRnd=d3();
- int nScale=GetModuleXPScale()-1;
+ int nScale=GetModuleXPScale()-2;
 
  //Debug: Make sure this stuff doesn't happen if Henchman killed before joining
  if (!GetPlayerHasHired(oPC,OBJECT_SELF))

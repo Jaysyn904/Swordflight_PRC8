@@ -91,7 +91,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "A glowing portal stands before you, ready to transport you somewhere else. Looking through it, it appears it will take you to a forested area on the surface."
+            "0": "A glowing portal stands before you. From what you were told, you would expect the portal to your ultimate destination to be further in, but perhaps it still leads somewhere interesting."
           }
         }
       },
@@ -128,11 +128,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 3
+                "value": 1
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
@@ -143,11 +147,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 2
+                "value": 0
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             }
           ]
@@ -167,7 +175,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "This portal will take you back to the surface, in the Wood of Sharp Teeth."
+            "0": "This portal only takes you to the other side of this same room. Given how useless this is, you suspect it can be configured to take one other places, but no means of doing so is apparent."
           }
         }
       }
@@ -175,7 +183,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 53
+    "value": 75
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -221,7 +229,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Stay here."
+            "0": "Stay here for now."
           }
         }
       },
@@ -253,93 +261,11 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_jump003"
+          "value": "sca_jump004"
         },
         "Sound": {
           "type": "resref",
-          "value": "as_mg_telepout1"
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Enter the portal."
-          }
-        }
-      },
-      {
-        "__struct_id": 2,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Stay here."
-          }
-        }
-      },
-      {
-        "__struct_id": 3,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_jump001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": "as_mg_telepout1"
+          "value": "as_mg_telepin1"
         },
         "Text": {
           "type": "cexolocstring",

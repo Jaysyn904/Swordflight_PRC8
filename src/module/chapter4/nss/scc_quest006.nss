@@ -1,8 +1,10 @@
 int StartingConditional()
 {
- int nDragon=GetLocalInt(GetModule(),"DRAGONQUEST");
+ object oMod=GetModule();
+ float fQuest=GetLocalFloat(oMod,"MAINQUEST");
+ int nDone=GetLocalInt(OBJECT_SELF,"PCTALK");
 
- if (nDragon==5)
+ if (fQuest==2.3 && nDone < 2)
   return TRUE;
 
  return FALSE;

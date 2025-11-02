@@ -1,15 +1,15 @@
+#include "s_library001"
 void main()
 {
- object oWolf=GetObjectByTag("werewolf101");
- int nFollow=GetLocalInt(oWolf,"FOLLOW");
- object oJump=GetObjectByTag("wp_drdquest006");
+ object oPC=GetClickingObject();
+ string sTag=GetTag(OBJECT_SELF);
+ string sDest="wp_"+sTag;
+ object oDest=GetObjectByTag(sDest);
+ location lDest=GetLocation(oDest);
+ object oDoorOther=GetNearestObject(OBJECT_TYPE_DOOR,oDest);
 
- if (nFollow > 0 && !GetIsDead(oWolf))
-  {
-   SetLocalInt(oWolf,"FOLLOW",0);
-   AssignCommand(oWolf,ClearAllActions());
-   AssignCommand(oWolf,JumpToObject(oJump));
-  }
+ FullJump(oPC,lDest);
 
- ExecuteScript("nw_g0_transition",OBJECT_SELF);
+ if (!GetIsOpen(oDoorOther))
+  AssignCommand(oDoorOther,ActionOpenDoor(oDoorOther));
 }

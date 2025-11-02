@@ -4,15 +4,8 @@
 
 int StartingConditional()
 {
- 	object oPC = GetPCSpeaker();
-	
-	int iAsn = (GetLevelByClass(CLASS_TYPE_ASSASSIN,oPC)
-				+GetLevelByClass(CLASS_TYPE_GHOST_FACED_KILLER,oPC)
-				+GetLevelByClass(CLASS_TYPE_NINJA_SPY,oPC));
-				
-				
-	if (iAsn >= 1)
-		return TRUE;
+ if (GetLevelByClass(CLASS_TYPE_ASSASSIN,GetPCSpeaker()) >= 1)
+  return TRUE;
 
 	return FALSE;
 }

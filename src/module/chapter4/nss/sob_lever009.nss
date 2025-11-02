@@ -1,55 +1,43 @@
 void main()
 {
  object oPC=GetLastUsedBy();
- object oArea=GetArea(OBJECT_SELF);
- string sDoor=GetLocalString(OBJECT_SELF,"MYDOOR");
- object oDoor=GetNearestObjectByTag(sDoor);
- //int nDist=GetLocalInt(OBJECT_SELF,"DISTANT");
- float fDist=GetDistanceBetween(OBJECT_SELF,oDoor);
- int nActive=GetLocalInt(OBJECT_SELF,"ACTIVE");
+ object oDoor=GetNearestObjectByTag("dr_aboleth018");
+ object oStatueA=GetNearestObjectByTag("pl_statuepuzzle301");
+ object oStatueB=GetNearestObjectByTag("pl_statuepuzzle302");
+ object oStatueC=GetNearestObjectByTag("pl_statuepuzzle303");
+ object oStatueD=GetNearestObjectByTag("pl_statuepuzzle304");
+ int nStateA=GetLocalInt(oStatueA,"PUZZLESTATE");
+ int nStateB=GetLocalInt(oStatueB,"PUZZLESTATE");
+ int nStateC=GetLocalInt(oStatueC,"PUZZLESTATE");
+ int nStateD=GetLocalInt(oStatueD,"PUZZLESTATE");
+ int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
  effect eDamage=EffectDamage(d6(3)+12,DAMAGE_TYPE_MAGICAL);
  effect eHit=EffectVisualEffect(VFX_IMP_MAGBLUE);
- int nCount=GetLocalInt(oArea,"REWARDCOUNT")+1;
- int nXP=175-(25*nCount);
+ effect eUnlock=EffectVisualEffect(VFX_IMP_KNOCK);
 
  ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
 
- if (nActive==FALSE)
+ if (nDone==TRUE)
   {
-   ApplyEffectToObject(DURATION_TYPE_INSTANT,eDamage,oPC);
-   ApplyEffectToObject(DURATION_TYPE_INSTANT,eHit,oPC);
-   PlayVoiceChat(VOICE_CHAT_PAIN2,oPC);
-   SpeakString("This lever blasts you with magical force when you attempt to operate it.");
+   SpeakString("The door has been unlocked. There is no need to do anything more with this lever.");
   }
 
- else if (GetLocked(oDoor)==TRUE)
+ else if (nStateA==1 && nStateB==1 && nStateC==1 && nStateD==1 && nDone==FALSE)
   {
    SetLocked(oDoor,FALSE);
-   AssignCommand(oDoor,ActionOpenDoor(oDoor));
-
-   if (fDist > 15.0)
-    SpeakString("As you operate the lever, you hear in the distance the sound of a door opening somewhere.");
-
-   else
-    SpeakString("The lever unlocks and opens the door before you.");
-
-   if (nCount < 6)
-    {
-     GiveXPToCreature(oPC,nXP);
-     SetLocalInt(oArea,"REWARDCOUNT",nCount);
-    }
+   DelayCommand(0.5,PlaySound("gui_picklockopen"));
+   DelayCommand(0.5,ApplyEffectToObject(DURATION_TYPE_INSTANT,eUnlock,oDoor));
+   SpeakString("You have unlocked this door!");
+   GiveXPToCreature(oPC,300);
+   SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
   }
 
  else
   {
-   AssignCommand(oDoor,ActionCloseDoor(oDoor));
-   SetLocked(oDoor,TRUE);
-
-   if (fDist > 15.0)
-    SpeakString("As you operate the lever, you hear in the distance the sound of a door closing somewhere.");
-
-   else
-    SpeakString("The lever closes and locks the door before you.");
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eDamage,oPC);
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eHit,oPC);
+   PlayVoiceChat(VOICE_CHAT_PAIN1,oPC);
+   SpeakString("The lever blasts you with magical force. You have not yet met the conditions under which it will work correctly.");
   }
 
  ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);

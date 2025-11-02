@@ -29,14 +29,14 @@ void main()
 
    GiveXPToCreature(oPC,nXP);
 
-   if (nDiff > 49 && nDiff < 75)
+   if (nDiff > 49 && nDiff < 60)
     {
      SendMessageToPC(oPC,"Only a highly skilled thief could pick a lock of this complexity.");
      SendMessageToPC(oPC,"Bonus Mastery XP:");
      GiveXPToCreature(oPC,nDiff/5);
     }
 
-   else if (nDiff > 74)
+   else if (nDiff > 59)
     {
      SendMessageToPC(oPC,"Only a Master Thief could pick a lock of this complexity.");
      SendMessageToPC(oPC,"Bonus Mastery XP:");

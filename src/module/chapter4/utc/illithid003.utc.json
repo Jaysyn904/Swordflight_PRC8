@@ -14,7 +14,7 @@
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 32.0
+    "value": 27.0
   },
   "ClassList": {
     "type": "list",
@@ -237,7 +237,7 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 36
+                "value": 518
               },
               "SpellFlags": {
                 "type": "byte",
@@ -252,7 +252,7 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 519
+                "value": 36
               },
               "SpellFlags": {
                 "type": "byte",
@@ -317,7 +317,7 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 458
+                "value": 377
               },
               "SpellFlags": {
                 "type": "byte",
@@ -332,7 +332,7 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 377
+                "value": 59
               },
               "SpellFlags": {
                 "type": "byte",
@@ -552,7 +552,7 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 95
+                "value": 440
               },
               "SpellFlags": {
                 "type": "byte",
@@ -567,7 +567,7 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 524
+                "value": 440
               },
               "SpellFlags": {
                 "type": "byte",
@@ -777,7 +777,7 @@
   },
   "CRAdjust": {
     "type": "int",
-    "value": 1
+    "value": -3
   },
   "CurrentHitPoints": {
     "type": "short",
@@ -799,7 +799,7 @@
   },
   "Dex": {
     "type": "byte",
-    "value": 20
+    "value": 18
   },
   "Disarmable": {
     "type": "byte",
@@ -813,13 +813,6 @@
         "EquippedRes": {
           "type": "resref",
           "value": "illithidrobe001"
-        }
-      },
-      {
-        "__struct_id": 4,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "nw_it_mboots016"
         }
       },
       {
@@ -1515,6 +1508,21 @@
         "__struct_id": 0,
         "Name": {
           "type": "cexostring",
+          "value": "NORMALSUMMON"
+        },
+        "Type": {
+          "type": "dword",
+          "value": 1
+        },
+        "Value": {
+          "type": "int",
+          "value": 1
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Name": {
+          "type": "cexostring",
           "value": "X2_USERDEFINED_ONSPAWN_EVENTS"
         },
         "Type": {
@@ -1524,21 +1532,6 @@
         "Value": {
           "type": "int",
           "value": 2
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Name": {
-          "type": "cexostring",
-          "value": "X2_SPECIAL_COMBAT_AI_SCRIPT\""
-        },
-        "Type": {
-          "type": "dword",
-          "value": 3
-        },
-        "Value": {
-          "type": "cexostring",
-          "value": "sai_mage001"
         }
       }
     ]

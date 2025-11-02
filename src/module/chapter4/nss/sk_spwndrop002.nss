@@ -299,28 +299,11 @@ void main()
     // ***** ADD ANY SPECIAL ON-SPAWN CODE HERE ***** //
 
     int nRnd=Random(10)+1;
-    object oDropB;
 
     if (GetStringLeft(GetTag(OBJECT_SELF),6)=="wyvern" && nRnd > 5)
      {
-       object oDropA=CreateItemOnObject("x3_it_wyvernbld");
-       SetDroppableFlag(oDropA,TRUE);
-     }
-
-    //x2_it_poison031 037
-    if (GetStringLeft(GetTag(OBJECT_SELF),6)=="spider")
-     {
-      if (nRnd > 8)
-       {
-        oDropB=CreateItemOnObject("x2_it_poison037");
-        SetDroppableFlag(oDropB,TRUE);
-       }
-
-      else if (nRnd > 5)
-       {
-        oDropB=CreateItemOnObject("x2_it_poison031");
-        SetDroppableFlag(oDropB,TRUE);
-       }
+       object oEye=CreateItemOnObject("x3_it_wyvernbld");
+       SetDroppableFlag(oEye,TRUE);
      }
 
     // * If Incorporeal, apply changes

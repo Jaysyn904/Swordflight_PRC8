@@ -43,55 +43,28 @@ void main()
          // Add GetPlayerHasHired(GetPCSpeaker()))in case raising potential henchman before first hiring
 
          //*Customized
-         effect eSpellFailure = EffectSpellFailure(100, SPELL_SCHOOL_GENERAL);
-
         if(GetMaster(oHench)!=oCaster && GetPlayerHasHired(oCaster,oHench))
          {
           HireHench(oCaster, oHench, TRUE);
-
-          if (GetLocalInt(GetArea(oHench),"DEADMAGIC")==TRUE)
-           {
-            DelayCommand(0.25,ApplyEffectToObject(DURATION_TYPE_PERMANENT, eSpellFailure, oHench));
-           }
 
           if (sTag=="zarala001")
            {
             SpeakString("Thanks for raising me. I thought that I had met my doom.");
            }
 
-          else if (sTag=="garad001")
+          else if (sTag=="schnella001")
            {
-            SpeakString("It is only right that you have brought me back, since it was only due to your incompetence that I fell in the first place.");
-           }
-
-          else if (sTag=="gund001")
-           {
-            SpeakString("Much rather be killing goblins than getting killed myself.");
-           }
-
-         else if (sTag=="chelys001")
-           {
-            SpeakString("I'm not going to give in to death easily.");
-           }
-
-         else if (sTag=="korzob001")
-           {
-            SpeakString("Even death cannot restrain my ferocity!");
-           }
-
-          else if (sTag=="broadfoot002")
-           {
-            SpeakString("That was a nasty hit...thanks for making sure it didn't take me out for good.");
-           }
-
-         else if (sTag=="quord001")
-           {
-            SpeakString("Been a while since I've needed a raising. I must be slipping.");
+            SpeakString("I would have perished here if not for you. You have my gratitude.");
            }
 
           /*else if (sTag=="krazek001")
            {
             SpeakString("The bigger they are, the faster they get up.");
+           }
+
+          else if (sTag=="quord001")
+           {
+            SpeakString("Been a while since I've needed a raising. I must be slipping.");
            }*/
 
           else

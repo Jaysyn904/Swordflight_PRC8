@@ -76,7 +76,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You notice some tracks left on the ground here. However, you lack the skill to determine if they have any particular significance."
+            "0": "You notice some tracks left in the soft ground here, left by various creatures moving about here. Unfortunately you lack sufficient competence as a tracker to learn anything particularly useful from them."
           }
         }
       },
@@ -124,7 +124,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_info002"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -137,7 +137,137 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartAction>[Track]</Start> You have managed to follow a faint, deliberately obscured trail to this point. Apparently the makers of these tracks at this point decided they were safe from pursuit, for the tracks now become much clearer, with no attempts being made to hide them. Examining them you see clear evidence of creatures who appear to be werewolves moving about in this region, as well as tracks from actual wolves, and what appear to be human tracks. Whether these were werewolves in human form, captives or something else cannot conclusively be determined from tracking alone, though some seem to have been walking freely, while others appear to have been dragged."
+            "0": "You notice some tracks left in the soft ground here, apparently left by various types of Tanar'ri."
+          }
+        }
+      },
+      {
+        "__struct_id": 2,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "The tracks have been left by various species of Tanar'ri, but, more significantly, you notice that they form a distinct trail leading to a specific point. Examining this point more closely, you discover a secret door!"
+          }
+        }
+      },
+      {
+        "__struct_id": 3,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "These tracks form a trail leading to a secret door."
           }
         }
       }
@@ -145,7 +275,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 133
+    "value": 102
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -215,7 +345,23 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 2
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
         },
         "Quest": {
           "type": "cexostring",
@@ -223,7 +369,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_tracker004"
         },
         "Sound": {
           "type": "resref",
@@ -232,7 +378,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "<StartAction>[Track]</Start> Examine the tracks more closely."
           }
         }
       }
@@ -245,6 +391,17 @@
         "__struct_id": 0,
         "Active": {
           "type": "resref",
+          "value": "scc_tracker002"
+        },
+        "Index": {
+          "type": "dword",
+          "value": 3
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Active": {
+          "type": "resref",
           "value": "scc_tracker001"
         },
         "Index": {
@@ -253,7 +410,7 @@
         }
       },
       {
-        "__struct_id": 1,
+        "__struct_id": 2,
         "Active": {
           "type": "resref",
           "value": ""

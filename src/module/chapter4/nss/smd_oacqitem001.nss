@@ -16,15 +16,7 @@ void main()
      int nChkB=GetLocalInt(oItem,"SPECSTOLEN");
      int nSpecCount=GetLocalInt(GetModule(),"SPECSTOLEN");
 
-     int nGund=GetLocalInt(GetModule(),"GUNDDONE");
-
-     if (GetTag(oPC)=="gund001" && GetTag(oItem)=="gobrecall001" && nGund==FALSE)
-      {
-       SetDroppableFlag(oItem,FALSE);
-       SetLocalInt(GetModule(),"GUNDDONE",TRUE);
-      }
-
-     else if (nAsc != ASSOCIATE_TYPE_NONE)
+      if (nAsc != ASSOCIATE_TYPE_NONE)
        {
         //The master is responsible for the behavior of his henchmen.
         oPC=GetMaster(oPC);
@@ -36,8 +28,7 @@ void main()
 
      if (GetStolenFlag(oItem)==TRUE && GetPlotFlag(oItem)==FALSE
          && sItemA != "NW_IT_TRAP" && sItemA !="X2_IT_TRAP" && sItemA != "legittheft"
-         && nCheck==FALSE && nChkB==FALSE && sItemA != "debtbag001" && sItemA != "sandarbone"
-         && sItemA != "kozjump001")
+         && nCheck==FALSE && sItemA != "debtbag001" && sItemA != "sandarbone")
       {
        if (GetIsPC(oPC) && GetAlignmentGoodEvil(oPC)==ALIGNMENT_GOOD)
         {

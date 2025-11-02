@@ -52,36 +52,6 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
                 "value": 0
               },
               "IsChild": {
@@ -106,7 +76,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "A crystalline orb glows within some sort of magical device. Unsurprisingly, you sense the presence of arcane energies, but their purpose is not clear."
+            "0": "A crystalline sphere is suspended here in some sort of device. It glows brightly, apparently the result of some sort of magic."
           }
         }
       },
@@ -139,7 +109,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_item001"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -158,11 +128,11 @@
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": "scc_hasitem002"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 2
+                "value": 1
               },
               "IsChild": {
                 "type": "byte",
@@ -173,7 +143,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_crystal009"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -181,12 +151,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": "zarala001"
+          "value": ""
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Zarala examines the device. \"This could be used to empower magic items, but only very particular items would be affected, unfortunately. It could be used to enchance my cloak, however, increasing its affinity with air magic...\" Zarala proceeds to use the crystal on her cloak. \"I'm not certain if you have anything that could be improved by this as well? You should see some glowing or sense some emanation from the item if so.\" <StartAction>[Note: Zarala's cloak now provides increased bonuses to Dexterity and the Perform skill.]</Start>"
+            "0": "This crystal has been filled with magical power. Its purpose is not apparent, but it might be possible for you to siphon off some of the arcane energies to empower yourself in some way."
           }
         }
       },
@@ -223,11 +193,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 7
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
@@ -238,11 +212,30 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 3
+                "value": 2
               },
               "IsChild": {
                 "type": "byte",
                 "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             }
           ]
@@ -257,12 +250,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": "zarala001"
+          "value": "schnella001"
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"It would be very unlikely that you would, I think. At least my cloak has been improved.\""
+            "0": "\"It has been filled with magical power. Whatever the original purpose in setting this up, it should be possible to siphon off the arcane energy and use it ourselves.\""
           }
         }
       },
@@ -299,7 +292,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -318,7 +311,45 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 3
+                "value": 5
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 4
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 12
               },
               "IsChild": {
                 "type": "byte",
@@ -333,7 +364,102 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_crystal009"
+          "value": "sca_count001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": "schnella001"
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Very well...\" Schnella spends a little time examining the crystal. \"There are a number of uses to which this magical energy might be directed. Note these effects will not be subject to dispelling, which is useful against our current foes. Which do you think best?\""
+          }
+        }
+      },
+      {
+        "__struct_id": 4,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 0
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 7
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 3
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -346,12 +472,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"It would be very unlikely that you would, I think, but I believe it could be used to enhance the power's of my cloak, increasing its affinity with air magic, let me use it for that purpose...\" Zarala proceeds to use the crystal on her cloak. \"If you don't have anything that can be affected, I guess enhancing my cloak is all we can do.\" <StartAction>[Note: Zarala's cloak now provides increased bonuses to Dexterity and the Perform skill.]</Start>"
+            "0": "\"Yes, it's been filled with magical power. Not sure for what reason, but I wonder if we could siphon off some and do something useful with it ourselves?\""
           }
         }
       },
       {
-        "__struct_id": 4,
+        "__struct_id": 5,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -389,62 +515,16 @@
                 "type": "byte",
                 "value": 0
               }
-            }
-          ]
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Speaker": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Failure]</Start> You are unable to find a useful way to employ the magical energies in this crystal."
-          }
-        }
-      },
-      {
-        "__struct_id": 5,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "RepliesList": {
-          "type": "list",
-          "value": [
+            },
             {
-              "__struct_id": 0,
+              "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": "scc_item001"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 7
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -452,14 +532,29 @@
               }
             },
             {
-              "__struct_id": 1,
+              "__struct_id": 2,
               "Active": {
                 "type": "resref",
-                "value": "scc_hasitem002"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 2
+                "value": 4
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 12
               },
               "IsChild": {
                 "type": "byte",
@@ -474,7 +569,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_rwrdonce003"
+          "value": "sca_count001"
         },
         "Sound": {
           "type": "resref",
@@ -482,12 +577,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": ""
+          "value": "zarala001"
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start>  Your examination of this device indicates that its energies could be used to empower magic items. Only very particular items could be affected, however."
+            "0": "\"Ok, let's see...\" Zarala spends a little time examining the crystal. \"There are a number of uses to which this magical energy might be directed. The effects won't be able to be dispelled either, which is good when you're going up against Beholders. Which do you think best?\""
           }
         }
       },
@@ -520,67 +615,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_itemconf017"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 15
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": "scc_itemconf018"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 14
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": "scc_itemconf019"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 13
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Active": {
-                "type": "resref",
-                "value": "scc_itemconf020"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 12
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 4,
-              "Active": {
-                "type": "resref",
-                "value": "scc_itemconf021"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -592,10 +627,10 @@
               }
             },
             {
-              "__struct_id": 5,
+              "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": "scc_itemconf022"
+                "value": "scc_zarchk002"
               },
               "Index": {
                 "type": "dword",
@@ -607,10 +642,10 @@
               }
             },
             {
-              "__struct_id": 6,
+              "__struct_id": 2,
               "Active": {
                 "type": "resref",
-                "value": "scc_itemconf023"
+                "value": "scc_schnelchk001"
               },
               "Index": {
                 "type": "dword",
@@ -622,7 +657,7 @@
               }
             },
             {
-              "__struct_id": 7,
+              "__struct_id": 3,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -648,12 +683,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": "zarala001"
+          "value": ""
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"That's a bit surprising, I never sensed anything magical about that ring. No idea why you even held on to it this long, but I guess that turned out to be a smart move after all. What can you do with it?\" <StartAction>[Note: You can confer a maximum of three of the properties listed below on Tarshal's ring.]</Start>"
+            "0": "<StartCheck>[Failure]</Start> You are unable to find any useful way to manipulate the magical energies in the crystal."
           }
         }
       },
@@ -690,7 +725,52 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 16
+                "value": 15
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 14
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 13
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 12
               },
               "IsChild": {
                 "type": "byte",
@@ -701,7 +781,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_rwrdonce002"
         },
         "Sound": {
           "type": "resref",
@@ -714,7 +794,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "A new power has been added to the ring!"
+            "0": "<StartCheck>[Success]</Start> Examining the magical energies contained by the crystal reveals a number of ways one could make use of them. The effects will not be subject to being dispelled."
           }
         }
       },
@@ -747,11 +827,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_itemconf017"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 15
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -766,11 +846,11 @@
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": "scc_itemconf018"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 14
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -785,11 +865,11 @@
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
-                "value": "scc_itemconf019"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 13
+                "value": 4
               },
               "IsChild": {
                 "type": "byte",
@@ -804,7 +884,7 @@
               "__struct_id": 3,
               "Active": {
                 "type": "resref",
-                "value": "scc_itemconf020"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -818,84 +898,12 @@
                 "type": "cexostring",
                 "value": ""
               }
-            },
-            {
-              "__struct_id": 4,
-              "Active": {
-                "type": "resref",
-                "value": "scc_itemconf021"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 11
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 5,
-              "Active": {
-                "type": "resref",
-                "value": "scc_itemconf022"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 10
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 6,
-              "Active": {
-                "type": "resref",
-                "value": "scc_itemconf023"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 9
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 7,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 17
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_henchchk001"
         },
         "Sound": {
           "type": "resref",
@@ -908,7 +916,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "If the maximum of three properties has not yet been applied, it may be possible for the ring to assume additional powers."
+            "0": "<CUSTOM204>'s examination of the crystal has revealed a number of ways that she could use the magical energies it has absorbed."
           }
         }
       },
@@ -941,7 +949,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_itemconf017"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -960,7 +968,7 @@
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": "scc_itemconf018"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -979,7 +987,7 @@
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
-                "value": "scc_itemconf019"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -998,171 +1006,11 @@
               "__struct_id": 3,
               "Active": {
                 "type": "resref",
-                "value": "scc_itemconf020"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
                 "value": 12
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 4,
-              "Active": {
-                "type": "resref",
-                "value": "scc_itemconf021"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 11
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 5,
-              "Active": {
-                "type": "resref",
-                "value": "scc_itemconf022"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 10
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 6,
-              "Active": {
-                "type": "resref",
-                "value": "scc_itemconf023"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 9
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 7,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 8
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_crystal009"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Speaker": {
-          "type": "cexostring",
-          "value": "zarala001"
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"That's a bit surprising, I never sensed anything magical about that ring.  No idea why you even held on to it this long, but I guess that turned out to be a smart move after all. Anyway, I believe it could also be used to enhance the powers of my cloak, increasing its affinity with air magic, let me use it for that purpose while you figure out how you want to enhance your ring...\" Zarala proceeds to use the crystal on her cloak. <StartAction>[Note: Zarala's cloak now provides a bonus to Dexterity and a larger bonus to the Perform skill.]</Start>  \"Why don't you try enhancing your ring now?\" <StartAction>[Note: You can confer a maximum of three of the properties listed below on Tarshal's ring.]</Start>"
-          }
-        }
-      },
-      {
-        "__struct_id": 10,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "RepliesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_item001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 7
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": "scc_hasitem002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 2
               },
               "IsChild": {
                 "type": "byte",
@@ -1190,12 +1038,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Examination of this device indicates that its energies could be used to empower magic items. Only very particular items could be affected, however."
+            "0": "Examination of the crystal has revealed a number of ways that the magical energies it has absorbed could be used."
           }
         }
       },
       {
-        "__struct_id": 11,
+        "__struct_id": 10,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1235,52 +1083,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You should have Zarala with you when interacting with this object."
-          }
-        }
-      },
-      {
-        "__struct_id": 12,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "RepliesList": {
-          "type": "list",
-          "value": []
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Speaker": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "This device has already provided all the enhancements it can. There is nothing more to be done with it."
+            "0": "There is nothing more to be done with the crystal."
           }
         }
       }
@@ -1288,7 +1091,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 729
+    "value": 620
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -1317,7 +1120,53 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 4
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 2
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
         },
         "Quest": {
           "type": "cexostring",
@@ -1325,7 +1174,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_henchchk002"
         },
         "Sound": {
           "type": "resref",
@@ -1334,7 +1183,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "\"Some sort of arcane device with a magic crystal...\""
           }
         }
       },
@@ -1358,23 +1207,7 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
+          "value": []
         },
         "Quest": {
           "type": "cexostring",
@@ -1391,7 +1224,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Another of these devices filled with magic energy. Zarala, do you think you could determine what this one can be used for?\""
+            "0": "Leave it for now."
           }
         }
       },
@@ -1420,26 +1253,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_oncedone001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 3
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 2
+                "value": 3
               },
               "IsChild": {
                 "type": "byte",
@@ -1463,7 +1281,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Unfortunately, it doesn't appear that I have any item that would benefit from this device.\""
+            "0": "\"Not really something I would know much about, but if you have something in mind, give it a try, Schnella.\""
           }
         }
       },
@@ -1487,7 +1305,23 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 5
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
         },
         "Quest": {
           "type": "cexostring",
@@ -1504,7 +1338,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"As if I cared about that stupid cloak. Let's move on.\""
+            "0": "\"Not really something I would know much about, but if you have something in mind, give it a try, Zarala.\""
           }
         }
       },
@@ -1536,7 +1370,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_crystal007"
         },
         "Sound": {
           "type": "resref",
@@ -1545,7 +1379,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Yes, that should be helpful. Let's move on.\""
+            "0": "Have <CUSTOM204> use the crystal to restore health and magical power to both of you. <StartAction>[Note: Provides the effects of resting, restoration of health and refreshment of spells, and a one-time boost of 300 XP]</Start>"
           }
         }
       },
@@ -1569,38 +1403,7 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkspcft002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 5
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 4
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
+          "value": []
         },
         "Quest": {
           "type": "cexostring",
@@ -1608,7 +1411,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_crystal037"
         },
         "Sound": {
           "type": "resref",
@@ -1617,7 +1420,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Spellcraft]</Start> \"A device filled with magic energy, let's see what this one can be used for.\""
+            "0": "Have <CUSTOM204> use the crystal to provide both of you with increased vitality and improved ability to resist and evade magical effects. <StartAction>[Note: Provides +4 to Saving Throws, +2 Constitution and +1 Regeneration for 12 hours.]</Start>"
           }
         }
       },
@@ -1641,27 +1444,7 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
+          "value": []
         },
         "Quest": {
           "type": "cexostring",
@@ -1669,7 +1452,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_crystal036"
         },
         "Sound": {
           "type": "resref",
@@ -1678,7 +1461,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Zarala, do you think you could determine what this could be used for?\""
+            "0": "Have <CUSTOM204> use the crystal to provide both of you with immunity to Death and Mind-Affecting Magic <StartAction>[Note: Providies the two immunities for 12 hours.]</Start>"
           }
         }
       },
@@ -1707,11 +1490,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_oncedone001"
+                "value": "scc_chkspcft003"
               },
               "Index": {
                 "type": "dword",
-                "value": 9
+                "value": 7
               },
               "IsChild": {
                 "type": "byte",
@@ -1741,7 +1524,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_trycount004"
         },
         "Sound": {
           "type": "resref",
@@ -1750,7 +1533,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"This apparently useless ring that once belonged to the adventurer Tarshal appears to be reacting to the crystal. I believe it could be used to give that ring some magical properties.\""
+            "0": "<StartCheck>[Spellcraft]</Start> \"I'll see what I can do...\""
           }
         }
       },
@@ -1791,7 +1574,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I'm not sure what properties would be best.\" <StartAction>[Leave it for now]</Start>"
+            "0": "\"Guess there's not much I can do with this.\""
           }
         }
       },
@@ -1824,7 +1607,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 7
+                "value": 3
               },
               "IsChild": {
                 "type": "byte",
@@ -1843,7 +1626,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_itemconf062"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -1852,7 +1635,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Cast Mass Heal once per day."
+            "0": "\"I can't do anything with this, but perhaps you can, Schnella.\""
           }
         }
       },
@@ -1885,7 +1668,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 7
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -1904,7 +1687,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_itemconf061"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -1913,7 +1696,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Boost to Mental Attributes. <StartAction>[Note: Confers +2 Bonus to Intelligence, Wisdom and Charisma.]</Start>"
+            "0": "\"I can't do anything with this, but perhaps you can, Zarala.\""
           }
         }
       },
@@ -1942,11 +1725,30 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_chkspcft003"
               },
               "Index": {
                 "type": "dword",
                 "value": 7
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -1965,7 +1767,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_itemconf060"
+          "value": "sca_trycount004"
         },
         "Sound": {
           "type": "resref",
@@ -1974,309 +1776,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Boost to Physical Attributes. <StartAction>[Note: Confers +2 Bonus to Strength, Dexterity and Constitution.]</Start>"
+            "0": "<StartCheck>[Spellcraft]</Start> Try again."
           }
         }
       },
       {
         "__struct_id": 12,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 7
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_itemconf059"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Fire Protection. <StartAction>[Note: Confers 10% Immunity and 10 Resistance to the indicated element.]</Start>"
-          }
-        }
-      },
-      {
-        "__struct_id": 13,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 7
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_itemconf058"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Electrical Protection. <StartAction>[Note: Confers 10% Immunity and 10 Resistance to the indicated element.]</Start>"
-          }
-        }
-      },
-      {
-        "__struct_id": 14,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 7
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_itemconf057"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Cold Protection. <StartAction>[Note: Confers 10% Immunity and 10 Resistance to the indicated element.]</Start>"
-          }
-        }
-      },
-      {
-        "__struct_id": 15,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 7
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_itemconf056"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Acid Protection. <StartAction>[Note: Confers 10% Immunity and 10 Resistance to the indicated element.]</Start>"
-          }
-        }
-      },
-      {
-        "__struct_id": 16,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 8
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": ""
-          }
-        }
-      },
-      {
-        "__struct_id": 17,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -2312,7 +1817,130 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "\"I'm not sure which of these uses would be best. Let's leave it for now and decide later.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 13,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_crystal003"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Use the crystal to restore your health and magical power, as well as that of any henchmen. <StartAction>[Note: Provides the effects of resting, restoration of health and refreshment of spells, and a one-time boost of 400 XP]</Start>"
+          }
+        }
+      },
+      {
+        "__struct_id": 14,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_crystal035"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Use the crystal to provide both you and any henchmen with increased vitality and improved ability to resist and evade magical effects. <StartAction>[Note: Provides +5 to Saving Throws, +3 Constitution and +1 Regeneration for 12 hours.]</Start>"
+          }
+        }
+      },
+      {
+        "__struct_id": 15,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_crystal034"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Use the crystal to provide you and any henchmen increased capactity for resisting and evading magic, including immunity to Death and Mind-Affecting Magic <StartAction>[Note: Providies the two immunities and +1 to saving throws for 12 hours.]</Start>"
           }
         }
       }
@@ -2325,22 +1953,22 @@
         "__struct_id": 0,
         "Active": {
           "type": "resref",
-          "value": "scc_itemconf024"
+          "value": "scc_count003"
         },
         "Index": {
           "type": "dword",
-          "value": 12
+          "value": 10
         }
       },
       {
         "__struct_id": 1,
         "Active": {
           "type": "resref",
-          "value": "scc_zarchk001"
+          "value": "scc_count002"
         },
         "Index": {
           "type": "dword",
-          "value": 11
+          "value": 9
         }
       },
       {
@@ -2351,7 +1979,7 @@
         },
         "Index": {
           "type": "dword",
-          "value": 10
+          "value": 8
         }
       },
       {

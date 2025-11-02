@@ -48,6 +48,21 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
+                "value": "scc_schnelchk005"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
                 "value": ""
               },
               "Index": {
@@ -63,7 +78,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_henchchk001"
         },
         "Sound": {
           "type": "resref",
@@ -76,7 +91,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "A large pile of rubble largely blocks access to the room beyond. A very small adventurer might be able to find a way through, but <race>-sized ones such as you could not."
+            "0": "A tunnel here is blocked by masses of rock.There is a small passage winding its way through the obstruction, but unfortunately only very small creatures would be able to fit through it, not <race>-sized ones such as you."
           }
         }
       },
@@ -113,7 +128,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 2
+                "value": 3
               },
               "IsChild": {
                 "type": "byte",
@@ -128,7 +143,83 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 1
+                "value": 2
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": "schnella001"
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"I decline. I do not care to risk facing whatever dangers are beyond by myself.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 2,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 5
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 4
               },
               "IsChild": {
                 "type": "byte",
@@ -152,7 +243,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "A large pile of rubble largely blocks access to the room beyond, but a very small adventurer such as you could still slip in."
+            "0": "A tunnel here is blocked by masses of rock, but you see a small passage winding its way through the obstruction. A small <race> <man/woman> such as you should be able to navigate it and see what can be found on the other side."
           }
         }
       }
@@ -160,7 +251,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 64
+    "value": 144
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -230,7 +321,23 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
         },
         "Quest": {
           "type": "cexostring",
@@ -238,7 +345,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_oncedone001"
         },
         "Sound": {
           "type": "resref",
@@ -247,7 +354,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "\"Schnella, you could probably fit through here. Do you want to see where it leads?\""
           }
         }
       },
@@ -279,7 +386,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_jump008"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -288,7 +395,130 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Crawl through to the room beyond."
+            "0": "\"Not very adventurous of you. Well, in that case let's just move on.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 3,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"I can hardly blame you. Well, in that case let's just move on.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 4,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
+          }
+        }
+      },
+      {
+        "__struct_id": 5,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_jump003"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartAction>[Go through the tunnel]</Start>"
           }
         }
       }
@@ -301,11 +531,11 @@
         "__struct_id": 0,
         "Active": {
           "type": "resref",
-          "value": "scc_size001"
+          "value": "scc_smallsize001"
         },
         "Index": {
           "type": "dword",
-          "value": 1
+          "value": 2
         }
       },
       {

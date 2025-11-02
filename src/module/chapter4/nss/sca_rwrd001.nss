@@ -2,5 +2,5 @@ void main()
 {
  object oPC=GetPCSpeaker();
 
- GiveXPToCreature(oPC,40); //30
+ GiveXPToCreature(oPC,30); //25
 }

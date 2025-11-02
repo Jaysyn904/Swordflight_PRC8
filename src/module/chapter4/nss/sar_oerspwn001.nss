@@ -17,12 +17,9 @@ void main()
    SetLocalInt(oEnter,"RESPEAK",TRUE);
   }
 
- else if (sTag=="garad001" || sTag=="gund001") //nAsc==ASSOCIATE_TYPE_HENCHMAN && !HorseGetIsAMount(oEnter) && sTag != "golemdf002" && nDone==FALSE)
+ else if (nAsc==ASSOCIATE_TYPE_HENCHMAN && !HorseGetIsAMount(oEnter) && sTag != "golemdf002" && nDone==FALSE)
   {
-   if (nDone==FALSE)
-    {
-     AssignCommand(oEnter,DelayCommand(2.5,SpeakString("What is this place? How did we get here?")));
-     SetLocalInt(oEnter,"RESPEAK",TRUE);
-    }
+   AssignCommand(oEnter,DelayCommand(2.5,SpeakString("What is this place? How did we get here?")));
+   SetLocalInt(oEnter,"RESPEAK",TRUE);
   }
 }

@@ -1,21 +1,135 @@
-//Medium Spellcraft Check
-#include "s_library001"
+//Special Spellcraft Check
+
+#include "prc_class_const"
+
 int StartingConditional()
 {
  object oPC=GetPCSpeaker();
  int nBonus=GetSkillRank(SKILL_SPELLCRAFT,oPC);
  int nLevel=GetHitDice(oPC);
- float fAdjustA=IntToFloat(nLevel)/2.0;
- //float fAdjustB=IntToFloat(nLevel)/7.5; //4.5, 5.5
- int nAdjustA=FloatToInt(fAdjustA);
- int nAdjustB=d3();//FloatToInt(fAdjustB)+1;
+	int nClassMod = GetLevelByClass(CLASS_TYPE_CLERIC,oPC)
+					+GetLevelByClass(CLASS_TYPE_SORCERER,oPC)
+					+GetLevelByClass(CLASS_TYPE_WIZARD,oPC)
+					+GetLevelByClass(CLASS_TYPE_ARCHIVIST, oPC)
+					+GetLevelByClass(CLASS_TYPE_FAVOURED_SOUL, oPC)
+					+GetLevelByClass(CLASS_TYPE_HEALER, oPC)
+					+GetLevelByClass(CLASS_TYPE_SHAMAN, oPC)
+					+GetLevelByClass(CLASS_TYPE_CONTEMPLATIVE, oPC)
+					+GetLevelByClass(CLASS_TYPE_MYSTIC_THEURGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_ELEMENTAL_SAVANT, oPC)
+					+GetLevelByClass(CLASS_TYPE_HIEROPHANT, oPC)
+					+GetLevelByClass(CLASS_TYPE_STORMLORD, oPC)
+					+GetLevelByClass(CLASS_TYPE_HEARTWARDER, oPC)
+					+GetLevelByClass(CLASS_TYPE_OOZEMASTER, oPC)
+					+GetLevelByClass(CLASS_TYPE_SOLDIER_OF_LIGHT, oPC)
+					+GetLevelByClass(CLASS_TYPE_SAPPHIRE_HIERARCH, oPC)
+					+GetLevelByClass(CLASS_TYPE_BONDED_SUMMONNER, oPC)
+					+GetLevelByClass(CLASS_TYPE_TEMPUS, oPC)
+					+GetLevelByClass(CLASS_TYPE_UR_PRIEST, oPC)
+					+GetLevelByClass(CLASS_TYPE_SACREDPURIFIER, oPC)
+					+GetLevelByClass(CLASS_TYPE_OCULAR, oPC)
+					+GetLevelByClass(CLASS_TYPE_WARPRIEST, oPC)
+					+GetLevelByClass(CLASS_TYPE_KNIGHT_CHALICE, oPC)
+					+GetLevelByClass(CLASS_TYPE_FISTRAZIEL, oPC)
+					+GetLevelByClass(CLASS_TYPE_VASSAL, oPC)
+					+GetLevelByClass(CLASS_TYPE_SACREDFIST, oPC)
+					+GetLevelByClass(CLASS_TYPE_MIGHTY_CONTENDER_KORD, oPC)
+					+GetLevelByClass(CLASS_TYPE_RUNECASTER, oPC)
+					+GetLevelByClass(CLASS_TYPE_BLIGHTLORD, oPC)
+					+GetLevelByClass(CLASS_TYPE_TRUENECRO, oPC)
+					+GetLevelByClass(CLASS_TYPE_ORCUS, oPC)
+					+GetLevelByClass(CLASS_TYPE_BFZ, oPC)
+					+GetLevelByClass(CLASS_TYPE_COMBAT_MEDIC, oPC)
+					+GetLevelByClass(CLASS_TYPE_OLLAM, oPC)
+					+GetLevelByClass(CLASS_TYPE_HOSPITALER, oPC)
+					+GetLevelByClass(CLASS_TYPE_MASTER_OF_SHROUDS, oPC)
+					+GetLevelByClass(CLASS_TYPE_MASTER_HARPER, oPC)
+					+GetLevelByClass(CLASS_TYPE_PRC_EYE_OF_GRUUMSH, oPC)
+					+GetLevelByClass(CLASS_TYPE_ELDRITCH_DISCIPLE, oPC)
+					+GetLevelByClass(CLASS_TYPE_RUBY_VINDICATOR, oPC)
+					+GetLevelByClass(CLASS_TYPE_MORNINGLORD, oPC)
+					+GetLevelByClass(CLASS_TYPE_SLAYER_OF_DOMIEL, oPC)
+					+GetLevelByClass(CLASS_TYPE_PSYCHIC_THEURGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_SKULLCLAN_HUNTER, oPC)
+					+GetLevelByClass(CLASS_TYPE_BRIMSTONE_SPEAKER, oPC)
+					+GetLevelByClass(CLASS_TYPE_SWIFT_WING, oPC)
+					+GetLevelByClass(CLASS_TYPE_BEGUILER, oPC)
+					+GetLevelByClass(CLASS_TYPE_DREAD_NECROMANCER, oPC)
+					+GetLevelByClass(CLASS_TYPE_DUSKBLADE, oPC)
+					+GetLevelByClass(CLASS_TYPE_HEXBLADE, oPC)
+					+GetLevelByClass(CLASS_TYPE_WARMAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_SHADOWCASTER, oPC)
+					+GetLevelByClass(CLASS_TYPE_WARLOCK, oPC)
+					+GetLevelByClass(CLASS_TYPE_DRAGONFIRE_ADEPT, oPC)
+					+GetLevelByClass(CLASS_TYPE_DRAGON_DISCIPLE, oPC)
+					+GetLevelByClass(CLASS_TYPE_CELEBRANT_SHARESS, oPC)
+					+GetLevelByClass(CLASS_TYPE_CULTIST_SHATTERED_PEAK, oPC)
+					+GetLevelByClass(CLASS_TYPE_NOCTUMANCER, oPC)
+					+GetLevelByClass(CLASS_TYPE_HARPER, oPC)
+					+GetLevelByClass(CLASS_TYPE_KNIGHT_WEAVE, oPC)
+					+GetLevelByClass(CLASS_TYPE_SHADOWLORD, oPC)
+					+GetLevelByClass(CLASS_TYPE_SUBLIME_CHORD, oPC)
+					+GetLevelByClass(CLASS_TYPE_SUEL_ARCHANAMACH, oPC)
+					+GetLevelByClass(CLASS_TYPE_ARCHMAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_PALE_MASTER, oPC)
+					+GetLevelByClass(CLASS_TYPE_FMM, oPC)
+					+GetLevelByClass(CLASS_TYPE_ANIMA_MAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_HARPERMAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_RED_WIZARD, oPC)
+					+GetLevelByClass(CLASS_TYPE_WILD_MAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_ARCTRICK, oPC)
+					+GetLevelByClass(CLASS_TYPE_BLOOD_MAGUS, oPC)
+					+GetLevelByClass(CLASS_TYPE_ULTIMATE_MAGUS, oPC)
+					+GetLevelByClass(CLASS_TYPE_HAVOC_MAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_WAR_WIZARD_OF_CORMYR, oPC)
+					+GetLevelByClass(CLASS_TYPE_RAGE_MAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_FROST_MAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_JADE_PHOENIX_MAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_MYSTIC_THEURGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_SPELLSWORD, oPC)
+					+GetLevelByClass(CLASS_TYPE_UNSEEN_SEER, oPC)
+					+GetLevelByClass(CLASS_TYPE_ELDRITCH_KNIGHT, oPC)
+					+GetLevelByClass(CLASS_TYPE_ELEMENTAL_SAVANT, oPC)
+					+GetLevelByClass(CLASS_TYPE_CULTIST_SHATTERED_PEAK, oPC)
+					+GetLevelByClass(CLASS_TYPE_ARCANE_DUELIST, oPC)
+					+GetLevelByClass(CLASS_TYPE_ABJURANT_CHAMPION, oPC)
+					+GetLevelByClass(CLASS_TYPE_OOZEMASTER, oPC)
+					+GetLevelByClass(CLASS_TYPE_SPELLDANCER, oPC)
+					+GetLevelByClass(CLASS_TYPE_WAYFARER_GUIDE, oPC)
+					+GetLevelByClass(CLASS_TYPE_ALIENIST, oPC)
+					+GetLevelByClass(CLASS_TYPE_BONDED_SUMMONNER, oPC)
+					+GetLevelByClass(CLASS_TYPE_BLADESINGER, oPC)
+					+GetLevelByClass(CLASS_TYPE_MAGEKILLER, oPC)
+					+GetLevelByClass(CLASS_TYPE_ACOLYTE, oPC)
+					+GetLevelByClass(CLASS_TYPE_SPELLDANCER, oPC)
+					+GetLevelByClass(CLASS_TYPE_WAYFARER_GUIDE, oPC)
+					+GetLevelByClass(CLASS_TYPE_SOULCASTER, oPC)
+					+GetLevelByClass(CLASS_TYPE_NOCTUMANCER, oPC)
+					+GetLevelByClass(CLASS_TYPE_DIABOLIST, oPC)
+					+GetLevelByClass(CLASS_TYPE_MAESTER, oPC)
+					+GetLevelByClass(CLASS_TYPE_MASTER_HARPER, oPC)
+					+GetLevelByClass(CLASS_TYPE_THRALL_OF_GRAZZT_A, oPC)
+					+GetLevelByClass(CLASS_TYPE_ENLIGHTENEDFIST, oPC)
+					+GetLevelByClass(CLASS_TYPE_CEREBREMANCER, oPC)
+					+GetLevelByClass(CLASS_TYPE_HAVOC_MAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_DISCIPLE_OF_ASMODEUS, oPC)
+					+GetLevelByClass(CLASS_TYPE_WAR_WIZARD_OF_CORMYR, oPC)
+					+GetLevelByClass(CLASS_TYPE_TALON_OF_TIAMAT, oPC)
+					+GetLevelByClass(CLASS_TYPE_FROST_MAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_DRAGONHEART_MAGE, oPC)
+					+GetLevelByClass(CLASS_TYPE_NOCTUMANCER, oPC);	   
+			   
+			   
+ int nDC=(nLevel+2)-nClassMod; //22
 
- int nDC=(nAdjustA+nAdjustB+13);
+ if (GetHasFeat(FEAT_EPIC_SPELL_FOCUS_CONJURATION,oPC))
+  nBonus=nBonus+9;
 
- int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
+ else if (GetHasFeat(FEAT_GREATER_SPELL_FOCUS_CONJURATION,oPC))
+  nBonus=nBonus+6;
 
- if (nDone==TRUE)
-  return FALSE;
+ else if (GetHasFeat(FEAT_SPELL_FOCUS_CONJURATION,oPC))
+  nBonus=nBonus+3;
 
  if ((d20()+nBonus) >= nDC)
   return TRUE;

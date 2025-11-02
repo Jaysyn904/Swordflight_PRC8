@@ -3,26 +3,18 @@ void main()
 {
  object oPC=GetClickingObject();
  string sTag="wp_"+GetTag(OBJECT_SELF);
- location lDest=GetLocation(GetObjectByTag(sTag));
- object oArea=GetArea(OBJECT_SELF);
- object oWardA=GetItemPossessedBy(oPC,"rqward001");
- object oWardB=GetItemPossessedBy(oPC,"rqward002");
- object oWardC=GetItemPossessedBy(oPC,"rqward003");
- object oWardD=GetItemPossessedBy(oPC,"rqward004");
+ object oDest=GetObjectByTag(sTag);
+ location lDest=GetLocation(oDest);
+ object oDoor=GetNearestObject(OBJECT_TYPE_DOOR,oDest);
 
- if (GetIsObjectValid(oWardA) && GetIsObjectValid(oWardB) && GetIsObjectValid(oWardC)&& GetIsObjectValid(oWardD))
+ FullJump(oPC,lDest);
+
+ if (GetLocalInt(oPC,"NW_JOURNAL_ENTRYj_trapabyss") < 1)
   {
-   FullJump(oPC,lDest);
-   SetLocalInt(OBJECT_SELF,"WARDDONE",TRUE);
-   DestroyObject(oWardA,0.1);
-   DestroyObject(oWardB,0.1);
-   DestroyObject(oWardC,0.1);
-   DestroyObject(oWardD,0.1);
+   AddJournalQuestEntry("j_trapabyss",1,oPC);
+   DelayCommand(2.5,FloatingTextStringOnCreature("Going back through this door does not take you to the same place you came from!",oPC));
   }
 
- if (GetLocalInt(OBJECT_SELF,"WARDDONE")==TRUE)
-  FullJump(oPC,lDest);
-
- else
-  SpeakString("A field of magical force prevents you from going forward. There is no apparent way to deactivate or get past it, though the nearby sign indicates it can be passed by assembling several wardstones.");
+ if (!GetIsOpen(oDoor))
+  AssignCommand(oDoor,ActionOpenDoor(oDoor));
 }

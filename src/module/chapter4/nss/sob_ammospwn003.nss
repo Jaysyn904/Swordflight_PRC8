@@ -1,4 +1,3 @@
-//Supplies "Storm" ammo
 #include "NW_O2_CONINCLUDE"
 
 void main()
@@ -6,8 +5,13 @@ void main()
  object oPC=GetLastOpener();
  int nAsc=GetAssociateType(oPC);
  int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
- int nRndA=30+Random(16);
- int nRndB=10+Random(11);
+ object oItem;
+ int nRndA=20+Random(25);
+ int nRndB=21+Random(25);
+ int nRndC=22+Random(25);
+ int nRndD=12+Random(11);
+ int nRndE=13+Random(11);
+ int nRndF=14+Random(11);
 
  if (nAsc != ASSOCIATE_TYPE_NONE)
   {
@@ -23,62 +27,24 @@ void main()
      || GetHasFeat(FEAT_IMPROVED_CRITICAL_LIGHT_CROSSBOW,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_HEAVY_CROSSBOW,oPC)
      || GetHasFeat(FEAT_RAPID_RELOAD,oPC)|| GetHasFeat(FEAT_WEAPON_FOCUS_SLING,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_SLING,oPC))
    {
-    nRndA=(nRndA*2)+8;
+    nRndA=(nRndA*2)+9;
+    nRndB=(nRndB*2)+8;
+    nRndC=(nRndC*2)+7;
    }
 
-  if (GetHasFeat(FEAT_WEAPON_FOCUS_SHURIKEN,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_SHURIKEN,oPC) ||
-      GetHasFeat(FEAT_WEAPON_FOCUS_THROWING_AXE,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_THROWING_AXE,oPC) ||
-      GetHasFeat(FEAT_WEAPON_FOCUS_DART,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_DART,oPC))
-    {
-     nRndB=(nRndB*2)+8;
-    }
+ if (GetHasFeat(FEAT_WEAPON_FOCUS_SHURIKEN,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_SHURIKEN,oPC) || GetHasFeat(FEAT_WEAPON_FOCUS_THROWING_AXE,oPC)
+     || GetHasFeat(FEAT_IMPROVED_CRITICAL_THROWING_AXE,oPC) || GetHasFeat(FEAT_WEAPON_FOCUS_DART,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_DART,oPC))
+   {
+    nRndD=(nRndD*2)+3;
+    nRndE=(nRndD*2)+2;
+    nRndF=(nRndD*2)+1;
+   }
 
- if (GetHasFeat(FEAT_WEAPON_FOCUS_SLING,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_SLING,oPC))
-  {
-   CreateItemOnObject("stormbullet001",OBJECT_SELF,nRndA); //Storm Bullet
-  }
-
- else if (GetHasFeat(FEAT_WEAPON_FOCUS_LIGHT_CROSSBOW,oPC) || GetHasFeat(FEAT_WEAPON_FOCUS_HEAVY_CROSSBOW,oPC)
-           || GetHasFeat(FEAT_IMPROVED_CRITICAL_LIGHT_CROSSBOW,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_HEAVY_CROSSBOW,oPC)
-           ||GetHasFeat(FEAT_RAPID_RELOAD,oPC))
-  {
-   CreateItemOnObject("stormbolt001",OBJECT_SELF,nRndA); //Storm Bolt
-  }
-
- else
-  {
-   CreateItemOnObject("stormarrow001",OBJECT_SELF,nRndA); //Storm Arrow
-  }
-
- if (GetHasFeat(FEAT_WEAPON_FOCUS_SHURIKEN,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_SHURIKEN,oPC))
-  {
-   CreateItemOnObject("tboldshrkn005",OBJECT_SELF,nRndB);
-  }
-
- else if (GetHasFeat(FEAT_WEAPON_FOCUS_THROWING_AXE,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_THROWING_AXE,oPC))
-  {
-   CreateItemOnObject("tboltaxe005",OBJECT_SELF,nRndB);
-  }
-
- else if (GetHasFeat(FEAT_WEAPON_FOCUS_DART,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_DART,oPC))
-  {
-   CreateItemOnObject("tbolddart005",OBJECT_SELF,nRndB);
-  }
-
- else if (GetHasFeat(FEAT_WEAPON_PROFICIENCY_MONK,oPC) || GetHasFeat(FEAT_WEAPON_PROFICIENCY_EXOTIC,oPC))
-  {
-   CreateItemOnObject("tboldshrkn005",OBJECT_SELF,nRndB);
-  }
-
- else if (GetHasFeat(FEAT_WEAPON_PROFICIENCY_MARTIAL,oPC))
-  {
-   CreateItemOnObject("tboltaxe005",OBJECT_SELF,nRndB);
-  }
-
- else
-  {
-   CreateItemOnObject("tbolddart005",OBJECT_SELF,nRndB);
-  }
-
+ CreateItemOnObject("bulletholy001",OBJECT_SELF,nRndA);
+ CreateItemOnObject("boltholy001",OBJECT_SELF,nRndB);
+ CreateItemOnObject("arrowholy001",OBJECT_SELF,nRndC);
+ CreateItemOnObject("tboltaxe004",OBJECT_SELF,nRndD);
+ CreateItemOnObject("tbolddart004",OBJECT_SELF,nRndE);
+ CreateItemOnObject("tboldshrkn004",OBJECT_SELF,nRndF);
  SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
 }

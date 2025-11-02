@@ -1,24 +1,47 @@
 #include "prc_inc_util"
+//1 hour=360.0
 void main()
 {
  object oPC=GetPCSpeaker();
- int nCount=GetLocalInt(OBJECT_SELF,"PCTALK")+1;
- int nTry=GetLocalInt(OBJECT_SELF,"ATTEMPTS");
- int nPenalty=nTry * 25;
- int nXP=150-nPenalty;
- object oOrb=GetObjectByTag("pl_arcquest002");
- int nCountB=GetLocalInt(oOrb,"SPELLCOUNT");
+ object oZar=GetObjectByTag("zarala001");
+ object oSchnel=GetObjectByTag("schnella001");
+ int nSpCraft=GetSkillRank(SKILL_SPELLCRAFT,oPC);
+ effect eVis=EffectVisualEffect(VFX_IMP_HOLY_AID);
+ object oAnimal=GetAssociate(ASSOCIATE_TYPE_ANIMALCOMPANION,oPC);
+ object oFamiliar=GetAssociate(ASSOCIATE_TYPE_FAMILIAR,oPC);
 
- if (nXP < 25)
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oPC);
+ PRCForceRest(oPC);
+ SetLocalFloat(GetModule(),"ALCOHOL",0.0);
+
+ if (GetAssociateType(oZar)==ASSOCIATE_TYPE_HENCHMAN)
   {
-   nXP=25;
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oZar);
+   PRCForceRest(oZar);
   }
 
- SetLocalInt(OBJECT_SELF,"PCTALK",nCount);
- PlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
- SendMessageToPC(oPC,"The device has been activated.");
- GiveXPToCreature(oPC,nXP);
+ if (GetAssociateType(oSchnel)==ASSOCIATE_TYPE_HENCHMAN)
+  {
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oSchnel);
+   PRCForceRest(oSchnel);
+  }
 
- if (nCountB==5)
-  SignalEvent(oOrb,EventUserDefined(100));
+ if (GetIsObjectValid(oAnimal))
+  {
+   PRCForceRest(oAnimal);
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oAnimal);
+  }
+
+ if (GetIsObjectValid(oFamiliar))
+  {
+   PRCForceRest(oFamiliar);
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oFamiliar);
+  }
+
+ SendMessageToPC(oPC,"You use the crystal's power.");
+ GiveXPToCreature(oPC,150+nSpCraft+d10(2));
+ SendMessageToPC(oPC,"Special XP Boost: ");
+ GiveXPToCreature(oPC,400);
+ SetLocalInt(OBJECT_SELF,"PCTALK",3);
+ ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
 }

@@ -1,4 +1,5 @@
-//Drop some randomized loot
+//User-Defined Event for Beholder
+
 const int EVENT_USER_DEFINED_PRESPAWN = 1510;
 const int EVENT_USER_DEFINED_POSTSPAWN = 1511;
 void main()

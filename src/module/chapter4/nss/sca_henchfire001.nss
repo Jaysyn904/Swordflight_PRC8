@@ -4,7 +4,7 @@
 void main()
 {
  object oPC=GetPCSpeaker();
- int nScale=GetModuleXPScale()-1;
+ int nScale=GetModuleXPScale()-2;
  string sTag=GetTag(OBJECT_SELF);
  object oMod=GetModule();
 

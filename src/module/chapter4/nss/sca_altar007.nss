@@ -24,10 +24,6 @@ void main()
    SetLocalInt(OBJECT_SELF,"XPREWARD",nXP-50);
   }
 
- else
-  {
-   SetLocalInt(GetModule(),"LOLTHALTAR",TRUE);
-  }
-
+ SetLocalInt(GetModule(),"LOLTHALTAR",TRUE);
  SetLocalInt(OBJECT_SELF,"PCTALK",2);
 }

@@ -2,11 +2,11 @@
   "__data_type": "UTC ",
   "Appearance_Head": {
     "type": "byte",
-    "value": 6
+    "value": 2
   },
   "Appearance_Type": {
     "type": "word",
-    "value": 6
+    "value": 0
   },
   "ArmorPart_RFoot": {
     "type": "byte",
@@ -90,7 +90,7 @@
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 5.0
+    "value": 17.0
   },
   "ClassList": {
     "type": "list",
@@ -99,22 +99,22 @@
         "__struct_id": 2,
         "Class": {
           "type": "int",
-          "value": 20
+          "value": 4
         },
         "ClassLevel": {
           "type": "short",
-          "value": 8
+          "value": 15
         }
       }
     ]
   },
   "Color_Hair": {
     "type": "byte",
-    "value": 1
+    "value": 18
   },
   "Color_Skin": {
     "type": "byte",
-    "value": 1
+    "value": 42
   },
   "Color_Tattoo1": {
     "type": "byte",
@@ -130,19 +130,19 @@
   },
   "Con": {
     "type": "byte",
-    "value": 12
+    "value": 15
   },
   "Conversation": {
     "type": "resref",
-    "value": "cl_merchant001"
+    "value": "cl_merchant002"
   },
   "CRAdjust": {
     "type": "int",
-    "value": 0
+    "value": 2
   },
   "CurrentHitPoints": {
     "type": "short",
-    "value": 20
+    "value": 150
   },
   "DecayTime": {
     "type": "dword",
@@ -154,15 +154,17 @@
   },
   "Description": {
     "type": "cexolocstring",
-    "value": {}
+    "value": {
+      "0": "Also known as gray dwarves, the duergar are a race of evil dwarves who inhabit the Underdark."
+    }
   },
   "Dex": {
     "type": "byte",
-    "value": 10
+    "value": 13
   },
   "Disarmable": {
     "type": "byte",
-    "value": 0
+    "value": 1
   },
   "Equip_ItemList": {
     "type": "list",
@@ -171,7 +173,71 @@
         "__struct_id": 2,
         "EquippedRes": {
           "type": "resref",
-          "value": "outfit010"
+          "value": "duergararmor001"
+        }
+      },
+      {
+        "__struct_id": 4,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "nw_it_mboots017"
+        }
+      },
+      {
+        "__struct_id": 8,
+        "Dropable": {
+          "type": "byte",
+          "value": 1
+        },
+        "EquippedRes": {
+          "type": "resref",
+          "value": "craftgloves002"
+        },
+        "Pickpocketable": {
+          "type": "byte",
+          "value": 1
+        }
+      },
+      {
+        "__struct_id": 16,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "duerhamrw004"
+        }
+      },
+      {
+        "__struct_id": 32,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "duershield004"
+        }
+      },
+      {
+        "__struct_id": 64,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "x2_it_mcloak005"
+        }
+      },
+      {
+        "__struct_id": 128,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "nw_it_mring014"
+        }
+      },
+      {
+        "__struct_id": 512,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "nw_it_mneck014"
+        }
+      },
+      {
+        "__struct_id": 1024,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "nw_it_mbelt008"
         }
       }
     ]
@@ -187,7 +253,203 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 258
+          "value": 2
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 3
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 4
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 233
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 232
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 231
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 408
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 5
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 6
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 228
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 10
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 391
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 229
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 230
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 77
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 23
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 26
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 1089
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 28
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 32
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 234
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 392
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 227
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 40
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 109
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 115
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 45
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 46
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 153
         }
       }
     ]
@@ -195,7 +457,7 @@
   "FirstName": {
     "type": "cexolocstring",
     "value": {
-      "0": "Bartender"
+      "0": "Duergar Merchant"
     }
   },
   "fortbonus": {
@@ -208,15 +470,15 @@
   },
   "GoodEvil": {
     "type": "byte",
-    "value": 50
+    "value": 0
   },
   "HitPoints": {
     "type": "short",
-    "value": 20
+    "value": 150
   },
   "Int": {
     "type": "byte",
-    "value": 10
+    "value": 14
   },
   "Interruptable": {
     "type": "byte",
@@ -241,7 +503,7 @@
         },
         "InventoryRes": {
           "type": "resref",
-          "value": "goldpouch002"
+          "value": "smithhammer002"
         },
         "Pickpocketable": {
           "type": "byte",
@@ -258,13 +520,9 @@
       },
       {
         "__struct_id": 1,
-        "Dropable": {
-          "type": "byte",
-          "value": 1
-        },
         "InventoryRes": {
           "type": "resref",
-          "value": "x2_it_mpotion001"
+          "value": "goldpouch003"
         },
         "Pickpocketable": {
           "type": "byte",
@@ -281,21 +539,28 @@
       },
       {
         "__struct_id": 2,
-        "Dropable": {
-          "type": "byte",
-          "value": 1
-        },
         "InventoryRes": {
           "type": "resref",
-          "value": "nw_it_mpotion019"
-        },
-        "Pickpocketable": {
-          "type": "byte",
-          "value": 1
+          "value": "firethrowaxe004"
         },
         "Repos_PosX": {
           "type": "word",
           "value": 2
+        },
+        "Repos_Posy": {
+          "type": "word",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 3,
+        "InventoryRes": {
+          "type": "resref",
+          "value": "nw_it_mpotion012"
+        },
+        "Repos_PosX": {
+          "type": "word",
+          "value": 3
         },
         "Repos_Posy": {
           "type": "word",
@@ -312,15 +577,15 @@
   },
   "LawfulChaotic": {
     "type": "byte",
-    "value": 50
+    "value": 100
   },
   "Lootable": {
     "type": "byte",
-    "value": 0
+    "value": 1
   },
   "MaxHitPoints": {
     "type": "short",
-    "value": 28
+    "value": 210
   },
   "NaturalAC": {
     "type": "byte",
@@ -340,7 +605,7 @@
   },
   "Phenotype": {
     "type": "int",
-    "value": 0
+    "value": 2
   },
   "Plot": {
     "type": "byte",
@@ -348,11 +613,11 @@
   },
   "PortraitId": {
     "type": "word",
-    "value": 102
+    "value": 973
   },
   "Race": {
     "type": "byte",
-    "value": 6
+    "value": 0
   },
   "refbonus": {
     "type": "short",
@@ -424,7 +689,21 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
+          "value": 8
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
           "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 5
         }
       },
       {
@@ -452,42 +731,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 0
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 0
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 0
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 0
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 0
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 11
+          "value": 5
         }
       },
       {
@@ -578,7 +822,21 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
+          "value": 25
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
           "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 10
         }
       },
       {
@@ -599,7 +857,14 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 0
+          "value": 19
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 19
         }
       },
       {
@@ -613,7 +878,7 @@
   },
   "SoundSetFile": {
     "type": "word",
-    "value": 173
+    "value": 382
   },
   "SpecAbilityList": {
     "type": "list",
@@ -621,11 +886,11 @@
   },
   "StartingPackage": {
     "type": "byte",
-    "value": 82
+    "value": 4
   },
   "Str": {
     "type": "byte",
-    "value": 12
+    "value": 15
   },
   "Subrace": {
     "type": "cexostring",
@@ -662,29 +927,14 @@
         },
         "Value": {
           "type": "cexostring",
-          "value": "store_tavern001"
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Name": {
-          "type": "cexostring",
-          "value": "X2_L_SPAWN_USE_AMBIENT_IMMOBILE"
-        },
-        "Type": {
-          "type": "dword",
-          "value": 1
-        },
-        "Value": {
-          "type": "int",
-          "value": 1
+          "value": "store_udark002"
         }
       }
     ]
   },
   "WalkRate": {
     "type": "int",
-    "value": 4
+    "value": 7
   },
   "willbonus": {
     "type": "short",

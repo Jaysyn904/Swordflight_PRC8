@@ -1,14 +1,13 @@
 int StartingConditional()
 {
  object oPC=GetPCSpeaker();
- int nQuest=GetLocalInt(GetModule(),"WWOLFHUNT");
- object oArea=GetArea(oPC);
- string sArea=GetTag(oArea);
+ object oMap=GetItemPossessedBy(oPC,"umap003");
+ int nQuest=GetLocalInt(oPC,"NW_JOURNAL_ENTRYj_hidefort");
 
- if (sArea=="ar_drdquest001")
-  return FALSE;
+ if (nQuest > 2)
+  return TRUE;
 
- if (nQuest > 0)
+ if (GetIsObjectValid(oMap))
   return TRUE;
 
  return FALSE;

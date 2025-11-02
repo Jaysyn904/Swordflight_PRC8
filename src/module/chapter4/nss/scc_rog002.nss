@@ -1,4 +1,4 @@
-//Check if PC is a Rogue.
+//:: Check if PC is member of a roguish base class.
 //Also includes random factor.
 
 #include "prc_class_const"
@@ -6,9 +6,9 @@
 int StartingConditional()
 {
 	object oPC = GetPCSpeaker();
-	
-	int nRnd=d4();
 
+	int nRnd=d6();
+	
 	if (nRnd >1)
 		return FALSE;
 

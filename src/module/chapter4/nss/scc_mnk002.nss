@@ -5,7 +5,7 @@
 
 int StartingConditional()
 {
- int nRnd=d4();
+ int nRnd=d6();
 
 	if (nRnd >1)
 		return FALSE;

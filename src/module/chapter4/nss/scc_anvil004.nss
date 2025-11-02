@@ -6,14 +6,14 @@ int StartingConditional()
  object oItem=GetItemInSlot(INVENTORY_SLOT_RIGHTHAND,oPC);
  int nCrit=GetItemHasItemProperty(oItem,ITEM_PROPERTY_MASSIVE_CRITICALS);
  //int nType=IPGetIsBludgeoningWeapon(oItem);
- //int nGold=GetGold(oPC);
+ int nGold=GetGold(oPC);
  int nUpgrade=GetLocalInt(OBJECT_SELF,"UPGRADE");
 
- if (nUpgrade > 6)
+ if (nUpgrade > 10)
   return FALSE;
 
- //if (nGold < 1250)
-  //return FALSE;
+ if (nGold < 1250)
+  return FALSE;
 
  //if (nType==FALSE)
   //return FALSE;

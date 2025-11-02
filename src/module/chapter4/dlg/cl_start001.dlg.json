@@ -52,7 +52,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 2
+                "value": 4
               },
               "IsChild": {
                 "type": "byte",
@@ -106,7 +106,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You an alter the game difficulty, based on the number of allowable respawns, here. The respawn limit is unique to each chapter, and starts fresh in subsequent ones."
+            "0": "Welcome to Chapter Four of the Swordflight saga. Before beginning, please choose your desired settings for the respawn system. Note that the respawn limit applies only to this module: you will start fresh in subsequent chapters."
           }
         }
       },
@@ -143,103 +143,12 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 4
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
                 "value": 3
               },
               "IsChild": {
                 "type": "byte",
                 "value": 0
               }
-            }
-          ]
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Speaker": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "You an alter the game difficulty, based on the number of allowable respawns, here. The respawn limit is unique to each chapter, and starts fresh in subsequent ones."
-          }
-        }
-      },
-      {
-        "__struct_id": 2,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "RepliesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 8
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
             },
             {
               "__struct_id": 1,
@@ -249,22 +158,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 7
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 6
+                "value": 2
               },
               "IsChild": {
                 "type": "byte",
@@ -288,7 +182,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You an alter the game difficulty, based on the number of allowable respawns, here. The respawn limit is unique to each chapter, and starts fresh in subsequent ones."
+            "0": "Make your next selection to start the module proper. Normally one begins with a cutscene, but it is possible that players who are replaying or for some reason restarting the module might not want to sit through it every time."
           }
         }
       }
@@ -296,7 +190,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 195
+    "value": 139
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -325,7 +219,27 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
         },
         "Quest": {
           "type": "cexostring",
@@ -333,7 +247,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_start002"
         },
         "Sound": {
           "type": "resref",
@@ -342,12 +256,69 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Keep the default setting (<StartCheck>[Medium]</Start>) Maximum of 30 Respawns. Respawns penalize the player 25 XP/level)."
+            "0": "Difficult (Limited to a maximum of 16 respawns and each respawn penalizes the player 35 XP per level)."
           }
         }
       },
       {
         "__struct_id": 1,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_start004"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Medium (Limited to a maximum of 32 respawns and each respawn penalizes the player 25 XP per level)."
+          }
+        }
+      },
+      {
+        "__struct_id": 2,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -383,48 +354,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Easy]</Start> Maximum of 45 Respawns. Respawns penalize the player 10 XP/level."
-          }
-        }
-      },
-      {
-        "__struct_id": 2,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_start002"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Hard]</Start> Maximum of 15 Respawns.. Respawns penalize the player 35 XP/level."
+            "0": "Start while skipping the opening cutscene."
           }
         }
       },
@@ -456,7 +386,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_start005"
         },
         "Sound": {
           "type": "resref",
@@ -465,7 +395,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Keep the current setting (<StartCheck>[Hard]</Start>) Maximum of 15 Respawns. Respawns penalize the player 35 XP/level)."
+            "0": "Start Opening Cutscene."
           }
         }
       },
@@ -489,48 +419,27 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_start003"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Easy]</Start> Maximum of 45 Respawns. Respawns penalize the player 10 XP/level."
-          }
-        }
-      },
-      {
-        "__struct_id": 5,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
         },
         "Quest": {
           "type": "cexostring",
@@ -547,130 +456,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Medium]</Start> Maximum of 30 Respawns. Respawns penalize the player 25 XP/level."
-          }
-        }
-      },
-      {
-        "__struct_id": 6,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Keep the current setting (<StartCheck>[Easy]</Start>) Maximum of 45 Respawns. Respawns penalize the player 10 XP/level)."
-          }
-        }
-      },
-      {
-        "__struct_id": 7,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_start001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Medium]</Start> Maximum of 30 Respawns. Respawns penalize the player 25 XP/level."
-          }
-        }
-      },
-      {
-        "__struct_id": 8,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_start002"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Hard]</Start> Maximum of 15 Respawns.. Respawns penalize the player 35 XP/level."
+            "0": "Easy (Limited to a maximum of 48 respawns and each respawn penalizes the player 10 XP per level)."
           }
         }
       }
@@ -681,28 +467,6 @@
     "value": [
       {
         "__struct_id": 0,
-        "Active": {
-          "type": "resref",
-          "value": "scc_count002"
-        },
-        "Index": {
-          "type": "dword",
-          "value": 2
-        }
-      },
-      {
-        "__struct_id": 1,
-        "Active": {
-          "type": "resref",
-          "value": "scc_count001"
-        },
-        "Index": {
-          "type": "dword",
-          "value": 1
-        }
-      },
-      {
-        "__struct_id": 2,
         "Active": {
           "type": "resref",
           "value": ""

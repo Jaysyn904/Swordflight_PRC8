@@ -1,11 +1,12 @@
 void main()
 {
  object oPC=GetLastUnlocked();
+ int nXP=GetJournalQuestExperience("j_trapabyss");
 
  if (GetAssociateType(oPC) != ASSOCIATE_TYPE_NONE)
   oPC=GetMaster(oPC);
 
- SendMessageToPC(oPC,"You place the 'Orb of Sathras' in the indentation on the door, and this causes it to unlock.");
- AddJournalQuestEntry("j_sathrasorb",2,oPC);
- GiveXPToCreature(oPC,100);
+ AddJournalQuestEntry("j_trapabyss",3,oPC);
+ SendMessageToPC(oPC,"You have escaped.");
+ GiveXPToCreature(oPC,nXP);
 }

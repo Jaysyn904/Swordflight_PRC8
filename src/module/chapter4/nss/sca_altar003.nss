@@ -2,6 +2,7 @@ void main()
 {
  object oPC=GetPCSpeaker();
  object oStain=GetObjectByTag("pl_altarstain101");
+ int nXP=GetJournalQuestExperience("j_tyrshrine");
  int nAlign=GetGoodEvilValue(oPC);
 
  if (nAlign==100)
@@ -13,5 +14,5 @@ void main()
  AdjustAlignment(oPC,ALIGNMENT_GOOD,1);
 
  DestroyObject(oStain);
- GiveXPToCreature(oPC,50);
+ GiveXPToCreature(oPC,nXP/4);
 }

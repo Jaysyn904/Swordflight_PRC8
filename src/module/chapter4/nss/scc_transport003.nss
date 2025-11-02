@@ -1,14 +1,18 @@
 int StartingConditional()
 {
  object oPC=GetPCSpeaker();
- float fQuest=GetLocalFloat(GetModule(),"MAINQUEST");
- object oArea=GetArea(oPC);
- string sArea=GetTag(oArea);
+ object oMap=GetItemPossessedBy(oPC,"umap001");
+ object oSchnel=GetObjectByTag("schnella001");
 
- if (sArea=="ar_ambush002" || sArea=="ar_xsharpwood003")
+ object oZar=GetObjectByTag("zarala001");
+
+ if (GetAssociateType(oZar) != ASSOCIATE_TYPE_HENCHMAN)
   return FALSE;
 
- if (fQuest > 1.2)
+ if (GetAssociateType(oSchnel) != ASSOCIATE_TYPE_HENCHMAN)
+  return FALSE;
+
+ if (GetIsObjectValid(oMap))
   return TRUE;
 
  return FALSE;

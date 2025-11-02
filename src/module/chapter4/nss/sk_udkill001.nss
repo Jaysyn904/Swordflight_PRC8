@@ -1,4 +1,3 @@
-//Corpse remains visible after death
 const int EVENT_USER_DEFINED_PRESPAWN = 1510;
 const int EVENT_USER_DEFINED_POSTSPAWN = 1511;
 

@@ -12,7 +12,6 @@ void main()
  int nGold=2222+nRndA;
  int nWealth=GetGold(GetFirstPC());
  int nStart=GetLocalInt(GetModule(),"STARTGOLD");
- string sArea=GetTag(GetArea(OBJECT_SELF));
 
  if (nStart < 25000)
   nGold=nGold+250+d100();
@@ -28,9 +27,6 @@ void main()
 
  else if (nWealth < 10000)
   nGold=nGold*3;
-
- if (GetStringLeft(sArea,9)=="ar_dragon")
-  nGold=(nGold*5)+1000;
 
  if (nDone==TRUE)
   return;

@@ -1,21 +1,19 @@
+//1 hour=360.0
 void main()
 {
  object oPC=GetPCSpeaker();
- location lSpwn=GetLocation(GetObjectByTag("wp_arcquest003"));
- effect eVis=EffectVisualEffect(VFX_COM_CHUNK_STONE_MEDIUM);
- effect eSong=EffectVisualEffect(VFX_DUR_BARD_SONG);
- int nTry=GetLocalInt(OBJECT_SELF,"ATTEMPTS");
- int nPenalty=nTry * 50;
- int nXP=250-nPenalty;
+ object oZar=GetObjectByTag("zarala001");
+ int nSpCraft=GetSkillRank(SKILL_SPELLCRAFT,oPC);
+ effect eVis=EffectVisualEffect(VFX_IMP_HOLY_AID);
+ int nLimit=GetLocalInt(GetModule(),"BASERSPWNLIMIT");
+ int nPenalty=GetLocalInt(GetModule(),"BASERSPWNPEN");
 
- if (nXP < 15)
-  {
-   nXP=15;
-  }
-
- ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eVis,lSpwn);
- CreateObject(OBJECT_TYPE_PLACEABLE,"pl_bardchest001",lSpwn,TRUE);
- ApplyEffectAtLocation(DURATION_TYPE_TEMPORARY,eSong,lSpwn,3.0);
- GiveXPToCreature(oPC,nXP);
- SetLocalInt(OBJECT_SELF,"PCTALK",2);
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oPC);
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oZar);
+ SetLocalInt(GetModule(),"BASERSPWNLIMIT",nLimit+2);
+ SetLocalInt(GetModule(),"BASERSPWNPEN",nPenalty-2);
+ SendMessageToPC(oPC,"You use the crystal's power.");
+ GiveXPToCreature(oPC,150+nSpCraft+d10(2));
+ SetLocalInt(OBJECT_SELF,"PCTALK",3);
+ ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
 }

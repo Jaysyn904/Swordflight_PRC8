@@ -1,4 +1,5 @@
 #include "x2_inc_switches"
+#include "prc_misc_const"
 
 void main()
 {
@@ -30,7 +31,7 @@ void main()
    string sIDB=GetStringLeft(GetTag(oWeaponB),10);
 
    if (GetIsObjectValid(oWeaponA) && !GetWeaponRanged(oWeaponA) && nTypeA != BASE_ITEM_WHIP && nTypeA != BASE_ITEM_CLUB
-       && nTypeA != BASE_ITEM_QUARTERSTAFF && nTypeA != BASE_ITEM_MAGICSTAFF && sIDA != "vampkiller" && sIDA != "dragonfang")
+       && nTypeA != BASE_ITEM_NUNCHAKU && nTypeA != BASE_ITEM_QUARTERSTAFF && nTypeA != BASE_ITEM_MAGICSTAFF && sIDA != "vampkiller" && sIDA != "dragonfang")
     {
      if (nValueA > 100000 && nRndA > 29)
       {
@@ -74,7 +75,7 @@ void main()
     }
 
    if (GetIsObjectValid(oWeaponB) && !GetWeaponRanged(oWeaponB) && nTypeB != BASE_ITEM_WHIP && nTypeB != BASE_ITEM_CLUB
-        && nTypeB != BASE_ITEM_QUARTERSTAFF && nTypeA != BASE_ITEM_MAGICSTAFF && nTypeB != BASE_ITEM_TORCH
+        && nTypeB != BASE_ITEM_NUNCHAKU && nTypeB != BASE_ITEM_QUARTERSTAFF && nTypeA != BASE_ITEM_MAGICSTAFF && nTypeB != BASE_ITEM_TORCH
         && nTypeB != BASE_ITEM_SMALLSHIELD && nTypeB != BASE_ITEM_TOWERSHIELD && nTypeB != BASE_ITEM_LARGESHIELD && sIDB != "vampkiller" && sIDB != "dragonfang")
     {
      if (nValueB > 100000 && nRndB > 44)

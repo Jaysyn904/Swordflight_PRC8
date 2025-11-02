@@ -124,37 +124,37 @@ void main()
 
  if (GetHasFeat(FEAT_WEAPON_FOCUS_SHURIKEN,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_SHURIKEN,oPC))
   {
-   CreateItemOnObject("flamestar005",OBJECT_SELF,nRndF);
+   CreateItemOnObject("flamestar004",OBJECT_SELF,nRndF);
   }
 
  else if (GetHasFeat(FEAT_WEAPON_FOCUS_THROWING_AXE,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_THROWING_AXE,oPC))
   {
-   CreateItemOnObject("firethrowaxe005",OBJECT_SELF,nRndF);
+   CreateItemOnObject("firethrowaxe004",OBJECT_SELF,nRndF);
   }
 
  else if (GetHasFeat(FEAT_WEAPON_FOCUS_DART,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_DART,oPC))
   {
-   CreateItemOnObject("aciddart005",OBJECT_SELF,nRndF);
+   CreateItemOnObject("aciddart004",OBJECT_SELF,nRndF);
   }
 
  else if (GetHasFeat(FEAT_WEAPON_PROFICIENCY_EXOTIC,oPC) || GetHasFeat(FEAT_WEAPON_PROFICIENCY_MONK,oPC))
   {
-   CreateItemOnObject("flamestar005",OBJECT_SELF,nRndE);
+   CreateItemOnObject("flamestar004",OBJECT_SELF,nRndE);
   }
 
  else if (!GetHasFeat(FEAT_WEAPON_PROFICIENCY_MARTIAL,oPC))
   {
-   CreateItemOnObject("aciddart005",OBJECT_SELF,nRndE);
+   CreateItemOnObject("aciddart004",OBJECT_SELF,nRndE);
   }
 
  else if (nRndA==1)
   {
-   CreateItemOnObject("firethrowaxe005",OBJECT_SELF,nRndE);
+   CreateItemOnObject("firethrowaxe004",OBJECT_SELF,nRndE);
   }
 
  else
   {
-   CreateItemOnObject("aciddart005",OBJECT_SELF,nRndE);
+   CreateItemOnObject("aciddart004",OBJECT_SELF,nRndE);
   }
 
  SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);

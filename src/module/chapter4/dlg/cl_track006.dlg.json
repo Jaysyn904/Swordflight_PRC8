@@ -48,36 +48,6 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_tracker001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 2
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": "scc_gund001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
@@ -93,7 +63,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_henchchk001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -106,7 +76,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Tracks can be found on the forest floor here. They appear to indicate that humanoids creatures of varying sizes have been moving through this region in significant numbers. Tracks of various animals appear to also be present."
+            "0": "You notice some tracks left in the soil here, left by various creatures moving about. Unfortunately you lack sufficient competence as a tracker to learn anything particularly useful from them."
           }
         }
       },
@@ -143,22 +113,18 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 0
+                "value": 1
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": "sca_tracker005"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -166,12 +132,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": "gund001"
+          "value": ""
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Those tracks are mostly made by goblins and worgs. They're a lot of them operating in these woods, which is just what you'd expect as we approach their base, and also just what we're here to put an end to. Some older tracks made by critters like werewolves and gnolls, too. Probably the gobs have been taking over their territory.\""
+            "0": "You notice some tracks left in the soil here, apparently left by various strange beasts."
           }
         }
       },
@@ -223,7 +189,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_tracker001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -236,7 +202,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Closer examination of the tracks indicates that they have been left by goblinoid creatures, including a mix of regular goblins, hobgoblins and bugbears. Tracks left by wolf-like animals, perhaps worgs, are also present. As you move about looking at tracks, you find some belonging to other creatures, such as werewolves and gnolls, but these are older, suggesting these creatures have been avoiding this particular area more recently."
+            "0": "The tracks have been left by various peculiear animal species. They form a trail leading to a pool of water. Continued examination of the signs about indicate that many creatures of this plane have been drinking from that pool. Why do they prefer it over other sources of water? Perhaps there is something special about it. You could go and investigate."
           }
         }
       },
@@ -301,7 +267,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Tracks can be found on the forest floor here. Most have been left by goblinoid creatures, including a mix of regular goblins, hobgoblins and bugbears. Tracks left by wolf-like animals, perhaps worgs, are also present. Tracks belonging to other creatures, such as werewolves and gnolls, are also present, but these are older, suggesting these creatures have been avoiding this particular area more recently."
+            "0": "These tracks form a trail leading to a pool of water, suggesting many creatures are drinking there in preference to other water sources."
           }
         }
       }
@@ -309,7 +275,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 242
+    "value": 136
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -388,63 +354,6 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"Gund, what do you make of these tracks?\""
-          }
-        }
-      },
-      {
-        "__struct_id": 2,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
                 "value": 2
               },
               "IsChild": {
@@ -460,7 +369,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_tracker005"
         },
         "Sound": {
           "type": "resref",
@@ -491,6 +400,17 @@
       },
       {
         "__struct_id": 1,
+        "Active": {
+          "type": "resref",
+          "value": "scc_tracker001"
+        },
+        "Index": {
+          "type": "dword",
+          "value": 1
+        }
+      },
+      {
+        "__struct_id": 2,
         "Active": {
           "type": "resref",
           "value": ""

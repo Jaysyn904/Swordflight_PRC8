@@ -1,12 +1,12 @@
 /*Difficult Intelligence Check
-Returns true automatically if attribute is high enough (21+).
+Mental attributes get slightly easier check because only specialized classes will tend to have enhancement items for them.
+Returns true automatically if attribute is high enough (19+).
 Medium-range attribute has a random chance of success:
-20: c.92% chance of success.
-18-19: 75% chance of success.
-16-17: c.58% chance of success.
-14-15: c.42% chance of success.
-12-13: 25% chance of success.
-11: c.8% chance of success.
+18: 90% chance of success.
+16-17: 70% chance of success.
+14-15: 50% chance of success.
+12-13: 30% chance of success.
+11: 10% chance of success.
 No chance of success if attribute is not above average (i.e. > 10)*/
 
 int StartingConditional()
@@ -14,15 +14,15 @@ int StartingConditional()
  object oPC=GetPCSpeaker();
  int nInt=GetAbilityScore(oPC,ABILITY_INTELLIGENCE);
  int nMod=GetAbilityModifier(ABILITY_INTELLIGENCE,oPC)*2;
- int nRnd=d12()+nMod;
+ int nRnd=d10()+nMod;
 
- if (nInt >= 21)
+ if (nInt >= 19)
   return TRUE;
 
  if (nInt < 11)
   return FALSE;
 
- else if (nRnd >= 12)
+ else if (nRnd >= 10)
   return TRUE;
 
 

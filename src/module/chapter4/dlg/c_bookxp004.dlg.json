@@ -35,7 +35,7 @@
         },
         "Delay": {
           "type": "dword",
-          "value": 4294967295
+          "value": 0
         },
         "Quest": {
           "type": "cexostring",
@@ -91,12 +91,73 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "This bookcase is filled with books on various deities and powers exerting influence over the planes. Reading this material could enhance one's understanding of divine lore and spellcasting, whether one seeks alliances with the entities dealt with, or means to fight against their agendas. Naturally, though anyone might learn something, this information will be most useful to divine casters."
+            "0": "Many of the books lining these shelves concern topics of interest to adventurers, such as combat manuals, guides detailing the characteristics of various monstrous creatures, and histories of famous heroes."
           }
         }
       },
       {
         "__struct_id": 1,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 2
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "The books provide much valuable information related to adventuring, which you are confident will somewhat improve your own abilites as <CUSTOM106>."
+          }
+        }
+      },
+      {
+        "__struct_id": 2,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -144,7 +205,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 76
+    "value": 69
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -214,7 +275,23 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
         },
         "Quest": {
           "type": "cexostring",
@@ -222,7 +299,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_bookxp002"
+          "value": "sca_bookxp006"
         },
         "Sound": {
           "type": "resref",
@@ -231,7 +308,48 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Spend some time reading the material."
+            "0": "Spend some time studying the material."
+          }
+        }
+      },
+      {
+        "__struct_id": 2,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
           }
         }
       }
@@ -244,11 +362,11 @@
         "__struct_id": 0,
         "Active": {
           "type": "resref",
-          "value": "scc_count001"
+          "value": "scc_count002"
         },
         "Index": {
           "type": "dword",
-          "value": 1
+          "value": 2
         }
       },
       {

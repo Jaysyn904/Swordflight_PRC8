@@ -70,8 +70,8 @@ void main()
    break;
 
    case 4:
-   CreateItemOnObject("opal001",oSelf,d3()); //nw_it_gem005,1
-   //CreateItemOnObject("nw_it_gem009",oSelf,1);
+   CreateItemOnObject("nw_it_gem005",oSelf,1);
+   CreateItemOnObject("nw_it_gem009",oSelf,1);
    CreateItemOnObject("nw_it_mneck022",oSelf);
    break;
   }

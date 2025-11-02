@@ -1,8 +1,9 @@
 void main()
 {
  object oPC=GetPCSpeaker();
- object oNote=GetObjectByTag("wp_kozquest002");
+ object oZar=GetObjectByTag("zarala001");
 
- SetMapPinEnabled(oNote,1);
- GiveXPToCreature(oPC,50);
+ CreateItemOnObject("zefadpkg001",oZar);
+ SendMessageToPC(oPC,"You found something that may prove useful.");
+ GiveXPToCreature(oPC,100);
 }

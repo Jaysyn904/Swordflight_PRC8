@@ -1,4 +1,5 @@
 #include "x2_inc_switches"
+#include "prc_inc_racial"
 
 void main()
 {
@@ -11,7 +12,7 @@ void main()
    oPC=GetItemActivator();
    oItem=GetItemActivated();
    object oTarg=GetItemActivatedTarget();
-   int nRace=GetRacialType(oTarg);
+   int nRace=MyPRCGetRacialType(oTarg);
    effect eHurtA=EffectDamage(d12(8));
    effect eHurtB=EffectAttackDecrease(4);
    effect eHurtC=EffectACDecrease(4);

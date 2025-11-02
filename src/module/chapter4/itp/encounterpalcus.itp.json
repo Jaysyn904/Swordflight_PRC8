@@ -31,6 +31,121 @@
           "type": "byte",
           "value": 6
         },
+        "LIST": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Battle Devourer Encounter"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_devourer002"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Bebilith Encounter"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_demon004"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Drider Encounter"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_drider001"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Green Slime Encounter"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_grnslime001"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Spider Encounter"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_spider001"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Umber Hulk Encounter"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_umberhulk001"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Undead Hook Horror Encounter"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_hkhr003"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Undead Umber Hulk Encounter"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_umberhulk002"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Wight Encounter"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_wight001"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Wraith Encounter"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_wraith001"
+              }
+            }
+          ]
+        },
         "STRREF": {
           "type": "dword",
           "value": 4817
@@ -49,66 +164,33 @@
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
+                "value": "Air Elemental Encounter (Easy)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_elem007"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
                 "value": "Air Elemental Encounter (Hard)"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_elemental005"
+                "value": "enc_elem008"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Anti-Magic Golem Encounter"
+                "value": "Baatezu Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_amgolem001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Archer Horror Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_archerhh001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Arctic Dwarf Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_goodfrost002"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Barlgura Encounter (Easy)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_demon004"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Barlgura Encounter (Hard)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_demon005"
+                "value": "enc_baatezu001"
               }
             },
             {
@@ -148,7 +230,7 @@
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Beholder Encounter (Mage)"
+                "value": "Beholder Encounter (Normal)"
               },
               "RESREF": {
                 "type": "resref",
@@ -159,7 +241,7 @@
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Celestial Enounter (Easy)"
+                "value": "Celestial Encounter (Easy)"
               },
               "RESREF": {
                 "type": "resref",
@@ -170,7 +252,7 @@
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Celestial Enounter (Hard)"
+                "value": "Celestial Encounter (Hard)"
               },
               "RESREF": {
                 "type": "resref",
@@ -181,22 +263,88 @@
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Earth Elemental Encounter (Hard)"
+                "value": "Displacer Beast Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_elemental006"
+                "value": "enc_displacer001"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Ettercap Encounter"
+                "value": "Drow Encounter (Easy)"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_spider002"
+                "value": "enc_drow001"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Drow Encounter (Hard)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_drow002"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Duergar Encounter (Easy)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_duergar001"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Duergar Encounter (Hard)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_duergar002"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Earth Elemental Encounter (Easy)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_elem003"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Earth Elemental Encounter (Hard)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_elem004"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Fire Elemental Encounter (Easy)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_elem005"
               }
             },
             {
@@ -207,194 +355,161 @@
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_elemental007"
+                "value": "enc_elem006"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Ghoul & Wight Encounter"
+                "value": "Gelatinous Cube Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_ghoul001"
+                "value": "enc_cube001"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Goblin Encounter (Easy)"
+                "value": "Gray Render Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_goblin001"
+                "value": "enc_grender001"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Goblin Encounter (Hard)"
+                "value": "Heavy Golem Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_goblin002"
+                "value": "enc_golem002"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Goblin Encounter (Worg)"
+                "value": "Hook Horror Encounter (Easy)"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_goblin003"
+                "value": "enc_hkhr001"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Green Slime Encounter"
+                "value": "Hook Horror Encounter (Hard)"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_slime001"
+                "value": "enc_hkhr002"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Kobold Encounter (Easy)"
+                "value": "Krenshar Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_kobold001"
+                "value": "enc_krenshar001"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Kobold Encounter (Hard)"
+                "value": "Kuo Toa Encounter (Easy)"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_kobold002"
+                "value": "enc_kuotoa001"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Mind Flayer Encounter"
+                "value": "Kuo Toa Encounter (Hard)"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_illithid001"
+                "value": "enc_kuotoa002"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Mummy Encounter"
+                "value": "Mind Flayer Encounter (Easy)"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_mummy001"
+                "value": "enc_mflayer001"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Mummy Encounter (Easy)"
+                "value": "Mind Flayer Encounter (Hard)"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_mummy002"
+                "value": "enc_mflayer002"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Mustard Jelly Encounter"
+                "value": "Mohrg Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_slime002"
+                "value": "enc_mohrg001"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Orc Encounter (Easy)"
+                "value": "Round Golem Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_orc001"
+                "value": "enc_golem004"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Orc Encounter (Hard)"
+                "value": "Rust Monster Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_orc002"
+                "value": "enc_rustmonster0"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Phase Spider Encounter"
+                "value": "Servitor Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_spider001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Phoenix Guard Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_phoenix001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Plague Golem Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_golplague001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Regenerating Slime Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_slime003"
+                "value": "enc_kuotoa003"
               }
             },
             {
@@ -416,17 +531,6 @@
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_shadow003"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Shadow Encounter (Medium)"
-              },
-              "RESREF": {
-                "type": "resref",
                 "value": "enc_shadow002"
               }
             },
@@ -434,66 +538,22 @@
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Skeletal Devourer Encounter"
+                "value": "Shark Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_skeldvr001"
+                "value": "enc_shark001"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Skeleton Encounter (Basic)"
+                "value": "Skeleton Encounter"
               },
               "RESREF": {
                 "type": "resref",
                 "value": "enc_skeleton001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Skeleton Encounter (Extra)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_skeleton002"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Snow Elf Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_goodfrost001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Talos Cultists (Easy)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_talos001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Talos Cultists (Hard)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_talos002"
               }
             },
             {
@@ -522,11 +582,33 @@
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Undead Bird Encounter"
+                "value": "Troll Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_undeadbird00"
+                "value": "enc_troll001"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "War Horror Encounter"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_golem003"
+              }
+            },
+            {
+              "__struct_id": 0,
+              "NAME": {
+                "type": "cexostring",
+                "value": "Water Elemental Encounter (Easy)"
+              },
+              "RESREF": {
+                "type": "resref",
+                "value": "enc_elem001"
               }
             },
             {
@@ -537,62 +619,7 @@
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_elemental003"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Werewolf Encounter (Human Form)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_werewolf002"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Werewolf Encounter (Standard)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_werewolf001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Werewolf Ghost Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_werewolf003"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Wisp Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_wisp001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Wraith Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_wraith001"
+                "value": "enc_elem002"
               }
             }
           ]
@@ -620,99 +647,22 @@
                     "__struct_id": 0,
                     "NAME": {
                       "type": "cexostring",
-                      "value": "Adventurer Encounter"
+                      "value": "Elemental Encouner"
                     },
                     "RESREF": {
                       "type": "resref",
-                      "value": "enc_hunter001"
+                      "value": "enc_special101"
                     }
                   },
                   {
                     "__struct_id": 0,
                     "NAME": {
                       "type": "cexostring",
-                      "value": "Earth Elemental Encounter (Special)"
+                      "value": "Golem Encounter"
                     },
                     "RESREF": {
                       "type": "resref",
-                      "value": "enc_elemental008"
-                    }
-                  },
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Fey Encounter (Animal)"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "enc_fey003"
-                    }
-                  },
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Fey Encounter (Evil)"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "enc_fey001"
-                    }
-                  },
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Fey Encounter (Good)"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "enc_fey002"
-                    }
-                  },
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Goblin Encounter (Dead Magic)"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "enc_goblin004"
-                    }
-                  },
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Miscellaneous Mephit Encounter"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "enc_mephit004"
-                    }
-                  },
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Thrall Encounter (Special)"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "enc_illithid003"
-                    }
-                  },
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Vault Guardian Encounter"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "enc_skeleton004"
+                      "value": "enc_golemx001"
                     }
                   }
                 ]
@@ -727,6 +677,99 @@
               "ID": {
                 "type": "byte",
                 "value": 1
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Baatezu Encounter"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "enc_baatezu004"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Bat Encounter"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "enc_bat001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Celestial Encounter (Easy)"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "enc_celestial003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Celestial Encounter (Hard)"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "enc_celestial004"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Curst Guardian Encounter"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "enc_curst001"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Eilistraee Drow"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "enc_drow003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Hellhound Encounter"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "enc_baatezu005"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Imp Encounter"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "enc_baatezu006"
+                    }
+                  }
+                ]
               },
               "STRREF": {
                 "type": "dword",
@@ -786,62 +829,7 @@
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Air Elemental Encounter (Easy)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_elemental004"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Air/Ice/Water Mephit Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_mephit003"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Beetle Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_beetle001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Beetle Encounter (Tougher)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_beetle002"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Celestial Enounter (Lantern)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_celestial003"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Clay & Stone Golem Encounter"
+                "value": "Golem Encounter"
               },
               "RESREF": {
                 "type": "resref",
@@ -852,73 +840,51 @@
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Devourer Encounter"
+                "value": "Hellhound Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_illithid004"
+                "value": "enc_baatezu003"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Dire Wolf Encounter"
+                "value": "Imp Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_wolf001"
+                "value": "enc_baatezu002"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Dire Wolf Encounter (Infused)"
+                "value": "Intellect Devourer Encounter"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_wolf002"
+                "value": "enc_devourer001"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Drider Encounter"
+                "value": "Mephit Encounter (Air)"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_drider001"
+                "value": "enc_mephit004"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Drow Encounter (Easy)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_drow001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Drow Encounter (Less Easy)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_drow002"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Earth & Ooze Mephit Encounter"
+                "value": "Mephit Encounter (Earth)"
               },
               "RESREF": {
                 "type": "resref",
@@ -929,84 +895,18 @@
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Earth Elemental Encounter (Easy)"
+                "value": "Mephit Encounter (Flame)"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_elemental002"
+                "value": "enc_mephit003"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Fire & Magma Mephit Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_mephit001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Fire Beetle (Easy)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_firebeetle00"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Fire Beetle (Hard)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_firebeetl001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Fire Elemental Encounter (Easy)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_elemental001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Ghoul Encounter (Super Easy)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_ghoul002"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Gnoll Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_gnoll001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Salt Mephit Encounter"
+                "value": "Mephit Encounter (Ice)"
               },
               "RESREF": {
                 "type": "resref",
@@ -1017,18 +917,18 @@
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Skeleton Encounter (Weak)"
+                "value": "Mephit Encounter (Water)"
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_skeleton003"
+                "value": "enc_mephit001"
               }
             },
             {
               "__struct_id": 0,
               "NAME": {
                 "type": "cexostring",
-                "value": "Tanar'ri Encounter (Quasit)"
+                "value": "Quasit Encounter"
               },
               "RESREF": {
                 "type": "resref",
@@ -1043,51 +943,7 @@
               },
               "RESREF": {
                 "type": "resref",
-                "value": "enc_illithid002"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Troll Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_troll001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Umber Hulk Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_umberhulk001"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Wight Encounter (Super Easy)"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_ghoul003"
-              }
-            },
-            {
-              "__struct_id": 0,
-              "NAME": {
-                "type": "cexostring",
-                "value": "Wraith Spider Encounter"
-              },
-              "RESREF": {
-                "type": "resref",
-                "value": "enc_wspider001"
+                "value": "enc_mflayer003"
               }
             }
           ]

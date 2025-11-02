@@ -4,7 +4,7 @@ void main()
 {
  object oPC=GetPCSpeaker();
  object oItem=GetItemInSlot(INVENTORY_SLOT_RIGHTHAND,oPC);
- //int nUpgrade=GetLocalInt(OBJECT_SELF,"UPGRADE")+1;
+ int nUpgrade=GetLocalInt(OBJECT_SELF,"UPGRADE")+1;
  string sID=GetLocalString(OBJECT_SELF,"ACTIVEITEM");
 
  //Make sure PC has not altered his equipped weapon
@@ -17,11 +17,11 @@ void main()
  else
   {
    IPSafeAddItemProperty(oItem,ItemPropertyKeen(),0.0,X2_IP_ADDPROP_POLICY_REPLACE_EXISTING);
-   GiveXPToCreature(oPC,120);
+   GiveXPToCreature(oPC,90);
    AssignCommand(oPC,ActionPlayAnimation(ANIMATION_FIREFORGET_VICTORY2));
    PlaySound("sim_bonholy");
    location lPC=GetLocation(oPC);
    ApplyEffectAtLocation(DURATION_TYPE_INSTANT,EffectVisualEffect(VFX_IMP_BREACH),lPC);
-   //SetLocalInt(OBJECT_SELF,"UPGRADE",nUpgrade);
+   SetLocalInt(OBJECT_SELF,"UPGRADE",nUpgrade);
   }
 }

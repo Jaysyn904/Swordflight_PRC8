@@ -3,14 +3,13 @@ void main()
 {
  object oPC=GetClickingObject();
  string sTag="wp_"+GetTag(OBJECT_SELF);
- location lDest=GetLocation(GetObjectByTag(sTag));
- object oArea=GetArea(OBJECT_SELF);
- int nDead=GetLocalInt(OBJECT_SELF,"GOLEMDEAD");
- int nActive=GetLocalInt(oArea,"GOLEMOFF");
+ object oDest=GetObjectByTag(sTag);
+ location lDest=GetLocation(oDest);
+ object oDoor=GetNearestObject(OBJECT_TYPE_DOOR,oDest);
 
- if (nActive==FALSE && nDead==TRUE)
-  SpeakString("A field of magical force prevents you from going forward. There is no apparent way to deactivate or get past it.");
+ FullJump(oPC,lDest);
+ DelayCommand(2.5,FloatingTextStringOnCreature("Bizarrely, going through this door takes you to a location apparently not adjacent to it. Apparently you cannot rely on three-dimensional logic to apply in extra-planar realms.",oPC));
 
- else
-  FullJump(oPC,lDest);
+ if (!GetIsOpen(oDoor))
+  AssignCommand(oDoor,ActionOpenDoor(oDoor));
 }

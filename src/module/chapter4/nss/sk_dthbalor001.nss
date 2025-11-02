@@ -34,7 +34,7 @@ void main()
  object oPC=GetFirstPC();
 
  SendMessageToPC(oPC,"You have defeated a mighty Balor.");
- GiveXPToCreature(oPC,50); //100
+ GiveXPToCreature(oPC,100);
  // Call to allies to let them know we're dead
     SpeakString("NW_I_AM_DEAD", TALKVOLUME_SILENT_TALK);
 

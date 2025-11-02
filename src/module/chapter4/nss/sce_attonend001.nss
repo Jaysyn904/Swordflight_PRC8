@@ -6,8 +6,16 @@
 void main()
 {
  object oPC=GetPCSpeaker();
+ object oMar=GetNearestObjectByTag("marilith101");
 
  SetPlotFlag(OBJECT_SELF,FALSE);
+
+ if (GetIsObjectValid(oMar))
+  {
+   SetIsTemporaryEnemy(oMar);
+   SetIsTemporaryEnemy(oPC,oMar);
+   AssignCommand(oMar,ActionAttack(OBJECT_SELF));
+  }
 
  SetIsTemporaryEnemy(oPC);
  DetermineCombatRound();

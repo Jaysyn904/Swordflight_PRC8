@@ -1,7 +1,8 @@
 void main()
 {
- object oPC=GetPCSpeaker();
+ object oRun=GetNearestObjectByTag("wp_leavept001");
+ location lJump=GetLocation(GetObjectByTag("wp_dumppt001"));
 
- ActionMoveAwayFromObject(oPC);
- DestroyObject(OBJECT_SELF,7.5);
+ ActionMoveToObject(oRun,TRUE);
+ ActionJumpToLocation(lJump);
 }

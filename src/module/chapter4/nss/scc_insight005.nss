@@ -5,7 +5,7 @@ int StartingConditional()
  int nInt=GetAbilityModifier(ABILITY_INTELLIGENCE,oPC);
  int nScore=nWis+nInt;
 
- if (nScore > 5)
+ if (nScore > 4)
   return TRUE;
 
  return FALSE;

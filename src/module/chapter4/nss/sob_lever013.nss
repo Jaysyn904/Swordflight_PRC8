@@ -1,48 +1,43 @@
 void main()
 {
  object oPC=GetLastUsedBy();
- location lSelf=GetLocation(OBJECT_SELF);
- effect eVis;
- int nCount=GetLocalInt(OBJECT_SELF,"USECOUNT")+1;
- int nRnd=Random(3)+1;
+ object oSelf=OBJECT_SELF;
+ object oArea=GetArea(oSelf);
+ effect eDamageA=EffectDamage(d6(),DAMAGE_TYPE_MAGICAL);
+ effect eDamageB=EffectDamage(d6(6),DAMAGE_TYPE_ACID);
+ effect eHit=EffectVisualEffect(VFX_IMP_ACID_L);
+ effect eUnlock=EffectVisualEffect(VFX_IMP_KNOCK);
+ int nRed=GetLocalInt(oArea,"RED");
+ int nYellow=GetLocalInt(oArea,"YELLOW");
+ int nBlue=GetLocalInt(oArea,"BLUE");
+ object oDoor=GetObjectByTag("dr_aboleth031");
+ int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
 
- switch (nRnd)
+ ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
+
+ if (nDone==TRUE)
   {
-   case 1:
-   eVis=EffectVisualEffect(VFX_FNF_LOS_NORMAL_20);
-   break;
-
-   case 2:
-   eVis=EffectVisualEffect(VFX_FNF_SOUND_BURST);
-   break;
-
-   case 3:
-   eVis=EffectVisualEffect(VFX_FNF_MASS_MIND_AFFECTING);
-   break;
+   SpeakString("The door has been unlocked. There is no need to do anything more with this lever.");
   }
 
- if (nCount < 6)
+ else if (nBlue==2 && nYellow==2)
   {
-   ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
-   ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eVis,lSelf);
-   SpeakString("Operating the lever causes some sort of release of magical energy, but it appears to do nothing practical. It appears that with the passage of time this lever has ceased to do whatever it was meant to.");
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
-   SetLocalInt(OBJECT_SELF,"USECOUNT",nCount);
-
-   if (nCount==1)
-     GiveXPToCreature(oPC,25);
+   SetLocked(oDoor,FALSE);
+   DelayCommand(0.5,PlaySound("gui_picklockopen"));
+   DelayCommand(0.5,ApplyEffectToObject(DURATION_TYPE_INSTANT,eUnlock,oDoor));
+   SpeakString("You have unlocked this door!");
+   GiveXPToCreature(oPC,300);
+   SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
   }
 
  else
   {
-   ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
-   SpeakString("Operating the lever now no longer appears to do anything. The magical energies it once contained have apparently been expended.");
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
-
-   if (nCount==6)
-    {
-     GiveXPToCreature(oPC,50);
-     SetLocalInt(OBJECT_SELF,"USECOUNT",nCount);
-    }
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eDamageA,oPC);
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eDamageB,oPC);
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eHit,oPC);
+   PlayVoiceChat(VOICE_CHAT_PAIN2,oPC);
+   SpeakString("Magically charged acids spews out of the lever, a rather dramatic indication that you have not yet met the conditions under which it will work correctly.");
   }
+
+  ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
 }

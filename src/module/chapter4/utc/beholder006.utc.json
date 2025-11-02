@@ -14,7 +14,7 @@
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 29.0
+    "value": 27.0
   },
   "ClassList": {
     "type": "list",
@@ -112,6 +112,21 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
+                "value": 10
+              },
+              "SpellFlags": {
+                "type": "byte",
+                "value": 1
+              },
+              "SpellMetaMagic": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Spell": {
+                "type": "word",
                 "value": 86
               },
               "SpellFlags": {
@@ -157,22 +172,7 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 371
-              },
-              "SpellFlags": {
-                "type": "byte",
-                "value": 1
-              },
-              "SpellMetaMagic": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Spell": {
-                "type": "word",
-                "value": 143
+                "value": 107
               },
               "SpellFlags": {
                 "type": "byte",
@@ -317,7 +317,7 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 370
+                "value": 523
               },
               "SpellFlags": {
                 "type": "byte",
@@ -352,21 +352,6 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 52
-              },
-              "SpellFlags": {
-                "type": "byte",
-                "value": 1
-              },
-              "SpellMetaMagic": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Spell": {
-                "type": "word",
                 "value": 447
               },
               "SpellFlags": {
@@ -398,6 +383,21 @@
               "Spell": {
                 "type": "word",
                 "value": 447
+              },
+              "SpellFlags": {
+                "type": "byte",
+                "value": 1
+              },
+              "SpellMetaMagic": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Spell": {
+                "type": "word",
+                "value": 127
               },
               "SpellFlags": {
                 "type": "byte",
@@ -417,7 +417,7 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 2
+                "value": 25
               },
               "SpellFlags": {
                 "type": "byte",
@@ -432,7 +432,7 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 25
+                "value": 440
               },
               "SpellFlags": {
                 "type": "byte",
@@ -592,7 +592,7 @@
   },
   "CRAdjust": {
     "type": "int",
-    "value": 1
+    "value": -1
   },
   "CurrentHitPoints": {
     "type": "short",
@@ -609,7 +609,7 @@
   "Description": {
     "type": "cexolocstring",
     "value": {
-      "0": "Beholders are intelligent Aberrations, whose most notable physical feature is their multiplicity of eyes, a large central one and a smaller one at the end of each of ten tentacles. All these eyes can release powerful magic of various types, making Beholders very dangerous foes. Naturally imbued with powers of levitation and telekinesis, Beholders have no need for limbs of the typical kind. They typically reside in underground caverns that they have carved out themselves using disintegration rays released from their eyes."
+      "0": "Beholders are intelligent Aberrations, whose most notable physical feature is their multiplicity of eyes, a large central one and a smaller one at the end of each of ten tentacles. All these eyes can release powerful magic of various types, making Beholders very dangerous foes. Naturally imbued with powers of levitation and telekinesis, Beholders have no need for limbs of the typical kind. They typically reside in underground caverns that they have carved out themsleves using disintegration rays released from their eyes."
     }
   },
   "Dex": {
@@ -631,13 +631,6 @@
         }
       },
       {
-        "__struct_id": 64,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "x2_it_mcloak006"
-        }
-      },
-      {
         "__struct_id": 128,
         "EquippedRes": {
           "type": "resref",
@@ -648,7 +641,7 @@
         "__struct_id": 256,
         "EquippedRes": {
           "type": "resref",
-          "value": "specnpcring003"
+          "value": "x2_it_mring012"
         }
       },
       {
@@ -699,6 +692,13 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
+          "value": 7
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
           "value": 228
         }
       },
@@ -714,13 +714,6 @@
         "Feat": {
           "type": "word",
           "value": 12
-        }
-      },
-      {
-        "__struct_id": 1,
-        "Feat": {
-          "type": "word",
-          "value": 399
         }
       },
       {
@@ -749,6 +742,13 @@
         "Feat": {
           "type": "word",
           "value": 945
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 170
         }
       },
       {
@@ -784,7 +784,7 @@
   "FirstName": {
     "type": "cexolocstring",
     "value": {
-      "0": "Beholder Necromancer"
+      "0": "Beholder Mage"
     }
   },
   "fortbonus": {

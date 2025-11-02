@@ -41,25 +41,25 @@ void main()
     if(GetIsPC(oKiller) && GetAlignmentGoodEvil(oKiller)==ALIGNMENT_GOOD)
     {
      AdjustAlignment(oKiller, ALIGNMENT_EVIL, 3);
-     FloatingTextStringOnCreature("You have killed someone with questionable justification.",oKiller);
+     FloatingTextStringOnCreature("You have destroyed another's property and disrupted a peaceful marketplace.",oKiller);
     }
 
     else if(GetIsPC(oKiller) && GetAlignmentGoodEvil(oKiller)==ALIGNMENT_NEUTRAL)
     {
      AdjustAlignment(oKiller, ALIGNMENT_EVIL, 2);
-     FloatingTextStringOnCreature("You have killed someone with questionable justification.",oKiller);
+     FloatingTextStringOnCreature("You have destroyed another's property and disrupted a peaceful markeplace.",oKiller);
     }
 
     else if(GetIsPC(oKiller) && GetAlignmentGoodEvil(oKiller)==ALIGNMENT_EVIL)
     {
      AdjustAlignment(oKiller, ALIGNMENT_EVIL, 1);
-     FloatingTextStringOnCreature("You have killed someone with questionable justification.",oKiller);
+     FloatingTextStringOnCreature("You have destroyed another's property and disrupted a peaceful marketplace.",oKiller);
     }
 
    if (!GetIsPC(oKiller) && GetAssociateType(OBJECT_SELF)==ASSOCIATE_TYPE_DOMINATED && GetIsPC(GetMaster(OBJECT_SELF)))
     {
      AdjustAlignment(GetMaster(OBJECT_SELF),ALIGNMENT_EVIL,1+d2());
-     FloatingTextStringOnCreature("You have led someone to his death with questionable justification.",GetMaster(OBJECT_SELF));
+     FloatingTextStringOnCreature("You have led an innocent to his death.",GetMaster(OBJECT_SELF));
     }
 
    /*if (GetIsPC(oKiller) && GetAssociateType(oKel)==ASSOCIATE_TYPE_HENCHMAN && !GetIsDead(oKel)

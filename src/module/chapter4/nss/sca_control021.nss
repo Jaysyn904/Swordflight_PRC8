@@ -1,11 +1,11 @@
 void main()
 {
- object oPC=GetPCSpeaker();
- int nAlign=GetGoodEvilValue(oPC);
- int nBonus=(100-nAlign)/2;
+ string sDigitA=IntToString(GetLocalInt(OBJECT_SELF,"DIGITA"));
+ string sDigitB=IntToString(GetLocalInt(OBJECT_SELF,"DIGITB"));
+ string sDigitC=IntToString(0);
+ string sToken=sDigitA+sDigitB+sDigitC;
 
- ExecuteScript("s_summon002",oPC);
- GiveXPToCreature(oPC,25+nBonus);
- AdjustAlignment(oPC,ALIGNMENT_EVIL,3);
- SetLocalInt(OBJECT_SELF,"PCTALK",2);
+ SetLocalInt(OBJECT_SELF,"DIGITC",0);
+ SetCustomToken(201,sToken);
+ SetLocalInt(OBJECT_SELF,"PCTALK",1);
 }

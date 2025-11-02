@@ -52,36 +52,6 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 2
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": "scc_zarchk003"
-              },
-              "Index": {
-                "type": "dword",
                 "value": 1
               },
               "IsChild": {
@@ -90,7 +60,7 @@
               }
             },
             {
-              "__struct_id": 3,
+              "__struct_id": 1,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -108,7 +78,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_henchchk001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -121,7 +91,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Through the flickering magical lights, you discern a control panel that would be invisible to anyone without a sense for the arcane. The levers and gears adorning the panel presumably allow one to manipulate magical energies in some useful way."
+            "0": "In this room, you find this large control panel and various strange devices. There is no clue as to what the purpose of any of them might be."
           }
         }
       },
@@ -158,38 +128,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
                 "value": 2
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
-              "__struct_id": 2,
+              "__struct_id": 1,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -211,7 +158,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_control003"
+          "value": "sca_control046"
         },
         "Sound": {
           "type": "resref",
@@ -224,7 +171,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Zarala spends a little time examining the controls. \"Let's see...maybe if I do this...\" Some energies are released from the device, and blast you. \"Oops, guess that was wrong. Sorry, this isn't really a kind of magic I'm familiar with. I doubt I can help you.\""
+            "0": "Your manipulations of the controls cause various strange lights and sounds. They have no apparent purpose, but appear harmless at least."
           }
         }
       },
@@ -261,37 +208,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 3
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": "scc_zarchk003"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
+                "value": 2
               },
               "IsChild": {
                 "type": "byte",
@@ -303,7 +220,7 @@
               }
             },
             {
-              "__struct_id": 3,
+              "__struct_id": 1,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -325,7 +242,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_control003"
+          "value": "sca_control045"
         },
         "Sound": {
           "type": "resref",
@@ -338,7 +255,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> Not only do you fail to determine a useful way of employing the controls, but your fumbling with them causes a dangerous blast of magic to be released from the device."
+            "0": "Your manipulations of the controls cause various strange lights and sounds. They have no apparent purpose, but appear harmless at least."
           }
         }
       },
@@ -375,7 +292,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 6
+                "value": 2
               },
               "IsChild": {
                 "type": "byte",
@@ -409,7 +326,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_control002"
+          "value": "sca_control044"
         },
         "Sound": {
           "type": "resref",
@@ -422,7 +339,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> By examining the controls, you ascertain the way they were probably meant to be used. Likely this could produce some useful effect. From our experience with similar devices, it will probably transport you somewhere or perhaps open a portal, perhaps giving you access to an otherwise restricted section of the fortress."
+            "0": "One of the nearby devices shoots a harmful beam at you!"
           }
         }
       },
@@ -459,7 +376,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 6
+                "value": 2
               },
               "IsChild": {
                 "type": "byte",
@@ -493,7 +410,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_control002"
+          "value": "sca_control043"
         },
         "Sound": {
           "type": "resref",
@@ -506,7 +423,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> By examining the magical currents flowing around the control panel, you ascertain a way to use the controls to open a temporary portal to a nearby point, probably an otherwise restricted section of this fortress."
+            "0": "One of the nearby devices shoots a harmful beam at you!"
           }
         }
       },
@@ -543,25 +460,6 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 6
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
                 "value": 0
               },
               "IsChild": {
@@ -577,7 +475,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_control002"
+          "value": "sca_control047"
         },
         "Sound": {
           "type": "resref",
@@ -590,7 +488,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> By examining the controls, you ascertain the way they were probably meant to be used. Likely this could produce some useful effect. From our experience with similar devices, it will probably transport you somewhere or perhaps open a portal, perhaps giving you access to an otherwise restricted section of the fortress."
+            "0": "Some sort of energy is released, and appears to confer some beneficial effects on you. These are probably temporary, but nevertheless a gratifying result. However, this appears to have used up some sort of charge contained by the devices about. Further manipulations of the controls prove to have no effect at all."
           }
         }
       },
@@ -627,105 +525,6 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 6
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 0
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_control002"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Speaker": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Success]</Start> By examining the magical currents flowing around the control panel, you ascertain a way to use the controls to open a temporary portal to a nearby point, probably an otherwise restricted section of this fortress."
-          }
-        }
-      },
-      {
-        "__struct_id": 7,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "RepliesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 6
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
                 "value": 0
               },
               "IsChild": {
@@ -754,7 +553,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You have determined the correct way to operate the controls, and that doing so should transport you to a nearby point, an otherwise restricted section of this fortress."
+            "0": "You seem to have exhausted some sort of charge contained by the devices about. Manipulating the controls no longer has any effect."
           }
         }
       }
@@ -762,7 +561,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 362
+    "value": 180
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -837,6 +636,66 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
+                "value": "scc_control002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 5
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_rnd4"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 4
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": "scc_rnd4"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 3
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": "scc_rnd4"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 2
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 4,
+              "Active": {
+                "type": "resref",
                 "value": ""
               },
               "Index": {
@@ -856,7 +715,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_oncedone003"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -865,7 +724,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Zarala, can you make anything of this?\""
+            "0": "Randomly operate various controls to see what happens."
           }
         }
       },
@@ -894,7 +753,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkumd003"
+                "value": "scc_control002"
               },
               "Index": {
                 "type": "dword",
@@ -902,147 +761,18 @@
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 2
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_trycount001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Use Magic Device]</Start> Attempt to determine how the controls should be operated."
-          }
-        }
-      },
-      {
-        "__struct_id": 3,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkumd002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 3
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 2
-              },
-              "IsChild": {
-                "type": "byte",
                 "value": 1
               },
               "LinkComment": {
                 "type": "cexostring",
                 "value": ""
               }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_trycount001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Use Magic Device]</Start>Try again."
-          }
-        }
-      },
-      {
-        "__struct_id": 4,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
+            },
             {
-              "__struct_id": 0,
+              "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkspcft002"
+                "value": "scc_rnd4"
               },
               "Index": {
                 "type": "dword",
@@ -1050,18 +780,60 @@
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
-              "__struct_id": 1,
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": "scc_rnd4"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 3
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": "scc_rnd4"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 2
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 4,
               "Active": {
                 "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 2
+                "value": 1
               },
               "IsChild": {
                 "type": "byte",
@@ -1080,7 +852,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_trycount001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -1089,124 +861,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Spellcraft]</Start> Try again."
-          }
-        }
-      },
-      {
-        "__struct_id": 5,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkspcft003"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 6
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 2
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_trycount001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Spellcraft]</Start> Attempt to determine how the controls should be operated."
-          }
-        }
-      },
-      {
-        "__struct_id": 6,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_jump001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartAction>[Operate the controls.]</Start>"
+            "0": "Continue to randomly operate controls."
           }
         }
       }
@@ -1223,7 +878,7 @@
         },
         "Index": {
           "type": "dword",
-          "value": 7
+          "value": 6
         }
       },
       {

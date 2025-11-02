@@ -1,4 +1,4 @@
-//Check to see if character has a class with divinely granted powers.
+//Check if PC is a divine spellcaster
 
 #include "prc_class_const"
 
@@ -114,5 +114,4 @@ int StartingConditional()
 		return TRUE;
 
  return FALSE;
- 
 }

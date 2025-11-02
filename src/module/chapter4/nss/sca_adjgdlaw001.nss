@@ -23,7 +23,6 @@ void main()
    SendMessageToPC(oPC,"XP Boost for reinforcing a perfectly lawful alignment.");
   }
 
-
  AdjustAlignment(oPC,ALIGNMENT_GOOD,1);
  AdjustAlignment(oPC,ALIGNMENT_LAWFUL,1);
 }

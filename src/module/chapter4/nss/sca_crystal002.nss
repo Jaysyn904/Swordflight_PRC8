@@ -1,18 +1,37 @@
+//1 hour=360.0
 void main()
 {
  object oPC=GetPCSpeaker();
- int nCount=GetLocalInt(OBJECT_SELF,"PCTALK")+1;
- int nTry=GetLocalInt(OBJECT_SELF,"ATTEMPTS");
- int nPenalty=nTry * 25;
- int nXP=150-nPenalty;
+ object oZar=GetObjectByTag("zarala001");
+ object oSchnel=GetObjectByTag("schnella001");
+ effect eCon=SupernaturalEffect(EffectAbilityIncrease(ABILITY_CONSTITUTION,5));
+ effect eReg=SupernaturalEffect(EffectRegenerate(1,6.0));
+ float fTime=4320.0;
+ int nSpCraft=GetSkillRank(SKILL_SPELLCRAFT,oPC);
+ effect eVis=EffectVisualEffect(VFX_IMP_HOLY_AID);
 
- if (nXP < 25)
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oPC);
+
+ ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eCon,oPC,fTime);
+ ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eReg,oPC,fTime);
+
+
+ if (GetAssociateType(oZar)==ASSOCIATE_TYPE_HENCHMAN)
   {
-   nXP=25;
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oZar);
+   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eCon,oZar,fTime);
+   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eReg,oZar,fTime);
   }
 
- SendMessageToPC(oPC,"You have made progress in activating this device.");
- GiveXPToCreature(oPC,nXP);
- SetLocalInt(OBJECT_SELF,"PCTALK",nCount);
- SetLocalInt(OBJECT_SELF,"ATTEMPTS",0);
+ if (GetAssociateType(oSchnel)==ASSOCIATE_TYPE_HENCHMAN)
+  {
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oSchnel);
+   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eCon,oSchnel,fTime);
+   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eReg,oSchnel,fTime);
+  }
+
+ SendMessageToPC(oPC,"You use the crystal's power.");
+ GiveXPToCreature(oPC,150+nSpCraft+d10(2));
+ SetLocalInt(OBJECT_SELF,"PCTALK",3);
+ ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
 }

@@ -1,8 +1,8 @@
 void main()
 {
  object oPC=GetPCSpeaker();
- int nXP=GetLocalInt(OBJECT_SELF,"MYXP");
+ int nXP=30+d6();
 
- SendMessageToPC(oPC,"You uncovered some interesting information.");
+ SendMessageToPC(oPC,"You discovered some information.");
  GiveXPToCreature(oPC,nXP);
 }

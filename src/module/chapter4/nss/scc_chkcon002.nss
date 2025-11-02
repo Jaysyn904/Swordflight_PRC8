@@ -1,30 +1,18 @@
-/*Medium Constitution Check
-Returns true automatically if attribute is high enough (21+).
-Medium-range attribute has a random chance of success:
-20: c.92% chance of success.
-18-19: 75% chance of success.
-16-17: c.58% chance of success.
-14-15: c.42% chance of success.
-12-13: 25% chance of success.
-11: c.8% chance of success.
-No chance of success if attribute is not above average (i.e. > 10)*/
-
+//Medium Concentration Check
 int StartingConditional()
 {
  object oPC=GetPCSpeaker();
- int nInt=GetAbilityScore(oPC,ABILITY_CONSTITUTION);
- int nMod=GetAbilityModifier(ABILITY_CONSTITUTION,oPC)*2;
- int nRnd=d12()+nMod;
+ int nBonus=GetSkillRank(SKILL_CONCENTRATION,oPC);
+ int nLevel=GetHitDice(oPC);
+ float fAdjustA=IntToFloat(nLevel)/2.0;
+ //float fAdjustB=IntToFloat(nLevel)/7.5;
+ int nAdjustA=FloatToInt(fAdjustA);
+ int nAdjustB=d3();//FloatToInt(fAdjustB)+1;
 
- if (nInt >= 21)
+ int nDC=(nAdjustA+nAdjustB+13);
+
+ if ((d20()+nBonus) >= nDC)
   return TRUE;
-
- if (nInt < 11)
-  return FALSE;
-
- else if (nRnd >= 12)
-  return TRUE;
-
 
  return FALSE;
 }

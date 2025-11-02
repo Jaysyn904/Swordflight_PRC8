@@ -78,7 +78,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_boat002"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -91,7 +91,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "A rowboat sits by the side of this underground lake. It appears not to have been used in some time, but is still functional. Perhaps it could serve you better than whoever abandoned it here."
+            "0": "A rowboat sits here. It would be easy to push it into, and attempt to cross, the nearby body of water. It looks like it has been in recent use so one can presume that additional sections of this stronghold can be found across this underground lake."
           }
         }
       },
@@ -128,15 +128,11 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 1
+                "value": 3
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
@@ -147,15 +143,11 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 0
+                "value": 2
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             }
           ]
@@ -175,7 +167,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "A rowboat sits by the side of this underground lake."
+            "0": "You could use this rowboat to cross to the other side of this underground lake."
           }
         }
       }
@@ -183,7 +175,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 66
+    "value": 80
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -229,7 +221,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Stay on this side of the lake for now."
+            "0": "Remain here."
           }
         }
       },
@@ -261,7 +253,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_boat001"
+          "value": "sca_jump002"
         },
         "Sound": {
           "type": "resref",
@@ -270,7 +262,89 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Use the boat to travel to the other side of the lake."
+            "0": "Use the boat and cross the lake."
+          }
+        }
+      },
+      {
+        "__struct_id": 2,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Remain here."
+          }
+        }
+      },
+      {
+        "__struct_id": 3,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_jump001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Use the boat and cross the lake."
           }
         }
       }
@@ -283,7 +357,7 @@
         "__struct_id": 0,
         "Active": {
           "type": "resref",
-          "value": "scc_boat001"
+          "value": "scc_count001"
         },
         "Index": {
           "type": "dword",

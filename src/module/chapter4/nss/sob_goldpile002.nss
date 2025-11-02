@@ -13,24 +13,19 @@ void main()
 {
     int nWealth=GetGold(GetFirstPC());
     int nStart=GetLocalInt(GetModule(),"STARTGOLD");
-    int nLevel=GetHitDice(GetFirstPC());
-    string sArea=GetTag(GetArea(OBJECT_SELF));
 
     int nDoOnce = GetLocalInt(OBJECT_SELF, "DO_ONCE");
     if(nDoOnce == 1)
         return;
     SetLocalInt(OBJECT_SELF, "DO_ONCE", 1);
 
-    int nStack = Random(400) + 200 + (nLevel *2); //(200), 100
+    int nStack = Random(200) + 100;
 
     if (nStart < 25000)
-      nStack=nStack+30+d12(); //25, d10()
+      nStack=nStack+25+d10();
 
     if (nWealth < 25000)
-      nStack=nStack+30+d12();
-
-    if (GetStringLeft(sArea,9)=="ar_dragon")
-     nStack=(nStack*4)+500;
+      nStack=nStack+25+d10();
 
     //CreateItemOnObject("nw_it_gold001", OBJECT_SELF, nStack);
     GiveGoldToCreature(GetLastOpenedBy(), nStack);

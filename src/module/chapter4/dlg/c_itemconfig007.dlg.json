@@ -52,6 +52,81 @@
               },
               "Index": {
                 "type": "dword",
+                "value": 13
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 10
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 7
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 4
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 4,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 5,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
                 "value": 0
               },
               "IsChild": {
@@ -76,7 +151,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You need to find all three pieces before you can assemble this weapon."
+            "0": "Various objects have been laid out on this anvil: mainly axe blades and hafts of various lengths. They appear to be components in the process of being assembled into a weapon or weapons, specifically axes of perhaps various types, as well as magical runes for enchanting weapons. You could attempt to assemble a weapon (the runes are not sufficiently numerous to allow for more than one weapon with worthwhile enhancements) from them yourself, and would be able to customize the type produced to some extent."
           }
         }
       },
@@ -113,67 +188,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 11
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 8
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 5
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
                 "value": 2
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 4,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
               },
               "IsChild": {
                 "type": "byte",
@@ -184,7 +199,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_count001"
         },
         "Sound": {
           "type": "resref",
@@ -197,7 +212,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You have found all three of the separated parts of the mighty ranged weapon \"Storm Thrower.\" The magic of this weapon allows limited alterations to its form, giving you the opportunity to choose precisely what sort of missile weapon you end up with. Skill in the crafting of weapons will allow you to make the end product even more potent, though you are sure to get a weapon of considerable power regardless."
+            "0": "<StartCheck>[Failure]</Start> You prove unable to craft anything useful, and actually end up ruining some of the components you were working with in the process."
           }
         }
       },
@@ -245,7 +260,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_itemconf054"
+          "value": "sca_itemconf031"
         },
         "Sound": {
           "type": "resref",
@@ -258,7 +273,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> You successfully construct Storm Thrower in the desired version, and while it is clearly a significantly enhanced weapon, you get the feeling that it could have been a little more powerful."
+            "0": "<StartCheck>[Success]</Start> A very powerful double-bladed axe has been crafted from the components found here."
           }
         }
       },
@@ -295,7 +310,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -306,7 +321,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_itemconf053"
+          "value": "sca_count001"
         },
         "Sound": {
           "type": "resref",
@@ -319,7 +334,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> You successfully construct Storm Thrower in the desired version, and at its maximum power."
+            "0": "<StartCheck>[Failure]</Start> You prove unable to craft anything useful, and actually end up ruining some of the components you were working with in the process."
           }
         }
       },
@@ -367,7 +382,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_itemconf052"
+          "value": "sca_itemconf030"
         },
         "Sound": {
           "type": "resref",
@@ -380,7 +395,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> You successfully construct Storm Thrower in the desired version, and while it is clearly a significantly enhanced weapon, you get the feeling that it could have been a little more powerful."
+            "0": "<StartCheck>[Success]</Start> A very powerful greataxe has been crafted from the components found here."
           }
         }
       },
@@ -417,7 +432,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 7
+                "value": 8
               },
               "IsChild": {
                 "type": "byte",
@@ -428,7 +443,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_itemconf051"
+          "value": "sca_count001"
         },
         "Sound": {
           "type": "resref",
@@ -441,7 +456,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> You successfully construct Storm Thrower in the desired version, and at its maximum power."
+            "0": "<StartCheck>[Failure]</Start> You prove unable to craft anything useful, and actually end up ruining some of the components you were working with in the process."
           }
         }
       },
@@ -489,7 +504,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_itemconf050"
+          "value": "sca_itemconf029"
         },
         "Sound": {
           "type": "resref",
@@ -502,7 +517,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> You successfully construct Storm Thrower in the desired version, and while it is clearly a significantly enhanced weapon, you get the feeling that it could have been a little more powerful."
+            "0": "<StartCheck>[Success]</Start> A very powerful waraxe has been crafted from the components found here."
           }
         }
       },
@@ -539,7 +554,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 10
+                "value": 11
               },
               "IsChild": {
                 "type": "byte",
@@ -550,7 +565,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_itemconf049"
+          "value": "sca_count001"
         },
         "Sound": {
           "type": "resref",
@@ -563,7 +578,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> You successfully construct Storm Thrower in the desired version, and at its maximum power."
+            "0": "<StartCheck>[Failure]</Start> You prove unable to craft anything useful, and actually end up ruining some of the components you were working with in the process."
           }
         }
       },
@@ -611,7 +626,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_itemconf048"
+          "value": "sca_itemconf028"
         },
         "Sound": {
           "type": "resref",
@@ -624,7 +639,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> You successfully construct Storm Thrower in the desired version, and while it is clearly a significantly enhanced weapon, you get the feeling that it could have been a little more powerful."
+            "0": "<StartCheck>[Success]</Start> A very powerful handaxe has been crafted from the components found here."
           }
         }
       },
@@ -661,7 +676,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 13
+                "value": 14
               },
               "IsChild": {
                 "type": "byte",
@@ -672,7 +687,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_itemconf047"
+          "value": "sca_count001"
         },
         "Sound": {
           "type": "resref",
@@ -685,7 +700,158 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> You successfully construct Storm Thrower in the desired version, and at its maximum power."
+            "0": "<StartCheck>[Failure]</Start> You prove unable to craft anything useful, and actually end up ruining some of the components you were working with in the process."
+          }
+        }
+      },
+      {
+        "__struct_id": 10,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 15
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_itemconf027"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Success]</Start> A very powerful battleaxe has been crafted from the components found here."
+          }
+        }
+      },
+      {
+        "__struct_id": 11,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": []
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "You failed to craft a weapon, and ruined some of the components in the process. There is nothing further that can be done here."
+          }
+        }
+      },
+      {
+        "__struct_id": 12,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": []
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Having successfully crafted a weapon, there is nothing further to be done here."
           }
         }
       }
@@ -693,7 +859,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 327
+    "value": 376
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -763,57 +929,16 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Do nothing with the components for now."
-          }
-        }
-      },
-      {
-        "__struct_id": 2,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
           "value": [
             {
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkcftw103"
+                "value": "scc_chkcftw002"
               },
               "Index": {
                 "type": "dword",
-                "value": 3
+                "value": 2
               },
               "IsChild": {
                 "type": "byte",
@@ -828,7 +953,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 2
+                "value": 1
               },
               "IsChild": {
                 "type": "byte",
@@ -852,7 +977,48 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Construct a Heavy Crossbow vesion of Storm Thrower."
+            "0": "<StartCheck>[Craft Weapon]</Start> Attempt to craft a double-bladed axe."
+          }
+        }
+      },
+      {
+        "__struct_id": 2,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
           }
         }
       },
@@ -893,12 +1059,84 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "Take the weapon and leave."
           }
         }
       },
       {
         "__struct_id": 4,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcftw002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 4
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 3
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Craft Weapon]</Start> Attempt to craft a greataxe."
+          }
+        }
+      },
+      {
+        "__struct_id": 5,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -935,78 +1173,6 @@
           "type": "cexolocstring",
           "value": {
             "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 5,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkcftw103"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 5
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 4
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Construct a Light Crossbow vesion of Storm Thrower."
           }
         }
       },
@@ -1047,12 +1213,84 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "Take the weapon and leave."
           }
         }
       },
       {
         "__struct_id": 7,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcftw002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 6
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 5
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Craft Weapon]</Start> Attempt to craft a Dwarven waraxe."
+          }
+        }
+      },
+      {
+        "__struct_id": 8,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1089,78 +1327,6 @@
           "type": "cexolocstring",
           "value": {
             "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 8,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkcftw103"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 7
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 6
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Construct a Shortbow vesion of Storm Thrower."
           }
         }
       },
@@ -1201,12 +1367,84 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "Take the weapon and leave."
           }
         }
       },
       {
         "__struct_id": 10,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcftw002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 8
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 7
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Craft Weapon]</Start> Attempt to craft a handaxe."
+          }
+        }
+      },
+      {
+        "__struct_id": 11,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1243,78 +1481,6 @@
           "type": "cexolocstring",
           "value": {
             "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 11,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkcftw103"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 9
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 8
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Construct a Sling vesion of Storm Thrower."
           }
         }
       },
@@ -1355,12 +1521,84 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "Take the weapon and leave."
           }
         }
       },
       {
         "__struct_id": 13,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcftw002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 10
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 9
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Craft Weapon]</Start> Attempt to craft a battleaxe."
+          }
+        }
+      },
+      {
+        "__struct_id": 14,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1399,6 +1637,47 @@
             "0": "Leave."
           }
         }
+      },
+      {
+        "__struct_id": 15,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Take the weapon and leave."
+          }
+        }
       }
     ]
   },
@@ -1409,15 +1688,26 @@
         "__struct_id": 0,
         "Active": {
           "type": "resref",
-          "value": "scc_itemconf016"
+          "value": "scc_count002"
         },
         "Index": {
           "type": "dword",
-          "value": 1
+          "value": 12
         }
       },
       {
         "__struct_id": 1,
+        "Active": {
+          "type": "resref",
+          "value": "scc_count001"
+        },
+        "Index": {
+          "type": "dword",
+          "value": 11
+        }
+      },
+      {
+        "__struct_id": 2,
         "Active": {
           "type": "resref",
           "value": ""

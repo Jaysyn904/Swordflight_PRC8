@@ -1,13 +1,12 @@
+//Ring of Jade: NW_IT_MRING011
 void main()
 {
  object oPC=GetPCSpeaker();
  int nLevel=GetHitDice(oPC);
- int nRnd=Random(5)+1;
- int nXP=(400/nLevel)+40+d6();
- location lTreas=GetLocation(GetNearestObjectByTag("wp_searchspwn001"));
+ int nRnd=Random(6)+1;
+ int nXP=(200/nLevel)+20+d6();
 
- CreateObject(OBJECT_TYPE_PLACEABLE,"pl_uncover001",lTreas);
- CreateObject(OBJECT_TYPE_PLACEABLE,"sparkmark001",lTreas);
+ CreateItemOnObject("nw_it_mring011",oPC);
  GiveXPToCreature(oPC,nXP);
  SetLocalInt(OBJECT_SELF,"PCTALK",1);
 }

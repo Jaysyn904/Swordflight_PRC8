@@ -1,40 +1,44 @@
 void main()
 {
- object oPC=GetLastUsedBy();
- int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
- int nState=GetLocalInt(OBJECT_SELF,"ACTIVE");
- location lPortA=GetLocation(GetObjectByTag("wp_portaldg002"));
- location lPortB=GetLocation(GetObjectByTag("wp_portaldg001"));
- object oPortA=GetObjectByTag("pl_portal002");
- object oPortB=GetObjectByTag("pl_portal003");
- object oMapA=GetObjectByTag("wp_dragong001");
- object oMapB=GetObjectByTag("wp_dragong002");
+ int nEvent=GetUserDefinedEventNumber();
+ location lSelf=GetLocation(OBJECT_SELF);
+ //effect eAOE;
+ object oWall;
+ int nCount=1;
+ //effect eVis=EffectVisualEffect(VFX_FNF_GAS_EXPLOSION_ACID);
+ effect eWallA=EffectAreaOfEffect(AOE_PER_WALLFIRE,"ss_firewall001","ss_firewall002","****");
+ effect eWallB=EffectAreaOfEffect(AOE_PER_WALLBLADE,"ss_bladewall001","ss_bladewall002","****");
+ location lWallA=GetLocation(GetObjectByTag("wp_xerxbarrier001"));
+ location lWallB=GetLocation(GetObjectByTag("wp_xerxbarrier002"));
+ location lWallC=GetLocation(GetObjectByTag("wp_xerxbarrier003"));
+//effect eAcid=EffectLinkEffects(eCloud,eVis);
 
- if (nState==FALSE)
+ oWall=GetNearestObjectToLocation(OBJECT_TYPE_AREA_OF_EFFECT,lSelf,nCount);
+
+ if (nEvent==100)
   {
-   CreateObject(OBJECT_TYPE_PLACEABLE,"pl_portal002",lPortA,TRUE);
-   CreateObject(OBJECT_TYPE_PLACEABLE,"pl_portal003",lPortB,TRUE);
-   ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
-   SetLocalInt(OBJECT_SELF,"ACTIVE",TRUE);
-   SendMessageToPC(oPC,"Using the lever on this pillar causes a portal to appear nearby");
-   SetMapPinEnabled(oMapA,1);
-   SetMapPinEnabled(oMapB,1);
-
-   if (nDone==FALSE)
-    {
-     GiveXPToCreature(oPC,50);
-     SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
-    }
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eWallA,lWallA);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eWallB,lWallA);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eWallA,lWallB);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eWallB,lWallB);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eWallA,lWallC);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eWallB,lWallC);
+   SetLocalInt(OBJECT_SELF,"ACTIVATED",TRUE);
   }
 
- else
+ if (nEvent==101)
   {
-   DestroyObject(oPortA,0.3);
-   DestroyObject(oPortB,0.3);
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
-   SetLocalInt(OBJECT_SELF,"ACTIVE",FALSE);
-   SendMessageToPC(oPC,"Using the lever again causes the portal to disappear.");
-   SetMapPinEnabled(oMapA,0);
-   SetMapPinEnabled(oMapB,0);
+   while (nCount < 76)
+    {
+     if (GetAreaOfEffectCreator(oWall)==OBJECT_SELF)
+      {
+       DestroyObject(oWall);
+      }
+
+     nCount=nCount+1;
+     oWall=GetNearestObjectToLocation(OBJECT_TYPE_AREA_OF_EFFECT,lSelf,nCount);
+    }
+
+   SetLocalInt(OBJECT_SELF,"ACTIVATED",FALSE);
   }
 }

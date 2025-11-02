@@ -1,19 +1,21 @@
 void main()
 {
  object oPC=GetClickingObject();
- object oZar=GetObjectByTag("zarala001");
- object oGar=GetObjectByTag("garad001");
- int nTalk=GetLocalInt(OBJECT_SELF,"PCTALK");
+ int nLevel=GetHitDice(oPC);
+ int nXP=4000/nLevel;
+ int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
+ location lExit=GetLocation(GetObjectByTag("wp_dr_mflayer003"));
 
- if (GetAssociateType(oZar) != ASSOCIATE_TYPE_HENCHMAN)
-  SpeakString("You should make sure to have Zarala with you before proceeding further.");
-
- else if (GetAssociateType(oGar) != ASSOCIATE_TYPE_HENCHMAN)
-  SpeakString("You should make sure to have Garad with you before proceeding further.");
-
- else if (nTalk < 1)
-  ActionStartConversation(oPC);
+ if (nDone==FALSE && GetIsPC(oPC))
+  {
+   CreateObject(OBJECT_TYPE_PLACEABLE,"dr_scrtmf001",lExit);
+   SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
+   SendMessageToPC(oPC,"You have escaped the pit.");
+   GiveXPToCreature(oPC,nXP);
+   ExecuteScript("nw_g0_transition",OBJECT_SELF);
+  }
 
  else
-   ExecuteScript("nw_g0_transition",OBJECT_SELF);
+  ExecuteScript("nw_g0_transition",OBJECT_SELF);
+
 }

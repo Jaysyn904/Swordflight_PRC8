@@ -1,7 +1,6 @@
 //Heavily Modified version of nw_s0_wallfirea.nss (On Enter)
 
-//#include "X0_I0_SPELLS"
-#include "prc_spellhook"
+#include "x2_inc_spellhook"
 
 void main()
 {

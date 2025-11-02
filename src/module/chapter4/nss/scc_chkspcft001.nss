@@ -1,5 +1,4 @@
 //Easy Spellcraft Check
-#include "s_library001"
 int StartingConditional()
 {
  object oPC=GetPCSpeaker();

@@ -45,32 +45,31 @@ void main()
  object oPC=GetPCSpeaker();
  object oRing=GetItemPossessedBy(oPC,"tyrring002");
  effect eVis=EffectVisualEffect(VFX_IMP_HOLY_AID);
+ int nXP=GetJournalQuestExperience("j_tyrshrine");
 
- GiveXPToCreature(oPC,200);
+ AddJournalQuestEntry("j_tyrshrine",3,oPC);
+ GiveXPToCreature(oPC,nXP);
  SetLocalInt(OBJECT_SELF,"PCTALK",1);
 
  if (GetIsObjectValid(oRing))
   {
-   if (ReturnACBonus(oRing) > 1)
-    IPSafeAddItemProperty(oRing,ItemPropertyACBonus(5));
+   if (ReturnACBonus(oRing)==2 || ReturnACBonus(oRing)==3)
+    IPSafeAddItemProperty(oRing,ItemPropertyACBonus(4));
 
-   else if (ReturnSaveBonus(oRing) > 1)
-    IPSafeAddItemProperty(oRing,ItemPropertyBonusSavingThrowVsX(IP_CONST_SAVEVS_UNIVERSAL,5));
+   else if (ReturnSaveBonus(oRing)==2 || ReturnSaveBonus(oRing)==3)
+    IPSafeAddItemProperty(oRing,ItemPropertyBonusSavingThrowVsX(IP_CONST_SAVEVS_UNIVERSAL,4));
 
    if (IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_STR,2),DURATION_TYPE_PERMANENT)
-       || IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_STR,3),DURATION_TYPE_PERMANENT)
-       || IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_STR,4),DURATION_TYPE_PERMANENT))
-    IPSafeAddItemProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_STR,5));
+       || IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_STR,3),DURATION_TYPE_PERMANENT))
+    IPSafeAddItemProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_STR,4));
 
    else if (IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_WIS,2),DURATION_TYPE_PERMANENT)
-            || IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_WIS,3),DURATION_TYPE_PERMANENT)
-            || IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_WIS,4),DURATION_TYPE_PERMANENT))
-    IPSafeAddItemProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_WIS,5));
+            || IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_WIS,3),DURATION_TYPE_PERMANENT))
+    IPSafeAddItemProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_WIS,4));
 
    else if (IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_CHA,2),DURATION_TYPE_PERMANENT)
-            || IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_CHA,3),DURATION_TYPE_PERMANENT)
-            || IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_CHA,4),DURATION_TYPE_PERMANENT))
-    IPSafeAddItemProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_CHA,5));
+            || IPGetItemHasProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_CHA,3),DURATION_TYPE_PERMANENT))
+    IPSafeAddItemProperty(oRing,ItemPropertyAbilityBonus(IP_CONST_ABILITY_CHA,4));
 
    ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oPC);
   }

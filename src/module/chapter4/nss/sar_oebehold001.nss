@@ -1,9 +1,9 @@
 void main()
 {
  object oPC=GetEnteringObject();
+ object oSchnab=GetObjectByTag("schnabar001");
+ effect eStone=EffectPetrify();
  int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
- object oZapA=GetObjectByTag("pl_beholdzap001");
- object oZapB=GetObjectByTag("pl_beholdzap002");
 
  if (!GetIsPC(oPC))
   return;
@@ -11,7 +11,6 @@ void main()
  if (nDone==TRUE)
   return;
 
- SignalEvent(oZapA,EventUserDefined(100));
- SignalEvent(oZapB,EventUserDefined(100));
+ ApplyEffectToObject(DURATION_TYPE_PERMANENT,eStone,oSchnab);
  SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
 }

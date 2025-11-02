@@ -9,12 +9,8 @@ void main()
  int nHP=GetCurrentHitPoints();
  int nDone=GetLocalInt(oSelf,"ONCEDONE");
  effect ePort=EffectVisualEffect(VFX_FNF_SUMMON_MONSTER_1);
- string sName=GetName(oSelf);
- int nXP=GetLocalInt(OBJECT_SELF,"MYXP");
- //int nLaw=GetLocalInt(OBJECT_SELF,"LAWFULKILL");
- int nAlignA=GetAlignmentGoodEvil(oPC);
- int nAlignB=GetAlignmentLawChaos(oPC);
- int nShift=d2();
+ string sMessage=GetLocalString(OBJECT_SELF,"MYESCMSG");
+ string sName=GetName(OBJECT_SELF);
 
  if(nUser == EVENT_DAMAGED) // DAMAGED
   {
@@ -22,27 +18,12 @@ void main()
     {
      ClearAllActions();
      SurrenderToEnemies();
-     SpeakString("I'm not that easy to kill.");
-     GiveXPToCreature(oPC,nXP);
+     SpeakString(sMessage);
+     GiveXPToCreature(oPC,100);
      SetLocalInt(oSelf,"ONCEDONE",TRUE);
      DelayCommand(2.5,ApplyEffectToObject(DURATION_TYPE_INSTANT,ePort,oSelf));
-     DelayCommand(2.5,FloatingTextStringOnCreature(sName+" teleports away.",oPC));
+     DelayCommand(2.5,FloatingTextStringOnCreature("The "+sName+" teleports away.",oPC));
      DestroyObject(OBJECT_SELF,3.0);
-
-     if (nAlignB=ALIGNMENT_LAWFUL)
-      nShift=nShift+2;
-
-     if (nAlignA != ALIGNMENT_EVIL)
-      {
-       FloatingTextStringOnCreature("You attempted to carry out unauthorized vigilante justice.",oPC);
-       AdjustAlignment(oPC,ALIGNMENT_CHAOTIC,nShift);
-      }
-
-     else //if (nAlignB != ALIGNMENT_NEUTRAL)
-      {
-       FloatingTextStringOnCreature("You gratuitously attacked someone with little reason.",oPC);
-       AdjustAlignment(oPC,ALIGNMENT_CHAOTIC,nShift);
-      }
     }
   }
 }

@@ -3,16 +3,13 @@ void main()
 {
  object oPC=GetClickingObject();
  string sTag="wp_"+GetTag(OBJECT_SELF);
- location lDest=GetLocation(GetObjectByTag(sTag));
- string sDoor=GetLocalString(OBJECT_SELF,"OTHERDOOR");
- object oDoor=GetObjectByTag(sDoor);
-
- if (GetIsObjectValid(oDoor) && GetObjectType(oDoor)==OBJECT_TYPE_DOOR
-     && !GetIsOpen(oDoor))
-  {
-   SetLocked(oDoor,FALSE);
-   AssignCommand(oDoor,ActionOpenDoor(oDoor));
-  }
+ object oDest=GetObjectByTag(sTag);
+ location lDest=GetLocation(oDest);
+ object oDoor=GetNearestObject(OBJECT_TYPE_DOOR,oDest);
 
  FullJump(oPC,lDest);
+ DelayCommand(2.5,FloatingTextStringOnCreature("Bizarrely, this door leads into a part of the Fortress that would seem to be nowhere near it. Apparently you cannot rely on three-dimensional logic to apply in extra-planar realms.",oPC));
+
+ if (!GetIsOpen(oDoor))
+  AssignCommand(oDoor,ActionOpenDoor(oDoor));
 }

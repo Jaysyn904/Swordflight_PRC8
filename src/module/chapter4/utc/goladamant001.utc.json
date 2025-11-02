@@ -14,7 +14,7 @@
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 73.0
+    "value": 39.0
   },
   "ClassList": {
     "type": "list",
@@ -42,15 +42,15 @@
   },
   "Conversation": {
     "type": "resref",
-    "value": ""
+    "value": "c_golem001"
   },
   "CRAdjust": {
     "type": "int",
-    "value": -15
+    "value": -20
   },
   "CurrentHitPoints": {
     "type": "short",
-    "value": 1920
+    "value": 960
   },
   "DecayTime": {
     "type": "dword",
@@ -95,7 +95,7 @@
   },
   "FactionID": {
     "type": "word",
-    "value": 1
+    "value": 4
   },
   "FeatList": {
     "type": "list",
@@ -158,7 +158,7 @@
   },
   "HitPoints": {
     "type": "short",
-    "value": 1920
+    "value": 960
   },
   "Int": {
     "type": "byte",
@@ -190,7 +190,7 @@
   },
   "MaxHitPoints": {
     "type": "short",
-    "value": 1920
+    "value": 960
   },
   "NaturalAC": {
     "type": "byte",
@@ -238,7 +238,7 @@
   },
   "ScriptDeath": {
     "type": "resref",
-    "value": "x2_def_ondeath"
+    "value": "sk_dthcmnr002"
   },
   "ScriptDialogue": {
     "type": "resref",
@@ -246,7 +246,7 @@
   },
   "ScriptDisturbed": {
     "type": "resref",
-    "value": "x2_def_ondisturb"
+    "value": "sk_ondstrb001"
   },
   "ScriptEndRound": {
     "type": "resref",
@@ -274,7 +274,7 @@
   },
   "ScriptSpellAt": {
     "type": "resref",
-    "value": "x2_def_spellcast"
+    "value": "sk_spllcst001"
   },
   "ScriptUserDefine": {
     "type": "resref",
@@ -516,6 +516,26 @@
   "TemplateResRef": {
     "type": "resref",
     "value": "goladamant001"
+  },
+  "VarTable": {
+    "type": "list",
+    "value": [
+      {
+        "__struct_id": 0,
+        "Name": {
+          "type": "cexostring",
+          "value": "X2_L_NUMBER_OF_ATTACKS"
+        },
+        "Type": {
+          "type": "dword",
+          "value": 1
+        },
+        "Value": {
+          "type": "int",
+          "value": 2
+        }
+      }
+    ]
   },
   "WalkRate": {
     "type": "int",

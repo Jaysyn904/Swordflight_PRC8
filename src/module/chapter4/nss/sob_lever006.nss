@@ -1,40 +1,77 @@
 void main()
 {
- object oPC=GetLastUsedBy();
- int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
- int nState=GetLocalInt(OBJECT_SELF,"ACTIVE");
- location lPortA=GetLocation(GetObjectByTag("wp_dragons004"));
- location lPortB=GetLocation(GetObjectByTag("wp_dragons005"));
- object oPortA=GetObjectByTag("pl_portal004");
- object oPortB=GetObjectByTag("pl_portal005");
- object oMapA=GetObjectByTag("wp_dragons004");
- object oMapB=GetObjectByTag("wp_dragons005");
+ int nEvent=GetUserDefinedEventNumber();
+ location lSelf=GetLocation(OBJECT_SELF);
+ //effect eAOE;
+ object oCloud;
+ int nCount=1;
+ effect eVis=EffectVisualEffect(VFX_FNF_GAS_EXPLOSION_ACID);
+ effect eCloud=EffectAreaOfEffect(AOE_PER_FOGKILL,"ss_acidfog004","ss_acidfog005","****");
+ effect eAcid=EffectLinkEffects(eCloud,eVis);
+ effect eWallA=EffectAreaOfEffect(AOE_PER_WALLFIRE,"ss_firewall001","ss_firewall002","****");
+ effect eWallB=EffectAreaOfEffect(AOE_PER_WALLBLADE,"ss_bladewall001","ss_bladewall002","****");
+ location lWallD=GetLocation(GetObjectByTag("wp_xerxbarrier004"));
+ location lWallE=GetLocation(GetObjectByTag("wp_xerxbarrier005"));
+ object oZap=GetObjectByTag("pl_zapxerx001");
 
- if (nState==FALSE)
+ oCloud=GetNearestObjectToLocation(OBJECT_TYPE_AREA_OF_EFFECT,lSelf,nCount);
+
+ if (nEvent==100)
   {
-   CreateObject(OBJECT_TYPE_PLACEABLE,"pl_portal004",lPortA,TRUE);
-   CreateObject(OBJECT_TYPE_PLACEABLE,"pl_portal005",lPortB,TRUE);
-   ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
-   SetLocalInt(OBJECT_SELF,"ACTIVE",TRUE);
-   SendMessageToPC(oPC,"Using the lever on this pillar causes a portal to appear nearby");
-   SetMapPinEnabled(oMapA,1);
-   SetMapPinEnabled(oMapB,1);
 
-   if (nDone==FALSE)
-    {
-     GiveXPToCreature(oPC,50);
-     SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
-    }
+   location lAcidA=GetLocation(GetNearestObjectByTag("wp_xerxcloud001"));
+   location lAcidB=GetLocation(GetNearestObjectByTag("wp_xerxcloud002"));
+   location lAcidC=GetLocation(GetNearestObjectByTag("wp_xerxcloud003"));
+   location lAcidD=GetLocation(GetNearestObjectByTag("wp_xerxcloud004"));
+   location lAcidE=GetLocation(GetNearestObjectByTag("wp_xerxcloud005"));
+   location lAcidF=GetLocation(GetNearestObjectByTag("wp_xerxcloud006"));
+   location lAcidG=GetLocation(GetNearestObjectByTag("wp_xerxcloud007"));
+   location lAcidH=GetLocation(GetNearestObjectByTag("wp_xerxcloud008"));
+   location lAcidI=GetLocation(GetNearestObjectByTag("wp_xerxcloud009"));
+   location lAcidJ=GetLocation(GetNearestObjectByTag("wp_xerxcloud010"));
+   location lAcidK=GetLocation(GetNearestObjectByTag("wp_xerxcloud011"));
+   location lAcidL=GetLocation(GetNearestObjectByTag("wp_xerxcloud012"));
+   location lAcidM=GetLocation(GetNearestObjectByTag("wp_xerxcloud013"));
+   location lAcidN=GetLocation(GetNearestObjectByTag("wp_xerxcloud014"));
+   location lAcidO=GetLocation(GetNearestObjectByTag("wp_xerxcloud015"));
+
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidA);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidB);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidC);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidD);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidE);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidF);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidG);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidH);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidI);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidJ);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidK);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidL);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidM);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidN);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidO);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eWallA,lWallD);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eWallB,lWallD);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eWallA,lWallE);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eWallB,lWallE);
+   SetLocalInt(oZap,"DEACTIVATE",FALSE);
+   SetLocalInt(OBJECT_SELF,"ACTIVATED",TRUE);
   }
 
- else
+ if (nEvent==101)
   {
-   DestroyObject(oPortA,0.3);
-   DestroyObject(oPortB,0.3);
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
-   SetLocalInt(OBJECT_SELF,"ACTIVE",FALSE);
-   SendMessageToPC(oPC,"Using the lever again causes the portal to disappear.");
-   SetMapPinEnabled(oMapA,0);
-   SetMapPinEnabled(oMapB,0);
+   while (nCount < 76)
+    {
+     if (GetAreaOfEffectCreator(oCloud)==OBJECT_SELF)
+      {
+       DestroyObject(oCloud);
+      }
+
+     nCount=nCount+1;
+     oCloud=GetNearestObjectToLocation(OBJECT_TYPE_AREA_OF_EFFECT,lSelf,nCount);
+    }
+
+   SetLocalInt(oZap,"DEACTIVATE",TRUE);
+   SetLocalInt(OBJECT_SELF,"ACTIVATED",FALSE);
   }
 }

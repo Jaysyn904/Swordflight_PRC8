@@ -4,8 +4,7 @@ void main()
  effect eWebA=EffectEntangle();
  effect eWebB=EffectVisualEffect(VFX_DUR_WEB);
  effect eWeb=EffectLinkEffects(eWebA,eWebB);
- int nDC=26+d4(); //28
- int nSave=ReflexSave(oPC,nDC,SAVING_THROW_TYPE_TRAP);
+ int nSave=ReflexSave(oPC,28,SAVING_THROW_TYPE_TRAP);
 
  if (nSave < 1)
   {

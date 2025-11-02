@@ -1,14 +1,21 @@
 void main()
 {
  object oPC=GetClickingObject();
- int nQuest=GetLocalInt(GetModule(),"DRAGONQUEST");
+ object oDom=GetAssociate(ASSOCIATE_TYPE_DOMINATED,oPC);
+ string sDom=GetStringLeft(GetTag(oDom),5);
 
- if (nQuest < 1)
-  SpeakString("You should talk to Semu Naraka before proceeding further.");
+ if (GetIsObjectValid(oDom) && sDom=="shark")
+  {
+   FloatingTextStringOnCreature("You cannot take a shark out of the water. You must release this dominated creature before leaving.",oPC);
+  }
 
- else if (nQuest > 2 && nQuest < 5)
-  SpeakString("The way down is blocked");
+/*else if(GetIsObjectValid(oDom))
+  {
+   FloatingTextStringOnCreature("Taking the creature you have dominated into populated city areas could cause trouble. The creature must be released or killed before you leave.",oPC);
+  }*/
 
- else
-  ExecuteScript("nw_g0_transition",OBJECT_SELF);
+ else if (GetIsPC(oPC))
+  {
+   ExecuteScript("nw_g0_transition",OBJECT_SELF);
+  }
 }

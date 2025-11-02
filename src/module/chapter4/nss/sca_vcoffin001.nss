@@ -10,8 +10,8 @@ void main()
  int nCountB=GetLocalInt(oArea,"VCOUNT");
  string sID=GetStringRight(GetTag(OBJECT_SELF),3);
 
- if (nXP < 50)
-  nXP=50;
+ if (nXP < -100)
+  nXP=-100;
 
  if (!GetIsObjectValid(oStake))
   {
@@ -25,11 +25,16 @@ void main()
    SetLocalInt(oArea,"VCOUNT",nCountB+1);
    ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,OBJECT_SELF);
    DestroyObject(oStake);
-   GiveXPToCreature(oPC,nXP);
 
- /*if (sID=="101")
+   if (nXP < 0)
+    SetXP(oPC,(GetXP(oPC)-nXP));
+
+   else
+    GiveXPToCreature(oPC,nXP);
+
+ if (sID=="101")
     {
      CreateItemOnObject("xerxtoken001",oPC);
-    }*/
+    }
   }
 }

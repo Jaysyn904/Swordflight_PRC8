@@ -6,5 +6,5 @@ int StartingConditional()
  if (nAlign==ALIGNMENT_GOOD)
   return FALSE;
 
- return TRUE;
+return TRUE;
 }

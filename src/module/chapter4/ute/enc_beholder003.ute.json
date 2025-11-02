@@ -15,15 +15,91 @@
         "__struct_id": 0,
         "Appearance": {
           "type": "int",
+          "value": 401
+        },
+        "CR": {
+          "type": "float",
+          "value": 24.0
+        },
+        "ResRef": {
+          "type": "resref",
+          "value": "beholder002"
+        },
+        "SingleSpawn": {
+          "type": "byte",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Appearance": {
+          "type": "int",
+          "value": 401
+        },
+        "CR": {
+          "type": "float",
+          "value": 27.0
+        },
+        "ResRef": {
+          "type": "resref",
+          "value": "beholder005"
+        },
+        "SingleSpawn": {
+          "type": "byte",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Appearance": {
+          "type": "int",
           "value": 402
         },
         "CR": {
           "type": "float",
-          "value": 29.0
+          "value": 27.0
         },
         "ResRef": {
           "type": "resref",
           "value": "beholder006"
+        },
+        "SingleSpawn": {
+          "type": "byte",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Appearance": {
+          "type": "int",
+          "value": 401
+        },
+        "CR": {
+          "type": "float",
+          "value": 30.0
+        },
+        "ResRef": {
+          "type": "resref",
+          "value": "beholder003"
+        },
+        "SingleSpawn": {
+          "type": "byte",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Appearance": {
+          "type": "int",
+          "value": 402
+        },
+        "CR": {
+          "type": "float",
+          "value": 30.0
+        },
+        "ResRef": {
+          "type": "resref",
+          "value": "beholder004"
         },
         "SingleSpawn": {
           "type": "byte",
@@ -34,11 +110,11 @@
   },
   "Difficulty": {
     "type": "int",
-    "value": 0
+    "value": 2
   },
   "DifficultyIndex": {
     "type": "int",
-    "value": 0
+    "value": 2
   },
   "Faction": {
     "type": "dword",
@@ -47,12 +123,12 @@
   "LocalizedName": {
     "type": "cexolocstring",
     "value": {
-      "0": "Beholder Encounter (Mage)"
+      "0": "Beholder Encounter (Normal)"
     }
   },
   "MaxCreatures": {
     "type": "int",
-    "value": 3
+    "value": 6
   },
   "OnEntered": {
     "type": "resref",
@@ -84,7 +160,7 @@
   },
   "RecCreatures": {
     "type": "int",
-    "value": 1
+    "value": 3
   },
   "Reset": {
     "type": "byte",

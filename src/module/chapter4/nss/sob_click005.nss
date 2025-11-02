@@ -2,20 +2,17 @@ void main()
 {
  object oPC=GetClickingObject();
  object oZar=GetObjectByTag("zarala001");
- object oTrans=GetNearestObjectByTag("pl_transport002");
+ int nAsc=GetAssociateType(oZar);
+ int nDone=GetLocalInt(OBJECT_SELF,"PCTALK");
 
- if (GetIsInCombat(oPC))
-  SpeakString("You need to resolve combat here before departing.");
+ if (nAsc != ASSOCIATE_TYPE_HENCHMAN && nDone < 1)
+  SpeakString("You should make sure to have Zarala with you before proceeding.");
 
- else if (GetAssociateType(oZar) != ASSOCIATE_TYPE_HENCHMAN)
-  SpeakString("You should have Zarala with you when you depart.");
-
- else if (GetLocalInt(oTrans,"PCTALK") < 1)
-  AssignCommand(oTrans,ActionStartConversation(oPC));
+ else if (nDone < 1)
+  {
+   ActionStartConversation(oPC);
+  }
 
  else
-  {
-   //SetTime(GetTimeHour()+4,GetTimeMinute(),GetTimeSecond(),GetTimeMillisecond());
-   ExecuteScript("nw_g0_transition",OBJECT_SELF);
-  }
+  ExecuteScript("nw_g0_transition",OBJECT_SELF);
 }

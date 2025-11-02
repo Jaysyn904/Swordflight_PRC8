@@ -4,42 +4,44 @@ void main()
 {
  object oPC=GetPCSpeaker();
  object oZar=GetObjectByTag("zarala001");
- object oGar=GetObjectByTag("garad001");
- effect eBoost=SupernaturalEffect(EffectAbilityIncrease(ABILITY_CONSTITUTION,2));
- effect eRegen=SupernaturalEffect(EffectRegenerate(1,RoundsToSeconds(1)));
- float fTime=2160.0;
+ object oSchnel=GetObjectByTag("schnella001");
  int nSpCraft=GetSkillRank(SKILL_SPELLCRAFT,oPC);
- int nUMD=GetSkillRank(SKILL_USE_MAGIC_DEVICE,oPC);
- int nBonus;
  effect eVis=EffectVisualEffect(VFX_IMP_HOLY_AID);
-
- if (nSpCraft >= nUMD)
-  nBonus=nSpCraft;
-
- else
-  nBonus=nUMD;
+ object oAnimal=GetAssociate(ASSOCIATE_TYPE_ANIMALCOMPANION,oPC);
+ object oFamiliar=GetAssociate(ASSOCIATE_TYPE_FAMILIAR,oPC);
 
  ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oPC);
- ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eBoost,oPC,fTime);
- ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eRegen,oPC,fTime);
-
+ PRCForceRest(oPC);
+ SetLocalFloat(GetModule(),"ALCOHOL",0.0);
 
  if (GetAssociateType(oZar)==ASSOCIATE_TYPE_HENCHMAN)
   {
-   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oZar);
-   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eBoost,oZar,fTime);
-   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eRegen,oZar,fTime);
+    ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oZar);
+    PRCForceRest(oZar);
   }
 
- if (GetAssociateType(oGar)==ASSOCIATE_TYPE_HENCHMAN)
+ if (GetAssociateType(oSchnel)==ASSOCIATE_TYPE_HENCHMAN)
   {
-   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oGar);
-   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eBoost,oGar,fTime);
-   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eRegen,oGar,fTime);
+    ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oSchnel);
+    PRCForceRest(oSchnel);
   }
 
- SendMessageToPC(oPC,"You use the power of this device.");
- GiveXPToCreature(oPC,150+nBonus+d10(2));
- SetLocalInt(OBJECT_SELF,"PCTALK",2);
+ if (GetIsObjectValid(oAnimal))
+  {
+   PRCForceRest(oAnimal);
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oAnimal);
+  }
+
+ if (GetIsObjectValid(oFamiliar))
+  {
+   PRCForceRest(oFamiliar);
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oFamiliar);
+  }
+
+ SendMessageToPC(oPC,"The crystal's power is used.");
+ GiveXPToCreature(oPC,75+nSpCraft+d10(2));
+ SendMessageToPC(oPC,"Special XP Boost: ");
+ GiveXPToCreature(oPC,300);
+ SetLocalInt(OBJECT_SELF,"PCTALK",3);
  ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
 }

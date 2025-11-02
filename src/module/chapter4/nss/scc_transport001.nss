@@ -1,11 +1,8 @@
 int StartingConditional()
 {
- object oPC=GetPCSpeaker();
- float fQuest=GetLocalFloat(GetModule(),"MAINQUEST");
- object oArea=GetArea(oPC);
- string sArea=GetTag(oArea);
+ string sID=GetTag(OBJECT_SELF);
 
- if (sArea=="ar_nashkel001" && fQuest < 1.3)
+ if (GetStringLeft(sID,11)=="dr_rndstart")
   return TRUE;
 
  return FALSE;

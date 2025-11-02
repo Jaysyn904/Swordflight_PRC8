@@ -56,7 +56,11 @@
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             }
           ]
@@ -76,7 +80,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You notice some tracks on the ground here, presumably left by orcs. Unfortunately you lack sufficient competence as a tracker to learn anything particularly useful from them."
+            "0": "Some Tracks can be made out in the dust and grime on the ground here. It is not clear what creatures made them, and as you lack any particular skill at tracking, you may have to find out the hard way."
           }
         }
       },
@@ -119,6 +123,21 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
             }
           ]
         },
@@ -137,7 +156,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You notice some tracks on the ground here, apparently left by orcs."
+            "0": "Some Tracks can be made out in the dust and grime on the ground here. It is not clear what creatures made them."
           }
         }
       },
@@ -202,7 +221,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "The tracks have been left by orcs, but, more significantly, you notice that they form a distinct trail leading to a specific point. Examining this point more closely, you discover a secret door!"
+            "0": "Examining the tracks, you determine that Trolls have frequently been coming and going from the nearby cave."
           }
         }
       },
@@ -267,7 +286,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "These tracks form a trail leading to a secret door."
+            "0": "Examination of tracks in this area has yielded evidence that the nearby cave is occupied by Trolls. Further examination yields no new information."
           }
         }
       }
@@ -275,7 +294,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 89
+    "value": 110
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -369,7 +388,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_tracker004"
+          "value": "sca_tracker001"
         },
         "Sound": {
           "type": "resref",
@@ -378,7 +397,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartAction>[Track]</Start> Examine the tracks more closely."
+            "0": "<StartAction>[Track]</Start> Examine them more closely."
           }
         }
       }

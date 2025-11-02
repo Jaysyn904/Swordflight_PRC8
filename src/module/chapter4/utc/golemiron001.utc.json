@@ -14,7 +14,7 @@
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 30.0
+    "value": 24.0
   },
   "ClassList": {
     "type": "list",
@@ -27,7 +27,7 @@
         },
         "ClassLevel": {
           "type": "short",
-          "value": 33
+          "value": 30
         }
       }
     ]
@@ -46,11 +46,11 @@
   },
   "CRAdjust": {
     "type": "int",
-    "value": -5
+    "value": -8
   },
   "CurrentHitPoints": {
     "type": "short",
-    "value": 396
+    "value": 360
   },
   "DecayTime": {
     "type": "dword",
@@ -78,13 +78,6 @@
   "Equip_ItemList": {
     "type": "list",
     "value": [
-      {
-        "__struct_id": 8,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "x0_it_mbracer002"
-        }
-      },
       {
         "__struct_id": 65536,
         "EquippedRes": {
@@ -201,7 +194,7 @@
   },
   "HitPoints": {
     "type": "short",
-    "value": 396
+    "value": 360
   },
   "Int": {
     "type": "byte",
@@ -233,7 +226,7 @@
   },
   "MaxHitPoints": {
     "type": "short",
-    "value": 396
+    "value": 360
   },
   "NaturalAC": {
     "type": "byte",
@@ -337,7 +330,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 30
+          "value": 26
         }
       },
       {
@@ -351,7 +344,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 30
+          "value": 26
         }
       },
       {
@@ -400,7 +393,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 0
+          "value": 2
         }
       },
       {
@@ -531,6 +524,21 @@
   "SpecAbilityList": {
     "type": "list",
     "value": [
+      {
+        "__struct_id": 4,
+        "Spell": {
+          "type": "word",
+          "value": 263
+        },
+        "SpellCasterLevel": {
+          "type": "byte",
+          "value": 0
+        },
+        "SpellFlags": {
+          "type": "byte",
+          "value": 1
+        }
+      },
       {
         "__struct_id": 4,
         "Spell": {

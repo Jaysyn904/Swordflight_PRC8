@@ -1,10 +1,8 @@
 void main()
 {
- object oPort=GetObjectByTag("pl_yngoport001");
+ object oDerro=GetNearestObjectByTag("derro101");
  effect eBeam=EffectBeam(VFX_BEAM_ODD,OBJECT_SELF,BODY_NODE_CHEST);
- object oPC=GetFirstPC();
- int nQuest=GetLocalInt(oPC,"NW_JOURNAL_ENTRYj_abyssD");
 
- if (nQuest < 3)
-  ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eBeam,oPort,3.0);
+ if (GetIsObjectValid(oDerro) && !GetIsDead(oDerro) && GetDistanceBetween(oDerro,OBJECT_SELF) < 30.0)
+  ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eBeam,oDerro,2.0);
 }

@@ -86,11 +86,11 @@
   },
   "Cha": {
     "type": "byte",
-    "value": 10
+    "value": 16
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 37.0
+    "value": 33.0
   },
   "ClassList": {
     "type": "list",
@@ -134,7 +134,7 @@
         },
         "ClassLevel": {
           "type": "short",
-          "value": 15
+          "value": 18
         }
       },
       {
@@ -145,7 +145,7 @@
         },
         "ClassLevel": {
           "type": "short",
-          "value": 15
+          "value": 17
         }
       }
     ]
@@ -176,15 +176,15 @@
   },
   "Conversation": {
     "type": "resref",
-    "value": "cl_semu001"
+    "value": "cl_illusion005"
   },
   "CRAdjust": {
     "type": "int",
-    "value": -10
+    "value": -111
   },
   "CurrentHitPoints": {
     "type": "short",
-    "value": 150
+    "value": 2400
   },
   "DecayTime": {
     "type": "dword",
@@ -197,12 +197,12 @@
   "Description": {
     "type": "cexolocstring",
     "value": {
-      "0": "This Chultan adventurer is kept on retainer by Olim Khachar. He serves Khachar as a spy and assassin (or so at least it is rumored). He sports numerous scars and tatoos, and presents a rather intimidating appearance."
+      "0": "This Chultan adventurer is kept on retainer by Olim Khachar. He serves Khachar as a spy and assassin (or so at least it is rumored). He sports numerous scars and tatoos, declaring his devotion to the evil goddes Talona, mistress of disease and poison."
     }
   },
   "Dex": {
     "type": "byte",
-    "value": 20
+    "value": 38
   },
   "Disarmable": {
     "type": "byte",
@@ -222,14 +222,14 @@
         "__struct_id": 4,
         "EquippedRes": {
           "type": "resref",
-          "value": "nw_it_mboots022"
+          "value": "nw_it_mboots021"
         }
       },
       {
         "__struct_id": 8,
         "EquippedRes": {
           "type": "resref",
-          "value": "nw_it_mbracer013"
+          "value": "nw_it_mbracer003"
         }
       },
       {
@@ -247,38 +247,31 @@
         }
       },
       {
-        "__struct_id": 128,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "nw_it_mring020"
-        }
-      },
-      {
         "__struct_id": 256,
         "EquippedRes": {
           "type": "resref",
-          "value": "specnpcring001"
+          "value": "nw_it_mring018"
         }
       },
       {
         "__struct_id": 512,
         "EquippedRes": {
           "type": "resref",
-          "value": "nw_it_mneck015"
+          "value": "nw_it_mneck013"
         }
       },
       {
         "__struct_id": 1024,
         "EquippedRes": {
           "type": "resref",
-          "value": "x2_it_mbelt003"
+          "value": "toughbelt002"
         }
       }
     ]
   },
   "FactionID": {
     "type": "word",
-    "value": 4
+    "value": 7
   },
   "FeatList": {
     "type": "list",
@@ -329,7 +322,7 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 1006
+          "value": 1019
         }
       },
       {
@@ -371,6 +364,13 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
+          "value": 297
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
           "value": 978
         }
       },
@@ -386,6 +386,13 @@
         "Feat": {
           "type": "word",
           "value": 586
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 647
         }
       },
       {
@@ -427,7 +434,7 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 787
+          "value": 789
         }
       },
       {
@@ -476,7 +483,7 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 343
+          "value": 344
         }
       },
       {
@@ -540,6 +547,13 @@
         "Feat": {
           "type": "word",
           "value": 296
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 748
         }
       },
       {
@@ -655,7 +669,7 @@
   },
   "HitPoints": {
     "type": "short",
-    "value": 150
+    "value": 2400
   },
   "Int": {
     "type": "byte",
@@ -663,7 +677,7 @@
   },
   "Interruptable": {
     "type": "byte",
-    "value": 1
+    "value": 0
   },
   "IsImmortal": {
     "type": "byte",
@@ -693,13 +707,13 @@
       },
       {
         "__struct_id": 1,
-        "InventoryRes": {
-          "type": "resref",
-          "value": "legittheftgld001"
-        },
-        "Pickpocketable": {
+        "Dropable": {
           "type": "byte",
           "value": 1
+        },
+        "InventoryRes": {
+          "type": "resref",
+          "value": "mfkey002"
         },
         "Repos_PosX": {
           "type": "word",
@@ -728,7 +742,7 @@
   },
   "MaxHitPoints": {
     "type": "short",
-    "value": 255
+    "value": 2520
   },
   "NaturalAC": {
     "type": "byte",
@@ -740,7 +754,7 @@
   },
   "PaletteID": {
     "type": "byte",
-    "value": 1
+    "value": 2
   },
   "PerceptionRange": {
     "type": "byte",
@@ -772,7 +786,7 @@
   },
   "ScriptDamaged": {
     "type": "resref",
-    "value": "sh_devimmunity"
+    "value": "x2_def_ondamage"
   },
   "ScriptDeath": {
     "type": "resref",
@@ -839,20 +853,6 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 8
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 23
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
           "value": 10
         }
       },
@@ -860,7 +860,21 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 38
+          "value": 26
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 13
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 43
         }
       },
       {
@@ -881,21 +895,14 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 38
+          "value": 43
         }
       },
       {
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 8
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 0
+          "value": 10
         }
       },
       {
@@ -909,21 +916,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 2
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
           "value": 0
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 15
         }
       },
       {
@@ -944,7 +937,28 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 25
+          "value": 17
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 5
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 28
         }
       },
       {
@@ -972,7 +986,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 38
+          "value": 40
         }
       },
       {
@@ -986,14 +1000,14 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 0
+          "value": 2
         }
       },
       {
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 25
+          "value": 28
         }
       },
       {
@@ -1025,7 +1039,68 @@
   },
   "SpecAbilityList": {
     "type": "list",
-    "value": []
+    "value": [
+      {
+        "__struct_id": 4,
+        "Spell": {
+          "type": "word",
+          "value": 211
+        },
+        "SpellCasterLevel": {
+          "type": "byte",
+          "value": 0
+        },
+        "SpellFlags": {
+          "type": "byte",
+          "value": 1
+        }
+      },
+      {
+        "__struct_id": 4,
+        "Spell": {
+          "type": "word",
+          "value": 524
+        },
+        "SpellCasterLevel": {
+          "type": "byte",
+          "value": 15
+        },
+        "SpellFlags": {
+          "type": "byte",
+          "value": 1
+        }
+      },
+      {
+        "__struct_id": 4,
+        "Spell": {
+          "type": "word",
+          "value": 298
+        },
+        "SpellCasterLevel": {
+          "type": "byte",
+          "value": 0
+        },
+        "SpellFlags": {
+          "type": "byte",
+          "value": 1
+        }
+      },
+      {
+        "__struct_id": 4,
+        "Spell": {
+          "type": "word",
+          "value": 297
+        },
+        "SpellCasterLevel": {
+          "type": "byte",
+          "value": 0
+        },
+        "SpellFlags": {
+          "type": "byte",
+          "value": 1
+        }
+      }
+    ]
   },
   "StartingPackage": {
     "type": "byte",
@@ -1062,7 +1137,7 @@
         "__struct_id": 0,
         "Name": {
           "type": "cexostring",
-          "value": "X2_L_SPAWN_USE_AMBIENT_IMMOBILE"
+          "value": "SPECIALMODIFIER"
         },
         "Type": {
           "type": "dword",
@@ -1070,7 +1145,7 @@
         },
         "Value": {
           "type": "int",
-          "value": 1
+          "value": 2
         }
       }
     ]

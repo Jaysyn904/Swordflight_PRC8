@@ -1,24 +1,35 @@
-#include "x2_inc_itemprop"
-
+//1 hour=360.0
 void main()
 {
  object oPC=GetPCSpeaker();
- object oRing=GetItemPossessedBy(oPC,"arcring001");
- effect eEnhance=EffectVisualEffect(VFX_FNF_ELECTRIC_EXPLOSION);
- location lSelf=GetLocation(OBJECT_SELF);
+ object oZar=GetObjectByTag("zarala001");
+ object oSchnel=GetObjectByTag("schnella001");
+ effect eImm=SupernaturalEffect(EffectDamageImmunityIncrease(DAMAGE_TYPE_FIRE,15));
+ effect eRes=SupernaturalEffect(EffectDamageResistance(DAMAGE_TYPE_FIRE,5));
+ float fTime=2160.0;
+ int nSpCraft=GetSkillRank(SKILL_SPELLCRAFT,oPC);
+ effect eVis=EffectVisualEffect(VFX_IMP_HOLY_AID);
 
- if (!GetIsObjectValid(oRing))
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oPC);
+ ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eImm,oPC,fTime);
+ ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eRes,oPC,fTime);
+
+ if (GetAssociateType(oZar)==ASSOCIATE_TYPE_HENCHMAN)
   {
-   SpeakString("You must have the ring in your possession.");
-   ActionPauseConversation();
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oZar);
+   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eImm,oZar,fTime);
+   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eRes,oZar,fTime);
   }
 
- else
+ if (GetAssociateType(oSchnel)==ASSOCIATE_TYPE_HENCHMAN)
   {
-   IPSafeAddItemProperty(oRing,ItemPropertyBonusSavingThrowVsX(IP_CONST_SAVEVS_UNIVERSAL,5));
-   ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eEnhance,lSelf);
-   GiveXPToCreature(oPC,75);
-   SetLocalInt(OBJECT_SELF,"PCTALK",2);
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
+   ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oSchnel);
+   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eImm,oSchnel,fTime);
+   ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eRes,oSchnel,fTime);
   }
+
+ SendMessageToPC(oPC,"The crystal's power is used.");
+ GiveXPToCreature(oPC,75+nSpCraft+d10(2));
+ SetLocalInt(OBJECT_SELF,"PCTALK",3);
+ ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
 }

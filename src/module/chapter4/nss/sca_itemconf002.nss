@@ -9,7 +9,6 @@ void main()
  itemproperty ipSpellB=ItemPropertyBonusLevelSpell(IP_CONST_CLASS_DRUID,2);
  itemproperty ipSpellC=ItemPropertyBonusLevelSpell(IP_CONST_CLASS_DRUID,3);
  itemproperty ipSpellD=ItemPropertyBonusLevelSpell(IP_CONST_CLASS_DRUID,4);
- itemproperty ipSpellE=ItemPropertyBonusLevelSpell(IP_CONST_CLASS_DRUID,5);
  itemproperty ipClass=ItemPropertyLimitUseByClass(IP_CONST_CLASS_DRUID);
  string sDes="Mounted on this amulet is a symbol of your deity, which serves both to demonstrate your faith and focus your prayers, thereby bringing additional divine favor and protection to you.";
  string sName=GetName(oItem);
@@ -19,21 +18,6 @@ void main()
   {
    ActionPauseConversation();
    SpeakString("You must keep the amulet in your possession while configuring it.");
-  }
-
- else if (sID=="holysymbol005")
-  {
-   IPRemoveAllItemProperties(oItem,DURATION_TYPE_PERMANENT);
-   AddItemProperty(DURATION_TYPE_PERMANENT,ItemPropertyACBonus(5),oItem);
-   AddItemProperty(DURATION_TYPE_PERMANENT,ipSpellA,oItem);
-   AddItemProperty(DURATION_TYPE_PERMANENT,ipSpellB,oItem);
-   AddItemProperty(DURATION_TYPE_PERMANENT,ipSpellC,oItem);
-   AddItemProperty(DURATION_TYPE_PERMANENT,ipSpellD,oItem);
-   AddItemProperty(DURATION_TYPE_PERMANENT,ipSpellE,oItem);
-   AddItemProperty(DURATION_TYPE_PERMANENT,ipClass,oItem);
-   SetName(oItem,"Druid's "+sName);
-   SetDescription(oItem,sDes);
-   ApplyEffectToObject(DURATION_TYPE_INSTANT,EffectVisualEffect(VFX_IMP_HOLY_AID),oPC);
   }
 
  else if (sID=="holysymbol004")

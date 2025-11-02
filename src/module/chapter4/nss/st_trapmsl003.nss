@@ -6,7 +6,7 @@ void main()
  string sID=GetStringRight(GetTag(OBJECT_SELF),3);
  int nField=GetLocalInt(oArea,"INFIELD"+sID);
  effect eBeam=EffectBeam(VFX_BEAM_LIGHTNING,OBJECT_SELF,BODY_NODE_CHEST);
- effect eHitA=EffectDamage(d6(6),DAMAGE_TYPE_ELECTRICAL);
+ effect eHitA=EffectDamage(d6(4),DAMAGE_TYPE_ELECTRICAL);
  effect eHitB=EffectDamage(d6(2));
  int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
  /*int nStatus=GetLocalInt(OBJECT_SELF,"ACTIVE");

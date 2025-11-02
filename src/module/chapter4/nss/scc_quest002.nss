@@ -1,13 +1,14 @@
 int StartingConditional()
 {
- float fQuest=GetLocalFloat(GetModule(),"MAINQUEST");
- object oGund=GetObjectByTag("gund001");
- int nAsc=GetAssociateType(oGund);
+ object oPC=GetPCSpeaker();
+ object oArea=GetArea(oPC);
+ string sTag=GetTag(oArea);
+ int nQuest=GetLocalInt(oArea,"ILLUSION");
 
- if (nAsc != ASSOCIATE_TYPE_HENCHMAN)
+ if (nQuest < 1)
   return FALSE;
 
- if (fQuest==1.7)
+ if (GetStringLeft(sTag,11)=="ar_illusion")
   return TRUE;
 
  return FALSE;

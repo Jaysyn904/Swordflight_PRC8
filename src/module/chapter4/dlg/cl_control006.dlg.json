@@ -48,7 +48,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_chkint004"
               },
               "Index": {
                 "type": "dword",
@@ -93,7 +93,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_illusion001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -106,7 +106,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "This panel has what appears to be a set of simple controls, presumably intended to open the nearby door. As you attempt to use it, however, you suddenly start to shake and feel ill, accompanied by a feeling of terror and a desire to flee from the controls. It is clear you are being subjected to some sort of psychic assault, apparently a defense mechanism built into the panel."
+            "0": "This panel has various levers and dials laid out on it, their purpose unclear."
           }
         }
       },
@@ -143,7 +143,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 0
               },
               "IsChild": {
                 "type": "byte",
@@ -158,7 +158,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_control012"
+          "value": "sca_control056"
         },
         "Sound": {
           "type": "resref",
@@ -171,7 +171,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> Forcing yourself to accept the illusory nature of what is happening and proceed in spite of it, you successfully operate the controls, opening the door while taking only minimal psychic damage."
+            "0": "Manipulating the controls releases a blast of electricity from the panel. Apparently operating it without knowing what you are doing can be dangerous. Furthermore, whatever you have done appears to have exhausted some sort of charge contained by the device. Further manipulations of the controls have no effect."
           }
         }
       },
@@ -208,7 +208,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 0
               },
               "IsChild": {
                 "type": "byte",
@@ -223,7 +223,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_control012"
+          "value": "sca_control055"
         },
         "Sound": {
           "type": "resref",
@@ -236,7 +236,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> You are operate the controls in a blur of speed, opening door while taking only minimal psychic damage."
+            "0": "Your manipulations of the controls cause various strange lights and sounds. They have no apparent purpose, but appear harmless at least. Whatever you have done appears to have exhausted some sort of charge contained by the device. Further manipulations of the controls have no effect."
           }
         }
       },
@@ -273,33 +273,22 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 0
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
                 "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 3
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
               }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": "sca_control013"
+          "value": "sca_control054"
         },
         "Sound": {
           "type": "resref",
@@ -312,7 +301,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> You are unable to overcome the feeling of sickness and urge to flee, and leap back from the controls in terror. You cannot operate the controls to open the door, and take heavy psychic damage in the process of trying."
+            "0": "Your manipulations of the controls cause various strange lights and sounds. They have no apparent purpose, but appear harmless at least. Whatever you have done appears to have exhausted some sort of charge contained by the device. Further manipulations of the controls have no effect."
           }
         }
       },
@@ -349,18 +338,22 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 0
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": "sca_control012"
+          "value": "sca_control057"
         },
         "Sound": {
           "type": "resref",
@@ -373,7 +366,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> You are hardly affected by such an insubstantial form of attack, and suceed in operating the controls to open door while taking minimal psychic damage."
+            "0": "The device heals your wounds and provides a temporary boost to your ability to absorb damage <StartAction>[i.e., bonus hit points]</Start>. Whatever you have done appears to have exhausted some sort of charge contained by the device. Further manipulations of the controls have no effect."
           }
         }
       },
@@ -401,7 +394,417 @@
         },
         "RepliesList": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_control057"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "The devices provides a boost to your ability to resist and avoid damage <StartAction>[i.e., Armor & Saving Throw bonus]</Start>. This will likely last for several hours. Whatever you have done appears to have exhausted some sort of charge contained by the device. Further manipulations of the controls have no effect."
+          }
+        }
+      },
+      {
+        "__struct_id": 6,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_control057"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "The device provides a boost to your ability to strike and do damage <StartAction>[i.e, bonus to Attack and extra damage on hit]</Start>. This will likely last for several hours. Whatever you have done appears to have exhausted some sort of charge contained by the device. Further manipulations of the controls have no effect."
+          }
+        }
+      },
+      {
+        "__struct_id": 7,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_control057"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "The devices provides a boost to your dexterity. This will likely last for several hours. Whatever you have done appears to have exhausted some sort of charge contained by the device. Further manipulations of the controls have no effect."
+          }
+        }
+      },
+      {
+        "__struct_id": 8,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_control057"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "The device provides a boost to your strength. This will likely last for several hours. Whatever you have done appears to have exhausted some sort of charge contained by the device. Further manipulations of the controls have no effect."
+          }
+        }
+      },
+      {
+        "__struct_id": 9,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_control057"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "The device provides a boost to your charisma. This will likely last for several hours. Whatever you have done appears to have exhausted some sort of charge contained by the device. Further manipulations of the controls have no effect."
+          }
+        }
+      },
+      {
+        "__struct_id": 10,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_control057"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "The device provides a boost to your wisdom. This will likely last for several hours. Whatever you have done appears to have exhausted some sort of charge contained by the device. Further manipulations of the controls have no effect."
+          }
+        }
+      },
+      {
+        "__struct_id": 11,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
         },
         "Script": {
           "type": "resref",
@@ -418,7 +821,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "The door has been opened, so there is nothing more to be done with this panel."
+            "0": "You seem to have exhausted some sort of charge contained by the devices about. Manipulating the controls no longer has any effect."
           }
         }
       }
@@ -426,7 +829,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 244
+    "value": 523
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -455,42 +858,7 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkwill001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 3
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
+          "value": []
         },
         "Quest": {
           "type": "cexostring",
@@ -498,7 +866,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_trycount001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -507,7 +875,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Will]</Start> Attempt to overcome the psychic barrage by strength of will."
+            "0": "Leave."
           }
         }
       },
@@ -536,7 +904,22 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkrflx001"
+                "value": "scc_rnd3"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 3
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_rnd3"
               },
               "Index": {
                 "type": "dword",
@@ -548,22 +931,18 @@
               }
             },
             {
-              "__struct_id": 1,
+              "__struct_id": 2,
               "Active": {
                 "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 3
+                "value": 1
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             }
           ]
@@ -574,7 +953,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_trycount001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -583,7 +962,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Reflex]</Start> Attempt to operate the controls so quickly the assault has no time to affect you."
+            "0": "Manipulate the controls at random."
           }
         }
       },
@@ -612,11 +991,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkfort001"
+                "value": "scc_chkint102"
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 10
               },
               "IsChild": {
                 "type": "byte",
@@ -627,117 +1006,90 @@
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_chkint103"
               },
               "Index": {
                 "type": "dword",
-                "value": 3
+                "value": 9
               },
               "IsChild": {
                 "type": "byte",
                 "value": 0
               }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_trycount001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Fortitude]</Start> Endure the assault, trying to ignore it."
-          }
-        }
-      },
-      {
-        "__struct_id": 3,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 4,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
+            },
             {
-              "__struct_id": 0,
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkint104"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 8
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkint105"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 7
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 4,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkint106"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 6
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 5,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkint107"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 5
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 6,
               "Active": {
                 "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 0
+                "value": 4
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             }
           ]
@@ -757,48 +1109,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Prepare to try again."
-          }
-        }
-      },
-      {
-        "__struct_id": 5,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Leave."
+            "0": "<StartAction>[Intelligence]</Start> You note that the controls are laid out in a way that does not seem random. You believe it is possible to figure out how to manipulate them so as to produce the machine's intended effect. <StartAction>[Operate the controls.]</Start>"
           }
         }
       }
@@ -815,7 +1126,7 @@
         },
         "Index": {
           "type": "dword",
-          "value": 5
+          "value": 11
         }
       },
       {

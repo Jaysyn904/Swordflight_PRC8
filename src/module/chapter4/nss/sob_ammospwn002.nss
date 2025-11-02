@@ -69,17 +69,17 @@ void main()
 
  if (GetHasFeat(FEAT_WEAPON_FOCUS_SHURIKEN,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_SHURIKEN,oPC))
   {
-   CreateItemOnObject("tboldshrkn005",OBJECT_SELF,nRndB);
+   CreateItemOnObject("tboldshrkn004",OBJECT_SELF,nRndB);
   }
 
  if (GetHasFeat(FEAT_WEAPON_FOCUS_THROWING_AXE,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_THROWING_AXE,oPC))
   {
-   CreateItemOnObject("tboltaxe005",OBJECT_SELF,nRndB);
+   CreateItemOnObject("tboltaxe004",OBJECT_SELF,nRndB);
   }
 
  if (GetHasFeat(FEAT_WEAPON_FOCUS_DART,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_DART,oPC))
   {
-   CreateItemOnObject("tbolddart005",OBJECT_SELF,nRndB);
+   CreateItemOnObject("tbolddart004",OBJECT_SELF,nRndB);
   }
 
  SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);

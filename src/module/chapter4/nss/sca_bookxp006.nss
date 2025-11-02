@@ -2,10 +2,11 @@ void main()
 {
  object oPC=GetPCSpeaker();
  int nLevel=GetHitDice(oPC);
- int nXP=52000+d100(10); //24000 40000
+ int nLore=GetSkillRank(SKILL_LORE,oPC,TRUE);
+ int nXP=11000+(nLore*2)+d100(2);
  int nReward=nXP/nLevel;
 
  GiveXPToCreature(oPC,nReward);
- SetTime(GetTimeHour()+3,GetTimeMinute(),GetTimeSecond(),GetTimeMillisecond());
  SetLocalInt(OBJECT_SELF,"PCTALK",1);
+ SetTime(GetTimeHour()+1,GetTimeMinute(),GetTimeSecond(),GetTimeMillisecond());
 }

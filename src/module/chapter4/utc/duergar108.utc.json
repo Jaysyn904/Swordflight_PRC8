@@ -14,7 +14,7 @@
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 28.0
+    "value": 27.0
   },
   "ClassList": {
     "type": "list",
@@ -1048,7 +1048,7 @@
         "__struct_id": 16,
         "EquippedRes": {
           "type": "resref",
-          "value": "x0_wblmhw002"
+          "value": "nw_wblhw001"
         }
       },
       {
@@ -1063,13 +1063,6 @@
         "EquippedRes": {
           "type": "resref",
           "value": "x0_maarcl027"
-        }
-      },
-      {
-        "__struct_id": 256,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "nw_it_mring019"
         }
       },
       {
@@ -1097,7 +1090,7 @@
   },
   "FactionID": {
     "type": "word",
-    "value": 5
+    "value": 7
   },
   "FeatList": {
     "type": "list",
@@ -1395,25 +1388,6 @@
           "type": "word",
           "value": 0
         }
-      },
-      {
-        "__struct_id": 2,
-        "Dropable": {
-          "type": "byte",
-          "value": 1
-        },
-        "InventoryRes": {
-          "type": "resref",
-          "value": "nw_it_medkit003"
-        },
-        "Repos_PosX": {
-          "type": "word",
-          "value": 3
-        },
-        "Repos_Posy": {
-          "type": "word",
-          "value": 0
-        }
       }
     ]
   },
@@ -1441,11 +1415,11 @@
   },
   "NoPermDeath": {
     "type": "byte",
-    "value": 0
+    "value": 1
   },
   "PaletteID": {
     "type": "byte",
-    "value": 38
+    "value": 1
   },
   "PerceptionRange": {
     "type": "byte",
@@ -1481,7 +1455,7 @@
   },
   "ScriptDeath": {
     "type": "resref",
-    "value": "x2_def_ondeath"
+    "value": "sk_dthrndenc001"
   },
   "ScriptDialogue": {
     "type": "resref",
@@ -1521,7 +1495,7 @@
   },
   "ScriptUserDefine": {
     "type": "resref",
-    "value": "sk_udweap001"
+    "value": "sk_udweap003"
   },
   "SkillList": {
     "type": "list",
@@ -1792,6 +1766,21 @@
         "Value": {
           "type": "int",
           "value": 2
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Name": {
+          "type": "cexostring",
+          "value": "NORMALSUMMON"
+        },
+        "Type": {
+          "type": "dword",
+          "value": 1
+        },
+        "Value": {
+          "type": "int",
+          "value": 1
         }
       }
     ]

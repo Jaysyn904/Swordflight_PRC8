@@ -1,6 +1,6 @@
-void RestoreLich(object oLich)
+void RestoreLich()
 {
- //object oLich=GetObjectByTag("lich001");
+ object oLich=GetObjectByTag("xerxkatun001");
  effect eVis=EffectVisualEffect(VFX_IMP_HARM);
  effect eRaise=EffectResurrection();
  effect eHeal=EffectHeal(GetMaxHitPoints(oLich));
@@ -12,17 +12,15 @@ void RestoreLich(object oLich)
    ApplyEffectToObject(DURATION_TYPE_INSTANT,eHeal,oLich);
    ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eVis,GetLocation(oLich));
    AssignCommand(oLich,SpeakString("So long as his phylactery remains intact, a Lich cannot be permanently destroyed."));
-   SetLocalInt(oLich,"PCTALK",1);
   }
 }
 
 void main()
 {
  int nEvent = GetUserDefinedEventNumber();
- object oLich=GetObjectByTag("lich001");
 
  if(nEvent==100)
   {
-   DelayCommand(160.0,RestoreLich(oLich)); //160.0
+   DelayCommand(160.0,RestoreLich()); //160.0
   }
 }

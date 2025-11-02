@@ -147,11 +147,11 @@ void gplotAppraiseOpenStore(object oStore, object oPC, int nBonusMarkUp = 0, int
   //  SpawnScriptDebugger();
 
 
-    // * Hard cap of 30% max up or down //Edited function to make it only 7% up or down, reduced further from 15% in previous chapter
-    if (nAdjust > 7)
-        nAdjust = 7;
-    if (nAdjust < -7)
-        nAdjust = -7;
+    // * Hard cap of 30% max up or down //Edited function to make it only 15% up or down
+    if (nAdjust > 15)
+        nAdjust = 15;
+    if (nAdjust < -15)
+        nAdjust = -15;
     nBonusMarkUp = nBonusMarkUp + nAdjust;
     nBonusMarkDown = nBonusMarkDown - nAdjust;
     OpenStore(oStore, oPC, nBonusMarkUp, nBonusMarkDown);

@@ -1,34 +1,35 @@
 void main()
 {
  object oPC=GetLastDisturbed();
- int nType=GetInventoryDisturbType();
+ object oItem=GetInventoryDisturbItem();
+ string sTag=GetTag(oItem);
+ int nDist=GetInventoryDisturbType();
+ int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
  int nAsc=GetAssociateType(oPC);
- object oItem;
- int nGood;
- int nLaw;
-
- //effect eSpwn=EffectVisualEffect(VFX_FNF_SUMMON_CELESTIAL);
+ object oZar=GetObjectByTag("zarala001");
+ int nXP=GetJournalQuestExperience("j_portalb");
+ int nAlign=GetAlignmentGoodEvil(oZar);
 
  if (nAsc != ASSOCIATE_TYPE_NONE)
      {
       oPC=GetMaster(oPC);
      }
 
- oItem=GetInventoryDisturbItem();
- nGood=GetAlignmentGoodEvil(oPC);
- nLaw=GetAlignmentLawChaos(oPC);
-
- if (GetIsPC(oPC) && nType==INVENTORY_DISTURB_TYPE_REMOVED && GetLocalInt(oItem,"NEW")==FALSE)
+ if (nDist==INVENTORY_DISTURB_TYPE_REMOVED && sTag=="goldbox001" && nDone==FALSE)
   {
-   if (nGood==ALIGNMENT_GOOD || nLaw==ALIGNMENT_LAWFUL)
+   AddJournalQuestEntry("j_portalb",2,oPC);
+   SendMessageToPC(oPC,"You have recovered the golden urn.");
+   GiveXPToCreature(oPC,nXP/2);
+   SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
+
+   if (!GetIsDead(oZar) && GetDistanceBetween(oPC,oZar) < 20.0 && nAlign==ALIGNMENT_EVIL)
     {
-     AdjustAlignment(oPC,ALIGNMENT_CHAOTIC,1);
-     FloatingTextStringOnCreature("You have stolen back some ill-gotten gains", oPC);
+     AssignCommand(oZar,SpeakString("I can sense the magical energies emanating from that urn, but I can't see anyway to use them or open it. Perhaps there's nothing better to be done with it than return it to that gray guy for his reward."));
     }
-  }
 
- else if (nType==INVENTORY_DISTURB_TYPE_ADDED)
-  {
-   SetLocalInt(oItem,"NEW",TRUE);
-  }
+   else if (!GetIsDead(oZar) && GetDistanceBetween(oPC,oZar) < 20.0)
+    {
+     AssignCommand(oZar,SpeakString("I can sense the magical energies emanating from that urn, but I don't understand what they could represent, or how it could be opened."));
+    }
+   }
 }

@@ -1,17 +1,27 @@
-//Check to see if character does NOT have access to the Turn Undead ability.
+//Check to see if PC is non-evil cleric or paladin.
+
+#include "prc_class_const"
+
 int StartingConditional()
 {
-	object oPC = GetPCSpeaker();
-		
-	if (GetHasFeat(FEAT_TURN_UNDEAD, oPC))
-		return FALSE;	
-	
-/*  if(GetLevelByClass(CLASS_TYPE_CLERIC, GetPCSpeaker()) >= 1)
-    return FALSE;
- if(GetLevelByClass(CLASS_TYPE_PALADIN, GetPCSpeaker()) >= 3)
-    return FALSE;
- if(GetLevelByClass(CLASS_TYPE_BLACKGUARD, GetPCSpeaker()) >= 3)
-    return FALSE; */
+ object oPC=GetPCSpeaker();
+ 
+ int nClass = GetLevelByClass(CLASS_TYPE_CLERIC,oPC)
+				+GetLevelByClass(CLASS_TYPE_PALADIN,oPC)
+				+GetLevelByClass(CLASS_TYPE_ARCHIVIST, oPC)
+				+GetLevelByClass(CLASS_TYPE_FAVOURED_SOUL, oPC)
+				+GetLevelByClass(CLASS_TYPE_HEALER, oPC) 
+				+GetLevelByClass(CLASS_TYPE_SOLDIER_OF_LIGHT, oPC)
+				+GetLevelByClass(CLASS_TYPE_KNIGHT_CHALICE, oPC)
+				+GetLevelByClass(CLASS_TYPE_KNIGHT_MIDDLECIRCLE, oPC);
+				
+ int nAlign=GetAlignmentGoodEvil(oPC);
 
- return TRUE;
+ if (nAlign==ALIGNMENT_EVIL)
+    return FALSE;
+
+ if(nClass > 0)
+    return TRUE;
+
+ return FALSE;
 }

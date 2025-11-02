@@ -2,10 +2,12 @@ void main()
 {
  object oPC=GetPCSpeaker();
  int nLevel=GetHitDice(oPC);
- int nXP=GetLocalInt(OBJECT_SELF,"MYXP");
- string sItem=GetLocalString(OBJECT_SELF,"MYITEM");
+ int nRnd=Random(5)+1;
+ int nXP=(400/nLevel)+40+d6();
+ location lTreas=GetLocation(GetNearestObjectByTag("wp_searchspwn001"));
 
- CreateItemOnObject(sItem,oPC);
+ CreateObject(OBJECT_TYPE_PLACEABLE,"pl_uncover001",lTreas);
+ CreateObject(OBJECT_TYPE_PLACEABLE,"sparkmark001",lTreas);
  GiveXPToCreature(oPC,nXP);
  SetLocalInt(OBJECT_SELF,"PCTALK",1);
 }

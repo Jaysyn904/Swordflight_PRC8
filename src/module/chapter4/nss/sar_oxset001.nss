@@ -1,5 +1,9 @@
 void main()
 {
- if (GetIsPC(GetExitingObject()))
-  SetLocalInt(OBJECT_SELF,"PCHERE",FALSE);
+ object oPC=GetExitingObject();
+
+ if (GetIsPC(oPC))
+  {
+   SetLocalInt(OBJECT_SELF,"PCHERE",FALSE);
+  }
 }

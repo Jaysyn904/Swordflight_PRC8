@@ -1,11 +1,10 @@
 void main()
 {
- object oPC=GetLastOpenedBy();
- int nXP=GetJournalQuestExperience("j_gorzhunD");
+ object oFlameA=GetObjectByTag("pl_flame101");
+ object oFlameB=GetObjectByTag("pl_flame102");
+ object oFlameC=GetObjectByTag("pl_flame103");
 
- if (GetAssociateType(oPC) != ASSOCIATE_TYPE_NONE)
-  oPC=GetMaster(oPC);
-
- AddJournalQuestEntry("j_gorzhunD",3,oPC);
- GiveXPToCreature(oPC,nXP);
+ DestroyObject(oFlameA);
+ DestroyObject(oFlameB);
+ DestroyObject(oFlameC);
 }

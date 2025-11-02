@@ -21,10 +21,10 @@ void main()
 			
  int nUmd=GetSkillRank(SKILL_USE_MAGIC_DEVICE,oPC,TRUE);
  int nSpcft=GetSkillRank(SKILL_SPELLCRAFT,oPC,TRUE);
- int nXP=(nArcA*1000)+(nArcB*900)+(nUmd*25)+(nSpcft*25)+1000;
+ int nXP=(nArcA*1000)+(nArcB*900)+(nUmd*25)+(nSpcft*25)+1000; //100
  int nReward=nXP/nLevel;
 
  GiveXPToCreature(oPC,nReward);
- SetLocalInt(OBJECT_SELF,"PCTALK",2);
+ SetLocalInt(OBJECT_SELF,"PCTALK",1);
  SetTime(GetTimeHour()+1,GetTimeMinute(),GetTimeSecond(),GetTimeMillisecond());
 }

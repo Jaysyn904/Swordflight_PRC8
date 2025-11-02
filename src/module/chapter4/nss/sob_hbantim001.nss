@@ -1,4 +1,3 @@
-//sob_hbantim001
 void main()
 {
  effect eFail=EffectSpellFailure();

@@ -14,22 +14,6 @@
                 "type": "byte",
                 "value": 0
               },
-              "LIST": {
-                "type": "list",
-                "value": [
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Door"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "dr_base001"
-                    }
-                  }
-                ]
-              },
               "STRREF": {
                 "type": "dword",
                 "value": 6688
@@ -108,6 +92,33 @@
                 "type": "byte",
                 "value": 6
               },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "door_grate001"
+                    },
+                    "STRREF": {
+                      "type": "dword",
+                      "value": 5349
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Door"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "dr_001"
+                    }
+                  }
+                ]
+              },
               "STRREF": {
                 "type": "dword",
                 "value": 6736
@@ -118,28 +129,6 @@
               "ID": {
                 "type": "byte",
                 "value": 9
-              },
-              "STRREF": {
-                "type": "dword",
-                "value": 201
-              }
-            },
-            {
-              "__struct_id": 0,
-              "ID": {
-                "type": "byte",
-                "value": 7
-              },
-              "STRREF": {
-                "type": "dword",
-                "value": 6737
-              }
-            },
-            {
-              "__struct_id": 0,
-              "ID": {
-                "type": "byte",
-                "value": 8
               },
               "LIST": {
                 "type": "list",
@@ -152,54 +141,59 @@
                     },
                     "RESREF": {
                       "type": "resref",
-                      "value": "dooreasy003"
-                    }
-                  },
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Door"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "dr_civ002"
-                    }
-                  },
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Door"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "dr_civ003"
-                    }
-                  },
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Door"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "dr_civ004"
-                    }
-                  },
-                  {
-                    "__struct_id": 0,
-                    "NAME": {
-                      "type": "cexostring",
-                      "value": "Room One"
-                    },
-                    "RESREF": {
-                      "type": "resref",
-                      "value": "dr_inn001"
+                      "value": "door_oth004"
                     }
                   }
                 ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 201
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 7
+              },
+              "LIST": {
+                "type": "list",
+                "value": [
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Door"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "dr_celestial003"
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "NAME": {
+                      "type": "cexostring",
+                      "value": "Door"
+                    },
+                    "RESREF": {
+                      "type": "resref",
+                      "value": "dr_cell001"
+                    }
+                  }
+                ]
+              },
+              "STRREF": {
+                "type": "dword",
+                "value": 6737
+              }
+            },
+            {
+              "__struct_id": 0,
+              "ID": {
+                "type": "byte",
+                "value": 8
               },
               "STRREF": {
                 "type": "dword",

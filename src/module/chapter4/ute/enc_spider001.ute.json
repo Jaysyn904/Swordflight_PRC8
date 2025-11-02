@@ -19,11 +19,30 @@
         },
         "CR": {
           "type": "float",
-          "value": 28.0
+          "value": 26.0
         },
         "ResRef": {
           "type": "resref",
           "value": "spiderphase001"
+        },
+        "SingleSpawn": {
+          "type": "byte",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Appearance": {
+          "type": "int",
+          "value": 162
+        },
+        "CR": {
+          "type": "float",
+          "value": 26.0
+        },
+        "ResRef": {
+          "type": "resref",
+          "value": "wraithspider001"
         },
         "SingleSpawn": {
           "type": "byte",
@@ -34,7 +53,7 @@
   },
   "Difficulty": {
     "type": "int",
-    "value": 0
+    "value": 5
   },
   "DifficultyIndex": {
     "type": "int",
@@ -47,12 +66,12 @@
   "LocalizedName": {
     "type": "cexolocstring",
     "value": {
-      "0": "Phase Spider Encounter"
+      "0": "Spider Encounter"
     }
   },
   "MaxCreatures": {
     "type": "int",
-    "value": 7
+    "value": 6
   },
   "OnEntered": {
     "type": "resref",
@@ -76,7 +95,7 @@
   },
   "PaletteID": {
     "type": "byte",
-    "value": 7
+    "value": 6
   },
   "PlayerOnly": {
     "type": "byte",

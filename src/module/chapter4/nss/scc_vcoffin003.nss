@@ -1,9 +1,8 @@
 int StartingConditional()
 {
- object oPC=GetPCSpeaker();
- object oItem=GetItemPossessedBy(oPC,"woodstake001");
+ string sID=GetStringRight(GetTag(OBJECT_SELF),3);
 
- if (GetIsObjectValid(oItem))
+ if (sID=="101")
   return TRUE;
 
  return FALSE;

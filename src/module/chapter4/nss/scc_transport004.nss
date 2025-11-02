@@ -1,14 +1,13 @@
 int StartingConditional()
 {
  object oPC=GetPCSpeaker();
- int nQuest=GetLocalInt(GetModule(),"TUGHAUR");
- object oArea=GetArea(oPC);
- string sArea=GetTag(oArea);
+ object oMap=GetItemPossessedBy(oPC,"umap001");
+ object oZar=GetObjectByTag("zarala001");
 
- if (sArea=="ar_warquest001")
+ if (GetAssociateType(oZar) == ASSOCIATE_TYPE_HENCHMAN)
   return FALSE;
 
- if (nQuest > 0)
+ if (GetIsObjectValid(oMap))
   return TRUE;
 
  return FALSE;

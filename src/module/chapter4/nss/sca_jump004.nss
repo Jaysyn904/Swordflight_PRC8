@@ -2,10 +2,16 @@
 void main()
 {
  object oPC=GetPCSpeaker();
- string sDest=GetLocalString(OBJECT_SELF,"MYJUMP2");
- object oDest=GetObjectByTag(sDest);
- location lDest=GetLocation(oDest);
+ string sDest=GetLocalString(OBJECT_SELF,"MYJUMP");
+ location lDest=GetLocation(GetObjectByTag(sDest));
+ int nDone=GetLocalInt(OBJECT_SELF,"PCTALK");
 
- SetLocalInt(OBJECT_SELF,"PCTALK",0);
  FullJump(oPC,lDest);
+
+ if (nDone < 1)
+  {
+   SetLocalInt(OBJECT_SELF,"PCTALK",1);
+   FloatingTextStringOnCreature("This portal only takes you to the other side of this same room. Given how useless this is, you suspect it can be configured to take one other places, but no means of doing so is apparent.",oPC);
+   GiveXPToCreature(oPC,10);
+  }
 }

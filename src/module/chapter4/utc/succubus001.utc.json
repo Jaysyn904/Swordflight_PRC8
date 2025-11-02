@@ -6,15 +6,15 @@
   },
   "BodyBag": {
     "type": "byte",
-    "value": 3
+    "value": 0
   },
   "Cha": {
     "type": "byte",
-    "value": 26
+    "value": 24
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 22.0
+    "value": 15.0
   },
   "ClassList": {
     "type": "list",
@@ -27,7 +27,7 @@
         },
         "ClassLevel": {
           "type": "short",
-          "value": 25
+          "value": 17
         }
       }
     ]
@@ -38,7 +38,7 @@
   },
   "Con": {
     "type": "byte",
-    "value": 12
+    "value": 11
   },
   "Conversation": {
     "type": "resref",
@@ -46,11 +46,11 @@
   },
   "CRAdjust": {
     "type": "int",
-    "value": -1
+    "value": 0
   },
   "CurrentHitPoints": {
     "type": "short",
-    "value": 187
+    "value": 102
   },
   "DecayTime": {
     "type": "dword",
@@ -69,7 +69,7 @@
   },
   "Dex": {
     "type": "byte",
-    "value": 18
+    "value": 16
   },
   "Disarmable": {
     "type": "byte",
@@ -78,34 +78,6 @@
   "Equip_ItemList": {
     "type": "list",
     "value": [
-      {
-        "__struct_id": 4,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "nw_it_mboots001"
-        }
-      },
-      {
-        "__struct_id": 8,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "nw_it_mbracer001"
-        }
-      },
-      {
-        "__struct_id": 64,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "nw_maarcl031"
-        }
-      },
-      {
-        "__struct_id": 512,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "nw_it_mneck025"
-        }
-      },
       {
         "__struct_id": 16384,
         "EquippedRes": {
@@ -136,13 +108,6 @@
   "FeatList": {
     "type": "list",
     "value": [
-      {
-        "__struct_id": 1,
-        "Feat": {
-          "type": "word",
-          "value": 0
-        }
-      },
       {
         "__struct_id": 1,
         "Feat": {
@@ -201,7 +166,7 @@
   },
   "HitPoints": {
     "type": "short",
-    "value": 187
+    "value": 102
   },
   "Int": {
     "type": "byte",
@@ -233,11 +198,11 @@
   },
   "MaxHitPoints": {
     "type": "short",
-    "value": 212
+    "value": 102
   },
   "NaturalAC": {
     "type": "byte",
-    "value": 17
+    "value": 9
   },
   "NoPermDeath": {
     "type": "byte",
@@ -313,7 +278,7 @@
   },
   "ScriptSpawn": {
     "type": "resref",
-    "value": "sk_spwndrop003"
+    "value": "nw_c2_default9"
   },
   "ScriptSpellAt": {
     "type": "resref",
@@ -321,7 +286,7 @@
   },
   "ScriptUserDefine": {
     "type": "resref",
-    "value": "sk_udmf002"
+    "value": "nw_c2_defaultd"
   },
   "SkillList": {
     "type": "list",
@@ -740,26 +705,6 @@
   "TemplateResRef": {
     "type": "resref",
     "value": "succubus001"
-  },
-  "VarTable": {
-    "type": "list",
-    "value": [
-      {
-        "__struct_id": 0,
-        "Name": {
-          "type": "cexostring",
-          "value": "X2_USERDEFINED_ONSPAWN_EVENTS"
-        },
-        "Type": {
-          "type": "dword",
-          "value": 1
-        },
-        "Value": {
-          "type": "int",
-          "value": 2
-        }
-      }
-    ]
   },
   "WalkRate": {
     "type": "int",

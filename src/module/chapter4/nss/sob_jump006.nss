@@ -4,25 +4,26 @@ void main()
  object oPC=GetClickingObject();
  string sTag="wp_"+GetTag(OBJECT_SELF);
  location lDest=GetLocation(GetObjectByTag(sTag));
- object oArea=GetArea(OBJECT_SELF);
- int nDead=GetLocalInt(OBJECT_SELF,"GOLEMDEAD");
- int nActiveA=GetLocalInt(oArea,"GOLEMOFF");
- int nActiveB=GetLocalInt(OBJECT_SELF,"WARDOFF");
- object oWard=GetItemPossessedBy(oPC,"rqward005");
+ location lAlt=GetLocation(GetObjectByTag("wp_illusion001"));
+ int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
+ object oZar=GetObjectByTag("zarala001");
+ int nAsc=GetAssociateType(oZar);
+ object oMod=GetModule();
+ int nZar=GetLocalInt(oMod,"ZARALA");
 
- if (nActiveA==FALSE && nDead==TRUE)
-  SpeakString("A field of magical force prevents you from going forward. Destroying the golem has apparently made it impossible to get past, even with the wardstone.");
+ if (!GetIsPC(oPC))
+  return;
 
- else if (nActiveB==TRUE)
-  FullJump(oPC,lDest);
+ if (nZar==TRUE && nAsc != ASSOCIATE_TYPE_HENCHMAN)
+  SpeakString("You should make sure to have Zarala with you before proceeding.");
 
- else if (GetIsObjectValid(oWard))
+ else if (nDone==FALSE)
   {
-   FullJump(oPC,lDest);
-   SetLocalInt(OBJECT_SELF,"WARDOFF",TRUE);
-   DestroyObject(oWard,0.1);
+   FullJump(oPC,lAlt);
+   SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
+   AddJournalQuestEntry("j_illusion",1,oPC);
   }
 
  else
-  SpeakString("A field of magical force prevents you from going forward. Perhaps a wardstone would help.");
+  FullJump(oPC,lDest);
 }

@@ -1,12 +1,9 @@
 int StartingConditional()
 {
- float fQuest=GetLocalFloat(GetModule(),"MAINQUEST");
+ int nTime=GetTimeHour();
 
- if (fQuest==1.9)
-  return TRUE;
+ if (nTime > 5 && nTime < 20)
+  return FALSE;
 
- if (fQuest==1.7)
-  return TRUE;
-
- return FALSE;
+ return TRUE;
 }

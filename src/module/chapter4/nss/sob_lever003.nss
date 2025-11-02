@@ -1,51 +1,60 @@
 void main()
 {
- object oPC=GetLastUsedBy();
- object oDoor=GetNearestObjectByTag("dr_mnkquest014");
- object oUrnA=GetNearestObjectByTag("pl_puzzlemnk001");
- object oUrnB=GetNearestObjectByTag("pl_puzzlemnk002");
- object oUrnC=GetNearestObjectByTag("pl_puzzlemnk003");
- object oUrnD=GetNearestObjectByTag("pl_puzzlemnk004");
- object oUrnE=GetNearestObjectByTag("pl_puzzlemnk005");
- object oUrnF=GetNearestObjectByTag("pl_puzzlemnk006");
- object oUrnG=GetNearestObjectByTag("pl_puzzlemnk007");
- int nStateA=GetLocalInt(oUrnA,"PUZZLESTATE");
- int nStateB=GetLocalInt(oUrnB,"PUZZLESTATE");
- int nStateC=GetLocalInt(oUrnC,"PUZZLESTATE");
- int nStateD=GetLocalInt(oUrnD,"PUZZLESTATE");
- int nStateE=GetLocalInt(oUrnE,"PUZZLESTATE");
- int nStateF=GetLocalInt(oUrnF,"PUZZLESTATE");
- int nStateG=GetLocalInt(oUrnG,"PUZZLESTATE");
- int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
- effect eDamage=EffectDamage(d6(6)+18,DAMAGE_TYPE_MAGICAL);
- effect eHit=EffectVisualEffect(VFX_IMP_MAGBLUE);
- effect eUnlock=EffectVisualEffect(VFX_IMP_KNOCK);
+ int nEvent=GetUserDefinedEventNumber();
+ location lSelf=GetLocation(OBJECT_SELF);
+ //effect eAOE;
+ object oCloud;
+ int nCount=1;
+ effect eVis=EffectVisualEffect(VFX_FNF_GAS_EXPLOSION_ACID);
+ effect eCloud=EffectAreaOfEffect(AOE_PER_FOGKILL,"ss_acidfog004","ss_acidfog005","****");
+ effect eAcid=EffectLinkEffects(eCloud,eVis);
 
- ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
+ oCloud=GetNearestObjectToLocation(OBJECT_TYPE_AREA_OF_EFFECT,lSelf,nCount);
 
- if (nDone==TRUE)
+ if (nEvent==100)
   {
-   SpeakString("The door has been unlocked. There is no need to do anything more with this lever.");
+
+   location lAcidA=GetLocation(GetNearestObjectByTag("wp_xerxcloud001"));
+   location lAcidB=GetLocation(GetNearestObjectByTag("wp_xerxcloud002"));
+   location lAcidC=GetLocation(GetNearestObjectByTag("wp_xerxcloud003"));
+   location lAcidD=GetLocation(GetNearestObjectByTag("wp_xerxcloud004"));
+   location lAcidE=GetLocation(GetNearestObjectByTag("wp_xerxcloud005"));
+   location lAcidF=GetLocation(GetNearestObjectByTag("wp_xerxcloud006"));
+   location lAcidG=GetLocation(GetNearestObjectByTag("wp_xerxcloud007"));
+   location lAcidH=GetLocation(GetNearestObjectByTag("wp_xerxcloud008"));
+   location lAcidI=GetLocation(GetNearestObjectByTag("wp_xerxcloud009"));
+   location lAcidJ=GetLocation(GetNearestObjectByTag("wp_xerxcloud010"));
+   location lAcidK=GetLocation(GetNearestObjectByTag("wp_xerxcloud011"));
+   location lAcidL=GetLocation(GetNearestObjectByTag("wp_xerxcloud012"));
+
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidA);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidB);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidC);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidD);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidE);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidF);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidG);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidH);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidI);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidJ);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidK);
+   ApplyEffectAtLocation(DURATION_TYPE_PERMANENT,eAcid,lAcidL);
+   SetLocalInt(OBJECT_SELF,"ACTIVATED",TRUE);
   }
 
- else if (nStateA==2 && nStateB==2 && nStateC==2 && nStateD==2 && nStateE==2
-          && nStateF==2 && nStateG==2 && nDone==FALSE)
+ if (nEvent==101)
   {
-   SetLocked(oDoor,FALSE);
-   DelayCommand(0.5,PlaySound("gui_picklockopen"));
-   DelayCommand(0.5,ApplyEffectToObject(DURATION_TYPE_INSTANT,eUnlock,oDoor));
-   SpeakString("You have solved the puzzle, passed the Test of Mind, and unlocked this door!");
-   GiveXPToCreature(oPC,300);
-   SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
-  }
+   while (nCount < 76)
+    {
+     if (GetAreaOfEffectCreator(oCloud)==OBJECT_SELF)
+      {
+       DestroyObject(oCloud);
+      }
 
- else
-  {
-   ApplyEffectToObject(DURATION_TYPE_INSTANT,eDamage,oPC);
-   ApplyEffectToObject(DURATION_TYPE_INSTANT,eHit,oPC);
-   PlayVoiceChat(VOICE_CHAT_PAIN1,oPC);
-   SpeakString("The lever blasts you with magical force. You have not yet met the conditions under which it will work correctly.");
-  }
+     nCount=nCount+1;
+     oCloud=GetNearestObjectToLocation(OBJECT_TYPE_AREA_OF_EFFECT,lSelf,nCount);
+    }
 
- ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
+   SetLocalInt(OBJECT_SELF,"ACTIVATED",FALSE);
+  }
 }

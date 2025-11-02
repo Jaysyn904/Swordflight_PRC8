@@ -52,7 +52,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 3
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -67,7 +67,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 1
+                "value": 3
               },
               "IsChild": {
                 "type": "byte",
@@ -76,6 +76,21 @@
             },
             {
               "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": "scc_schnelchk001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -162,12 +177,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": "zarala001"
+          "value": "schnella001"
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Zarala examines the door. \"I think this door could only be opened by divine, rather than arcane magic. More specifically, it's sealed by unholy wards that could be dispelled by the clerical power of turning undead. Not something we have access to unfortunately.\""
+            "0": "Schnella examines the door. \"It would appear this door can only be opened by divine, rather than arcane magic. More specifically, it's sealed by unholy wards that could be dispelled by the clerical power of turning undead.\""
           }
         }
       },
@@ -200,25 +215,6 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_zarchk002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
@@ -234,7 +230,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_count001"
         },
         "Sound": {
           "type": "resref",
@@ -242,12 +238,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": ""
+          "value": "zarala001"
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> Your study of the door does not uncover anything useful."
+            "0": "Zarala examines the door. \"I think this door could only be opened by divine, rather than arcane magic. More specifically, it's sealed by unholy wards that could be dispelled by the clerical power of turning undead. Not something we have access to unfortunately.\""
           }
         }
       },
@@ -284,7 +280,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 1
+                "value": 3
               },
               "IsChild": {
                 "type": "byte",
@@ -299,11 +295,30 @@
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
+                "value": "scc_schnelchk001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -314,7 +329,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_rwrd002"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -327,7 +342,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success - Partial]</Start> Your study of the door indicates that it has been sealed with special unholy wards and that it will require divine, rather than arcane magic to dispel them. You are unable to determine anything more specific than this."
+            "0": "<StartCheck>[Failure]</Start> Your study of the door does not uncover anything useful."
           }
         }
       },
@@ -360,11 +375,110 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
+                "value": "scc_zarchk002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 3
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_schnelchk001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 6
+                "value": 7
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_rwrd002"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Success - Partial]</Start> Your study of the door indicates that it has been sealed with special unholy wards and that it will require divine, rather than arcane magic to dispel them. You are unable to determine anything more specific than this."
+          }
+        }
+      },
+      {
+        "__struct_id": 5,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 8
               },
               "IsChild": {
                 "type": "byte",
@@ -393,7 +507,7 @@
         }
       },
       {
-        "__struct_id": 5,
+        "__struct_id": 6,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -438,7 +552,7 @@
         }
       },
       {
-        "__struct_id": 6,
+        "__struct_id": 7,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -470,7 +584,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 8
+                "value": 10
               },
               "IsChild": {
                 "type": "byte",
@@ -485,7 +599,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 7
+                "value": 9
               },
               "IsChild": {
                 "type": "byte",
@@ -514,7 +628,7 @@
         }
       },
       {
-        "__struct_id": 7,
+        "__struct_id": 8,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -546,7 +660,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 9
+                "value": 11
               },
               "IsChild": {
                 "type": "byte",
@@ -578,7 +692,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 308
+    "value": 367
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -681,7 +795,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Zarala, can you determine how this door could be opened?\""
+            "0": "\"Schnella, can you determine how this door could be opened?\""
           }
         }
       },
@@ -751,36 +865,6 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkspcft003"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 4
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkspcft002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 3
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
@@ -800,7 +884,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_oncedone001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -809,7 +893,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Spellcraft]</Start> Attempt to determine how the door could be opened."
+            "0": "\"Zarala, can you determine how this door could be opened?\""
           }
         }
       },
@@ -850,7 +934,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "\"Guess we can't get in then. Too bad. Well, let's move on.\""
           }
         }
       },
@@ -874,7 +958,53 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkspcft003"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 5
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkspcft002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 4
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 3
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
         },
         "Quest": {
           "type": "cexostring",
@@ -882,7 +1012,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_count001"
+          "value": "sca_oncedone001"
         },
         "Sound": {
           "type": "resref",
@@ -891,7 +1021,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "<StartCheck>[Spellcraft]</Start> Attempt to determine how the door could be opened."
           }
         }
       },
@@ -923,7 +1053,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_count001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -964,6 +1094,88 @@
         },
         "Script": {
           "type": "resref",
+          "value": "sca_count001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
+          }
+        }
+      },
+      {
+        "__struct_id": 8,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_count001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
+          }
+        }
+      },
+      {
+        "__struct_id": 9,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
           "value": ""
         },
         "Sound": {
@@ -978,7 +1190,7 @@
         }
       },
       {
-        "__struct_id": 8,
+        "__struct_id": 10,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1006,7 +1218,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 7
+                "value": 8
               },
               "IsChild": {
                 "type": "byte",
@@ -1035,7 +1247,7 @@
         }
       },
       {
-        "__struct_id": 9,
+        "__struct_id": 11,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1088,7 +1300,7 @@
         },
         "Index": {
           "type": "dword",
-          "value": 6
+          "value": 7
         }
       },
       {
@@ -1099,7 +1311,7 @@
         },
         "Index": {
           "type": "dword",
-          "value": 5
+          "value": 6
         }
       },
       {

@@ -6,5 +6,5 @@ void main()
  ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,OBJECT_SELF);
  ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oPC);
  SetLocked(OBJECT_SELF,FALSE);
- GiveXPToCreature(oPC,90+d6(3));
+ GiveXPToCreature(oPC,50+d6(3));
 }

@@ -1,7 +1,14 @@
 void main()
 {
  object oPC=GetPCSpeaker();
+ int nDone=GetLocalInt(OBJECT_SELF,"REWARDDONE");
+ int nReward=GetLocalInt(OBJECT_SELF,"MYXP");
+ string sMessage=GetLocalString(OBJECT_SELF,"MYMESSAGE");
 
- GiveXPToCreature(oPC,80); //60
- SetLocalInt(OBJECT_SELF,"PCTALK",1);
+ if (nDone==FALSE)
+  {
+   SendMessageToPC(oPC,sMessage);
+   GiveXPToCreature(oPC,nReward);
+   SetLocalInt(OBJECT_SELF,"REWARDDONE",TRUE);
+  }
 }

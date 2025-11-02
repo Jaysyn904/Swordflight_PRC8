@@ -1,8 +1,10 @@
 int StartingConditional()
 {
- float fQuest=GetLocalFloat(GetModule(),"MAINQUEST");
+ object oPC=GetPCSpeaker();
+ object oArea=GetArea(oPC);
+ string sTag=GetTag(oArea);
 
- if (fQuest > 1.3)
+ if (GetStringLeft(sTag,11)=="ar_illusion")
   return TRUE;
 
  return FALSE;

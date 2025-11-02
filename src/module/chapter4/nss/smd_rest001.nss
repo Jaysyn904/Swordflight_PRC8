@@ -92,8 +92,6 @@ void main()
  int nDiff=GetGameDifficulty();
  int nHard=FALSE;
  float fQuest=GetLocalFloat(oMod,"MAINQUEST");
- vector vPC=GetPosition(oPC);
- float fHeight=vPC.z;
  /*int nMod=GetLocalInt(oMod,"RAIDLESS");
  int nRSQuest=GetLocalInt(oPC,"NW_JOURNAL_ENTRYj_rsinn");
  int nACount=GetLocalInt(GetArea(oPC),"AMBUSHCOUNT");
@@ -158,24 +156,6 @@ void main()
      FloatingTextStringOnCreature("You cannot rest now. Your special magical protections will have worn off by the time you awake.",oPC);
     }
 
-   else if (GetLocalInt(oArea,"INN")==TRUE && nRest==FALSE)
-    {
-     AssignCommand(oPC,ClearAllActions());
-     FloatingTextStringOnCreature("You cannot rest anywhere in the inn, only in a room you have purchased.",oPC);
-    }
-
-   else if (sArea=="ar_udvmpr001")
-    {
-     if (GetLocalInt(oArea,"VCOUNT") < 7)
-      {
-       AssignCommand(oPC,ClearAllActions());
-       FloatingTextStringOnCreature("You cannot rest in this dungeon with its masters still active.",oPC);
-      }
-
-     else
-      StandardRest(oPC);
-    }
-
    /*else if (fQuest > 3.2 && sArea != "ar_final002")
     {
      AssignCommand(oPC,ClearAllActions());
@@ -236,7 +216,7 @@ void main()
    else if (!GetIsAreaInterior(GetArea(oPC)) && nACount > 2 && d20() < (12+nACount))
     {
      StandardRest(oPC);
-    }
+    }*/
 
    else if (sArea=="ar_udarka001" || sArea=="ar_udarkc007")
     {
@@ -265,7 +245,7 @@ void main()
 
      else
       StandardRest(oPC);
-    }*/
+    }
 
    //End of special cases
 
@@ -274,100 +254,55 @@ void main()
      LaunchAmbush(oPC);
     }*/
 
-   else if (GetStringLeft(sArea,11)=="ar_kozquest" && nRnd < 5)
+   else if (GetStringLeft(sArea,8)=="ar_cavea" && nRnd < 5)
     {
      LaunchAmbush(oPC);
     }
 
-   else if (sArea=="ar_abyss001" && fHeight < 6.0 && nRnd < 10)
+   else if (GetStringLeft(sArea,8)=="ar_udark" && nRnd < 5)
     {
      LaunchAmbush(oPC);
     }
 
-   else if (GetStringRight(sArea,3) != "001" && GetStringLeft(sArea,8)=="ar_abyss" && nRnd < 9)
+   else if (GetStringLeft(sArea,8)=="ar_uxerx" && nRnd < 7)
     {
      LaunchAmbush(oPC);
     }
 
-   else if (GetStringRight(sArea,9)=="ar_behold" && nRnd < 10)
+  else if (GetStringLeft(sArea,10)=="ar_rndcave" && nRnd < 6)
     {
      LaunchAmbush(oPC);
     }
 
-   else if (GetStringLeft(sArea,11)=="ar_warquest" && nRnd < 8)
+ else if (GetStringLeft(sArea,10)=="ar_mflayer" && nRnd < 8)
     {
      LaunchAmbush(oPC);
     }
 
-  else if (GetStringLeft(sArea,11)=="ar_mnkquest" && nRnd < 5)
+ else if (GetStringLeft(sArea,11)=="ar_beholder" && nRnd < 8)
     {
      LaunchAmbush(oPC);
     }
 
-  else if (GetStringLeft(sArea,11)=="ar_rogquest" && nRnd < 7)
+ else if (GetStringLeft(sArea,7)=="ar_drow" && nRnd < 5)
     {
      LaunchAmbush(oPC);
     }
 
-  else if (GetStringLeft(sArea,11)=="ar_clrquest" && nRnd < 7)
+ else if (GetStringLeft(sArea,10)=="ar_duergar" && nRnd < 6)
     {
      LaunchAmbush(oPC);
     }
 
-  else if (GetStringLeft(sArea,11)=="ar_drdquest" && nRnd < 7)
+ else if (GetStringLeft(sArea,10)=="ar_aboleth" && nRnd < 6)
     {
      LaunchAmbush(oPC);
     }
 
-  else if (GetStringLeft(sArea,11)=="ar_arcquest" && nRnd < 7)
+ else if (sArea=="ar_explforest001" && nRnd < 6)
     {
      LaunchAmbush(oPC);
     }
-
- else if (GetStringLeft(sArea,9)=="ar_dragon" && nRnd < 7)
-   {
-    LaunchAmbush(oPC);
-   }
-
- else if (GetStringLeft(sArea,8)=="ar_sharp" && nRnd < 5)
-   {
-    LaunchAmbush(oPC);
-   }
-
- else if (GetStringLeft(sArea,9)=="ar_ambush" && nRnd < 4)
-   {
-    LaunchAmbush(oPC);
-   }
-
- else if (GetStringLeft(sArea,13)=="ar_darkcavern" && nRnd < 7)
-   {
-    LaunchAmbush(oPC);
-   }
-
- else if (GetStringLeft(sArea,11)=="ar_slimelab" && GetLocalInt(oPC,"NW_JOURNAL_ENTRYj_narcneen") < 2 && nRnd < 7)
-   {
-    LaunchAmbush(oPC);
-   }
-
- else if (GetStringLeft(sArea,11)=="ar_merccamp" && nRnd < 8)
-   {
-    LaunchAmbush(oPC);
-   }
-
- else if (sArea=="ar_sunkhome001" && nRnd < 4)
-   {
-    LaunchAmbush(oPC);
-   }
-
- else if (GetStringLeft(sArea,7)=="ar_wild" && nRnd < 4)
-   {
-    LaunchAmbush(oPC);
-   }
-
- else if (GetStringLeft(sArea,10)=="ar_vehlarr" && nRnd < 7)
-   {
-    LaunchAmbush(oPC);
-   }
 
    //Default Rest
  else

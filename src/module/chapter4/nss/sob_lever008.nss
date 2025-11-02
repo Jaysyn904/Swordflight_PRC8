@@ -1,71 +1,46 @@
 void main()
 {
  object oPC=GetLastUsedBy();
- object oArea=GetArea(OBJECT_SELF);
- object oPortal=GetObjectByTag("wp_tomba001");
- location lPortal=GetLocation(oPortal);
- string sID=GetStringRight(GetTag(OBJECT_SELF),3);
- int nCount=GetLocalInt(oArea,"LEVERCOUNT")+1;
- effect eDamage=EffectDamage(d6(3)+12,DAMAGE_TYPE_DIVINE);
- effect eHit=EffectVisualEffect(VFX_IMP_DIVINE_STRIKE_HOLY);
- effect eUnlock=EffectVisualEffect(VFX_IMP_KNOCK);
+ object oDoor=GetNearestObjectByTag("dr_aboleth016");
+ object oStatueA=GetNearestObjectByTag("pl_statuepuzzle201");
+ object oStatueB=GetNearestObjectByTag("pl_statuepuzzle202");
+ object oStatueC=GetNearestObjectByTag("pl_statuepuzzle203");
+ object oStatueD=GetNearestObjectByTag("pl_statuepuzzle204");
+ int nStateA=GetLocalInt(oStatueA,"PUZZLESTATE");
+ int nStateB=GetLocalInt(oStatueB,"PUZZLESTATE");
+ int nStateC=GetLocalInt(oStatueC,"PUZZLESTATE");
+ int nStateD=GetLocalInt(oStatueD,"PUZZLESTATE");
  int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
- int nXP=GetJournalQuestExperience("j_gorzhunA");
- int nReward=nXP/2;
+ effect eDamage=EffectDamage(d6(3)+12,DAMAGE_TYPE_MAGICAL);
+ effect eHit=EffectVisualEffect(VFX_IMP_MAGBLUE);
+ effect eUnlock=EffectVisualEffect(VFX_IMP_KNOCK);
+ //int nXP=GetJournalQuestExperience("j_puzzleA");
 
+ ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
 
  if (nDone==TRUE)
   {
-   SpeakString("It appears this lever can no longer be moved.");
+   SpeakString("The door has been unlocked. There is no need to do anything more with this lever.");
   }
 
- else if (nCount==1 && sID=="001")
+ else if (nStateA==3 && nStateB==3 && nStateC==3 && nStateD==3 && nDone==FALSE)
   {
-   ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
-   SpeakString("It feels as if something has clicked into place beneath the lever.");
-   SetLocalInt(oArea,"LEVERCOUNT",nCount);
+   SetLocked(oDoor,FALSE);
+   DelayCommand(0.5,PlaySound("gui_picklockopen"));
+   DelayCommand(0.5,ApplyEffectToObject(DURATION_TYPE_INSTANT,eUnlock,oDoor));
+   SpeakString("You have unlocked this door!");
+   AddJournalQuestEntry("j_puzzleA",2,oPC);
+   GiveXPToCreature(oPC,300);
    SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
-  }
-
- else if (nCount==2 && sID=="002")
-  {
-   ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
-   SpeakString("It feels as if something has clicked into place beneath the lever.");
-   SetLocalInt(oArea,"LEVERCOUNT",nCount);
-   SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
-  }
-
- else if (nCount==3 && sID=="003")
-  {
-   ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
-   SpeakString("It feels as if something has clicked into place beneath the lever.");
-   SetLocalInt(oArea,"LEVERCOUNT",nCount);
-   SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
-  }
-
- else if (nCount==4 && sID=="004")
-  {
-   ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
-   CreateObject(OBJECT_TYPE_PLACEABLE,"pl_portal009",lPortal);
-   SetMapPinEnabled(oPortal,1);
-   GiveXPToCreature(oPC,nReward);
-   SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
-   SpeakString("In the distance, you hear what sounds like some sort of magical effect. Perhaps operating the levers has done something elsewhere that will aid your progress here.");
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
   }
 
  else
   {
-   ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
    ApplyEffectToObject(DURATION_TYPE_INSTANT,eDamage,oPC);
    ApplyEffectToObject(DURATION_TYPE_INSTANT,eHit,oPC);
    PlayVoiceChat(VOICE_CHAT_PAIN1,oPC);
-   SpeakString("You are blasted you with magical force. Apparently this was the wrong lever to operate at this point.");
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
+   SpeakString("The lever blasts you with magical force. You have not yet met the conditions under which it will work correctly.");
   }
 
-
+ ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
 }

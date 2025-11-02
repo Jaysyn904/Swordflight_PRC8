@@ -4,14 +4,13 @@
 void main()
 {
  object oSelf=OBJECT_SELF;
- string sNameA=GetName(oSelf);
+ string sName=GetName(oSelf);
  string sTag=GetStringRight(GetTag(oSelf),3);
  object oHealer=GetNearestObjectByTag("pl_heal"+sTag);
  //object oAux=GetNearestObjectByTag("pl_heal"+sTag+"_aux");
  effect eBeam=EffectBeam(VFX_BEAM_EVIL,oHealer,BODY_NODE_CHEST);
  effect eVis=EffectVisualEffect(VFX_IMP_HEALING_G);
  effect eHeal=EffectHeal(48+d6(6));
- string sNameB=GetName(oHealer);
 
  if(GetCurrentHitPoints(oSelf) == 1 && GetTotalDamageDealt() > 0)
   {
@@ -26,7 +25,7 @@ void main()
      ApplyEffectToObject(DURATION_TYPE_TEMPORARY,eBeam,oSelf,3.0);
      ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oSelf);
      ApplyEffectToObject(DURATION_TYPE_INSTANT,eHeal,oSelf);
-     SpeakString("A beam shoots from a nearby "+sNameB+", and appears to heal the "+sNameA+"'s wounds. It is doubtful you will be able to kill this foe so long as the "+sNameB+" remains intact.");
+     SpeakString("A beam shoots from the pedestal, and appears to heal the "+sName+"'s wounds. It is doubtful you will be able to kill the creature so long as the pedestal remains intact.");
     }
 
    ExecuteScript("nw_c2_default6",oSelf);

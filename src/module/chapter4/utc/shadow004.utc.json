@@ -14,7 +14,7 @@
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 28.0
+    "value": 26.0
   },
   "ClassList": {
     "type": "list",
@@ -57,7 +57,7 @@
   },
   "CRAdjust": {
     "type": "int",
-    "value": 1
+    "value": -1
   },
   "CurrentHitPoints": {
     "type": "short",
@@ -79,7 +79,7 @@
   },
   "Dex": {
     "type": "byte",
-    "value": 32
+    "value": 30
   },
   "Disarmable": {
     "type": "byte",
@@ -100,13 +100,6 @@
         "EquippedRes": {
           "type": "resref",
           "value": "x2_it_mbracer006"
-        }
-      },
-      {
-        "__struct_id": 16,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "nw_wbwmsl006"
         }
       },
       {
@@ -375,26 +368,6 @@
     "type": "byte",
     "value": 0
   },
-  "ItemList": {
-    "type": "list",
-    "value": [
-      {
-        "__struct_id": 0,
-        "InventoryRes": {
-          "type": "resref",
-          "value": "manytalon005"
-        },
-        "Repos_PosX": {
-          "type": "word",
-          "value": 0
-        },
-        "Repos_Posy": {
-          "type": "word",
-          "value": 0
-        }
-      }
-    ]
-  },
   "LastName": {
     "type": "cexolocstring",
     "value": {
@@ -491,7 +464,7 @@
   },
   "ScriptSpawn": {
     "type": "resref",
-    "value": "sk_spwnarchr001"
+    "value": "sk_spwnarchr002"
   },
   "ScriptSpellAt": {
     "type": "resref",
@@ -499,7 +472,7 @@
   },
   "ScriptUserDefine": {
     "type": "resref",
-    "value": "x2_def_userdef"
+    "value": "sk_udrange006"
   },
   "SkillList": {
     "type": "list",
@@ -754,6 +727,21 @@
         "Value": {
           "type": "int",
           "value": 1
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Name": {
+          "type": "cexostring",
+          "value": "X2_USERDEFINED_ONSPAWN_EVENTS"
+        },
+        "Type": {
+          "type": "dword",
+          "value": 1
+        },
+        "Value": {
+          "type": "int",
+          "value": 2
         }
       }
     ]

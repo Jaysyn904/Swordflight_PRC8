@@ -1,41 +1,29 @@
-#include "x2_inc_itemprop"
-
 void main()
 {
  object oPC=GetPCSpeaker();
- object oRing=GetItemPossessedBy(oPC,"arcring001");
- string sName=GetName(oRing);
- string sID=GetStringLeft(sName,4);
- effect eSpellA=EffectVisualEffect(VFX_FNF_SOUND_BURST);
- effect eSpellB=EffectVisualEffect(VFX_FNF_IMPLOSION);
- effect eSpellC=EffectVisualEffect(VFX_FNF_TIME_STOP);
- location lSelf=GetLocation(OBJECT_SELF);
- int nEnhance=GetLocalInt(OBJECT_SELF,"ENHANCEMENT");
+ int nSpCraft=GetSkillRank(SKILL_SPELLCRAFT,oPC);
+ int nXP=75+nSpCraft+d10(2);
+ object oZar=GetObjectByTag("zarala001");
+ effect eVis=EffectVisualEffect(VFX_IMP_LIGHTNING_M);
+ effect eHitA=EffectDamage(d6(1),DAMAGE_TYPE_ACID);
+ effect eHitB=EffectDamage(d6(1),DAMAGE_TYPE_COLD);
+ effect eHitC=EffectDamage(d6(1),DAMAGE_TYPE_ELECTRICAL);
+ effect eHitD=EffectDamage(d6(1),DAMAGE_TYPE_FIRE);
 
- if (!GetIsObjectValid(oRing))
-  {
-   ActionPauseConversation();
-   SpeakString("You must keep the ring in your possession.");
-  }
-
- else if (nEnhance >= 1)
-  {
-   SpeakString("You have already conferred this enhancement, or an equivalent one.");
-  }
-
- else
-  {
-   IPSafeAddItemProperty(oRing,ItemPropertySkillBonus(SKILL_SPELLCRAFT,4),0.0,X2_IP_ADDPROP_POLICY_IGNORE_EXISTING);
-   GiveXPToCreature(oPC,50);
-   SetLocalInt(OBJECT_SELF,"ENHANCEMENT",1);
-
-   if (sID=="Bard")
-    ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eSpellA,lSelf);
-
-   else if (sID=="Sorc")
-    ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eSpellB,lSelf);
-
-   else
-    ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eSpellC,lSelf);
-  }
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oPC);
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eHitA,oPC);
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eHitB,oPC);
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eHitC,oPC);
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eHitD,oPC);
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oZar);
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eHitA,oZar);
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eHitB,oZar);
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eHitC,oZar);
+ ApplyEffectToObject(DURATION_TYPE_INSTANT,eHitD,oZar);
+ PlayVoiceChat(VOICE_CHAT_PAIN2,oPC);
+ PlayVoiceChat(VOICE_CHAT_PAIN1,oZar);
+ GiveXPToCreature(oPC,nXP);
+ CreateItemOnObject("crystalmagic002",oPC);
+ SetLocalInt(OBJECT_SELF,"PCTALK",2);
+ ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
 }

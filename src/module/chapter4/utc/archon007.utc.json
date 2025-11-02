@@ -2,7 +2,7 @@
   "__data_type": "UTC ",
   "Appearance_Type": {
     "type": "word",
-    "value": 294
+    "value": 295
   },
   "BodyBag": {
     "type": "byte",
@@ -10,11 +10,11 @@
   },
   "Cha": {
     "type": "byte",
-    "value": 18
+    "value": 17
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 30.0
+    "value": 29.0
   },
   "ClassList": {
     "type": "list",
@@ -27,7 +27,7 @@
         },
         "ClassLevel": {
           "type": "short",
-          "value": 15
+          "value": 8
         }
       },
       {
@@ -38,7 +38,18 @@
         },
         "ClassLevel": {
           "type": "short",
-          "value": 10
+          "value": 9
+        }
+      },
+      {
+        "__struct_id": 2,
+        "Class": {
+          "type": "int",
+          "value": 6
+        },
+        "ClassLevel": {
+          "type": "short",
+          "value": 3
         }
       }
     ]
@@ -53,15 +64,15 @@
   },
   "Conversation": {
     "type": "resref",
-    "value": "c_champion001"
+    "value": "c_minion009"
   },
   "CRAdjust": {
     "type": "int",
-    "value": -17
+    "value": 4
   },
   "CurrentHitPoints": {
     "type": "short",
-    "value": 325
+    "value": 240
   },
   "DecayTime": {
     "type": "dword",
@@ -74,12 +85,12 @@
   "Description": {
     "type": "cexolocstring",
     "value": {
-      "id": 12430
+      "id": 12417
     }
   },
   "Dex": {
     "type": "byte",
-    "value": 13
+    "value": 16
   },
   "Disarmable": {
     "type": "byte",
@@ -89,77 +100,98 @@
     "type": "list",
     "value": [
       {
+        "__struct_id": 1,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "nw_armhe006"
+        }
+      },
+      {
         "__struct_id": 2,
         "EquippedRes": {
           "type": "resref",
-          "value": "nw_aarcl007"
+          "value": "nw_cloth010"
+        }
+      },
+      {
+        "__struct_id": 4,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "nw_it_mboots017"
+        }
+      },
+      {
+        "__struct_id": 8,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "x0_it_mbracer002"
         }
       },
       {
         "__struct_id": 16,
         "EquippedRes": {
           "type": "resref",
-          "value": "celestblade001"
+          "value": "holygsword001"
         }
       },
       {
-        "__struct_id": 32,
+        "__struct_id": 64,
         "EquippedRes": {
           "type": "resref",
-          "value": "nw_ashmto008"
+          "value": "nw_maarcl095"
         }
       },
       {
         "__struct_id": 256,
         "EquippedRes": {
           "type": "resref",
-          "value": "specnpcring002"
+          "value": "nw_it_mring020"
         }
       },
       {
         "__struct_id": 512,
         "EquippedRes": {
           "type": "resref",
-          "value": "grdprotect001"
+          "value": "nw_it_mneck010"
         }
       },
       {
         "__struct_id": 1024,
         "EquippedRes": {
           "type": "resref",
-          "value": "monsterbelt001"
+          "value": "nw_it_mbelt008"
         }
       },
       {
-        "__struct_id": 2048,
+        "__struct_id": 8192,
         "EquippedRes": {
           "type": "resref",
-          "value": "arrowholy001"
+          "value": "boltholy001"
+        }
+      },
+      {
+        "__struct_id": 65536,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "nw_it_crewps010"
         }
       },
       {
         "__struct_id": 131072,
         "EquippedRes": {
           "type": "resref",
-          "value": "nw_it_creitem045"
+          "value": "nw_it_creitem182"
         }
       }
     ]
   },
   "FactionID": {
     "type": "word",
-    "value": 12
+    "value": 11
   },
   "FeatList": {
     "type": "list",
     "value": [
-      {
-        "__struct_id": 1,
-        "Feat": {
-          "type": "word",
-          "value": 0
-        }
-      },
       {
         "__struct_id": 1,
         "Feat": {
@@ -185,7 +217,21 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
+          "value": 300
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
           "value": 408
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 379
         }
       },
       {
@@ -199,6 +245,27 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
+          "value": 228
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 217
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 219
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
           "value": 909
         }
       },
@@ -206,35 +273,14 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 584
+          "value": 69
         }
       },
       {
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 636
-        }
-      },
-      {
-        "__struct_id": 1,
-        "Feat": {
-          "type": "word",
-          "value": 391
-        }
-      },
-      {
-        "__struct_id": 1,
-        "Feat": {
-          "type": "word",
-          "value": 63
-        }
-      },
-      {
-        "__struct_id": 1,
-        "Feat": {
-          "type": "word",
-          "value": 68
+          "value": 54
         }
       },
       {
@@ -248,7 +294,7 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 726
+          "value": 1089
         }
       },
       {
@@ -256,6 +302,20 @@
         "Feat": {
           "type": "word",
           "value": 28
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 411
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 302
         }
       },
       {
@@ -276,14 +336,14 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 243
+          "value": 237
         }
       },
       {
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 237
+          "value": 238
         }
       },
       {
@@ -311,14 +371,21 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 101
+          "value": 294
         }
       },
       {
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 106
+          "value": 107
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Feat": {
+          "type": "word",
+          "value": 92
         }
       },
       {
@@ -341,21 +408,14 @@
           "type": "word",
           "value": 46
         }
-      },
-      {
-        "__struct_id": 1,
-        "Feat": {
-          "type": "word",
-          "value": 144
-        }
       }
     ]
   },
   "FirstName": {
     "type": "cexolocstring",
     "value": {
-      "0": "Celestial Avenger",
-      "id": 12431
+      "0": "Hound Archon",
+      "id": 12418
     }
   },
   "fortbonus": {
@@ -372,11 +432,11 @@
   },
   "HitPoints": {
     "type": "short",
-    "value": 325
+    "value": 240
   },
   "Int": {
     "type": "byte",
-    "value": 16
+    "value": 10
   },
   "Interruptable": {
     "type": "byte",
@@ -397,7 +457,7 @@
         "__struct_id": 0,
         "InventoryRes": {
           "type": "resref",
-          "value": "x0_wbwmln004"
+          "value": "x0_wbwmxh001"
         },
         "Repos_PosX": {
           "type": "word",
@@ -412,7 +472,11 @@
         "__struct_id": 1,
         "InventoryRes": {
           "type": "resref",
-          "value": "curesevpot001"
+          "value": "potionpack"
+        },
+        "Pickpocketable": {
+          "type": "byte",
+          "value": 1
         },
         "Repos_PosX": {
           "type": "word",
@@ -439,11 +503,11 @@
   },
   "MaxHitPoints": {
     "type": "short",
-    "value": 450
+    "value": 340
   },
   "NaturalAC": {
     "type": "byte",
-    "value": 11
+    "value": 13
   },
   "NoPermDeath": {
     "type": "byte",
@@ -451,7 +515,7 @@
   },
   "PaletteID": {
     "type": "byte",
-    "value": 23
+    "value": 47
   },
   "PerceptionRange": {
     "type": "byte",
@@ -467,7 +531,7 @@
   },
   "PortraitId": {
     "type": "word",
-    "value": 561
+    "value": 556
   },
   "Race": {
     "type": "byte",
@@ -487,7 +551,7 @@
   },
   "ScriptDeath": {
     "type": "resref",
-    "value": "sk_dthcmnr004"
+    "value": "sk_dthcmnr007"
   },
   "ScriptDialogue": {
     "type": "resref",
@@ -495,7 +559,7 @@
   },
   "ScriptDisturbed": {
     "type": "resref",
-    "value": "nw_c2_default8"
+    "value": "sk_ondstrb001"
   },
   "ScriptEndRound": {
     "type": "resref",
@@ -519,7 +583,7 @@
   },
   "ScriptSpawn": {
     "type": "resref",
-    "value": "sk_spwncc001"
+    "value": "nw_c2_default9"
   },
   "ScriptSpellAt": {
     "type": "resref",
@@ -536,56 +600,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 15
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 15
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
           "value": 0
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 28
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 10
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 12
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 24
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 10
         }
       },
       {
@@ -606,6 +621,48 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
+          "value": 23
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 4
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 4
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 12
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 4
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
           "value": 0
         }
       },
@@ -641,21 +698,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 0
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 11
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Rank": {
-          "type": "byte",
-          "value": 24
+          "value": 4
         }
       },
       {
@@ -669,6 +712,27 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
+          "value": 5
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 12
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Rank": {
+          "type": "byte",
           "value": 0
         }
       },
@@ -683,7 +747,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 10
+          "value": 5
         }
       },
       {
@@ -745,7 +809,7 @@
         },
         "SpellCasterLevel": {
           "type": "byte",
-          "value": 15
+          "value": 10
         },
         "SpellFlags": {
           "type": "byte",
@@ -760,7 +824,7 @@
         },
         "SpellCasterLevel": {
           "type": "byte",
-          "value": 0
+          "value": 1
         },
         "SpellFlags": {
           "type": "byte",
@@ -771,11 +835,11 @@
         "__struct_id": 4,
         "Spell": {
           "type": "word",
-          "value": 11
+          "value": 31
         },
         "SpellCasterLevel": {
           "type": "byte",
-          "value": 15
+          "value": 10
         },
         "SpellFlags": {
           "type": "byte",
@@ -786,26 +850,11 @@
         "__struct_id": 4,
         "Spell": {
           "type": "word",
-          "value": 133
+          "value": 414
         },
         "SpellCasterLevel": {
           "type": "byte",
-          "value": 15
-        },
-        "SpellFlags": {
-          "type": "byte",
-          "value": 1
-        }
-      },
-      {
-        "__struct_id": 4,
-        "Spell": {
-          "type": "word",
-          "value": 156
-        },
-        "SpellCasterLevel": {
-          "type": "byte",
-          "value": 15
+          "value": 10
         },
         "SpellFlags": {
           "type": "byte",
@@ -820,7 +869,7 @@
   },
   "Str": {
     "type": "byte",
-    "value": 27
+    "value": 25
   },
   "Subrace": {
     "type": "cexostring",
@@ -842,26 +891,6 @@
     "type": "resref",
     "value": "archon007"
   },
-  "VarTable": {
-    "type": "list",
-    "value": [
-      {
-        "__struct_id": 0,
-        "Name": {
-          "type": "cexostring",
-          "value": "X2_L_SPAWN_USE_AMBIENT"
-        },
-        "Type": {
-          "type": "dword",
-          "value": 1
-        },
-        "Value": {
-          "type": "int",
-          "value": 1
-        }
-      }
-    ]
-  },
   "WalkRate": {
     "type": "int",
     "value": 7
@@ -872,10 +901,10 @@
   },
   "Wings_New": {
     "type": "dword",
-    "value": 0
+    "value": 205
   },
   "Wis": {
     "type": "byte",
-    "value": 17
+    "value": 14
   }
 }

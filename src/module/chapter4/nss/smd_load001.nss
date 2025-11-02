@@ -24,7 +24,7 @@ void main()
 
  SetModuleSwitch (MODULE_SWITCH_ENABLE_CRAFT_WAND_50_CHARGES, TRUE);
 
- SetModuleSwitch (MODULE_SWITCH_ENABLE_BEBILITH_RUIN_ARMOR, TRUE);
+ SetModuleSwitch (MODULE_SWITCH_ENABLE_BEBILITH_RUIN_ARMOR, FALSE);
 
  //incorporate mount support from x3_mod_def_enter:
  object oPC=GetEnteringObject();
@@ -49,5 +49,5 @@ void main()
 
 //Module-Specific Code follows.
  SetLocalInt(GetModule(), "X3_MOUNTS_EXTERNAL_ONLY", TRUE); //No horses indoors
- SetMaxHenchmen(5);
+ SetMaxHenchmen(4);
 }

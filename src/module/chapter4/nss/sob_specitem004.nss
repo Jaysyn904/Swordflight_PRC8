@@ -11,40 +11,31 @@ void main()
    oPC=GetMaster(oPC);
   }
 
- int nAlign=GetAlignmentGoodEvil(oPC);
-
  if (nDone==TRUE)
   return;
 
- /*if (GetHasFeat(FEAT_WEAPON_FOCUS_STAFF,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_STAFF,oPC) || GetHasFeat(FEAT_WEAPON_FOCUS_GREAT_AXE,oPC)
-     || GetHasFeat(FEAT_IMPROVED_CRITICAL_GREAT_AXE,oPC) ||GetHasFeat(FEAT_WEAPON_FOCUS_GREAT_SWORD,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_GREAT_SWORD,oPC)
-     || GetHasFeat(FEAT_WEAPON_FOCUS_HEAVY_FLAIL,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_HEAVY_FLAIL,oPC) || GetHasFeat(FEAT_WEAPON_FOCUS_SCYTHE,oPC)
-     || GetHasFeat(FEAT_IMPROVED_CRITICAL_SCYTHE,oPC) || GetHasFeat(FEAT_WEAPON_FOCUS_SPEAR,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_SPEAR,oPC)
-     || GetHasFeat(FEAT_WEAPON_FOCUS_HALBERD,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_HALBERD,oPC) ||GetHasFeat(FEAT_WEAPON_FOCUS_TRIDENT,oPC)
-     || GetHasFeat(FEAT_IMPROVED_CRITICAL_TRIDENT,oPC))
+ if (GetHasFeat(FEAT_WEAPON_FOCUS_SPEAR,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_SPEAR,oPC))
+  CreateItemOnObject("holyvengspear001");
 
-  CreateItemOnObject("monkstaff005");
+ else if (GetHasFeat(FEAT_WEAPON_FOCUS_LIGHT_MACE,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_LIGHT_MACE,oPC))
+  CreateItemOnObject("holyvengmace001");
 
- else
-  CreateItemOnObject("monkkama005");*/
+ else if (GetHasFeat(FEAT_WEAPON_FOCUS_MORNING_STAR,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_MORNING_STAR,oPC))
+  CreateItemOnObject("holyvengstar001");
 
- if (GetHasFeat(FEAT_GOOD_AIM,oPC) || GetHasFeat(FEAT_BATTLE_TRAINING_VERSUS_REPTILIANS,oPC))
-  CreateItemOnObject("monkclub005");
+ else if (GetHasFeat(FEAT_WEAPON_FOCUS_KAMA,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_KAMA,oPC)
+     || GetHasFeat(FEAT_WEAPON_PROFICIENCY_MONK,oPC))
+  CreateItemOnObject("holyvengkama001");
 
- else
-  CreateItemOnObject("monkstaff005");
+ else if (GetHasFeat(FEAT_WEAPON_FOCUS_KUKRI,oPC) || GetHasFeat(FEAT_IMPROVED_CRITICAL_KUKRI,oPC)
+     || GetHasFeat(FEAT_WEAPON_PROFICIENCY_EXOTIC,oPC))
+  CreateItemOnObject("holyvengkukri001");
 
- if (nAlign==ALIGNMENT_EVIL)
-  {
-   object oStarA=CreateItemOnObject("manytalon005",OBJECT_SELF,50);
-   SetIdentified(oStarA,TRUE);
-  }
+ else if (GetHasFeat(FEAT_WEAPON_FINESSE,oPC))
+   CreateItemOnObject("holyvengmace001");
 
  else
-  {
-   object oStarB=CreateItemOnObject("ojydostar005",OBJECT_SELF,50);
-   SetIdentified(oStarB,TRUE);
-  }
+  CreateItemOnObject("holyvengstar001");
 
  SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
 }

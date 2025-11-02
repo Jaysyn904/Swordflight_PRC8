@@ -48,22 +48,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_zarchk002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 3
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": "scc_zarchk001"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -75,7 +60,7 @@
               }
             },
             {
-              "__struct_id": 2,
+              "__struct_id": 1,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -93,7 +78,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_henchchk001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -106,7 +91,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Many old books, surprisingly and perhaps magically well-preserved, are lined up here. Most of them seem to be written in languages rarely used in modern Faerun."
+            "0": "This bookcase is filled with martial arts manuals, and similar books discussing fighting styles and techniques associated with monks."
           }
         }
       },
@@ -167,7 +152,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> Most of the books prove to be incomprehensible."
+            "0": "The manuals and books provide you with much information about effective techniques and training methods that can be employed in unarmed martial arts and related fighting styles. As you do not employ such exotic techniques, and indeed are not even a conventional warrior, it proves to have very limited relevance for you."
           }
         }
       },
@@ -187,7 +172,7 @@
         },
         "Delay": {
           "type": "dword",
-          "value": 4294967295
+          "value": 0
         },
         "Quest": {
           "type": "cexostring",
@@ -204,41 +189,18 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 6
+                "value": 3
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 5
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": "sca_rwrdonce004"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -251,7 +213,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> The languages employed prove to be sufficiently similar to other ancient languages you have studied to be comprehensible. Most of the books contain information about various deities, some no longer active in the Realms, and ancient religions."
+            "0": "The manuals and books provide you with much information about effective techniques and training methods that can be employed in unarmed martial arts and related fighting styles. While much of it is of dubious relevance to a more conventional warrior such as yourself, you still think you have learned a few things that could be adapted to your own fighting style, and that your abilities will be at least somewhat improved as a result."
           }
         }
       },
@@ -307,12 +269,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": "zarala001"
+          "value": ""
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Most of these aren't languages I'm familiar with. I can only help you with a few of them.\""
+            "0": "The manuals and books provide you with much information about effective techniques and training methods that can be employed in unarmed martial arts and related fighting styles. You are confident that your own fighting abilities will be improved by this knowledge."
           }
         }
       },
@@ -332,7 +294,7 @@
         },
         "Delay": {
           "type": "dword",
-          "value": 0
+          "value": 4294967295
         },
         "Quest": {
           "type": "cexostring",
@@ -343,21 +305,6 @@
           "value": [
             {
               "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 6
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -388,134 +335,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Various books full of religious lore line the shelves of this bookcase, most written in languages rarely used in modern Faerun. The languages employed proved to be sufficiently similar to other ancient languages you have studied to be comprehensible, allowing you to study the magical lore they contain."
+            "0": "The manuals and books provide you with much information about effective techniques and training methods that can be employed in unarmed martial arts and related fighting styles. You are confident that your skills as a monk will be improved by this knowledge."
           }
         }
       },
       {
         "__struct_id": 5,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "RepliesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 7
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Speaker": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "The books provide much information about ancient deities and religions, some of which is interesting. As you are not a divine caster, however, you are uncertain how relevant it is."
-          }
-        }
-      },
-      {
-        "__struct_id": 6,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "RepliesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 8
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Speaker": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "The information about ancient religions aids your understanding of your own faith, which you are confident will improve your ability to serve <Deity>."
-          }
-        }
-      },
-      {
-        "__struct_id": 7,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -555,7 +380,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "There is nothing further to be done with the bookcase."
+            "0": "You have learned what you can from the manuals and books here, and there is nothing further to be done with them."
           }
         }
       }
@@ -563,7 +388,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 269
+    "value": 261
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -609,7 +434,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I doubt we can get much out of this. Let's just leave it.\""
+            "0": "Leave."
           }
         }
       },
@@ -638,7 +463,37 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chklore003"
+                "value": "scc_mnk001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 4
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_mnk003"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 3
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": "scc_ftr003"
               },
               "Index": {
                 "type": "dword",
@@ -650,10 +505,10 @@
               }
             },
             {
-              "__struct_id": 1,
+              "__struct_id": 3,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_mnk001"
               },
               "Index": {
                 "type": "dword",
@@ -672,7 +527,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_bookxp005"
         },
         "Sound": {
           "type": "resref",
@@ -681,7 +536,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Lore]</Start> \"Let's see if I can deciper this.\""
+            "0": "Spend some time studying the material."
           }
         }
       },
@@ -722,262 +577,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Guess there's nothing to be done with this stuff. Let's just leave it.\""
+            "0": "Leave."
           }
         }
       },
       {
         "__struct_id": 3,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 3
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"Hmn, I wonder if I'll actually be able to read any of this...\""
-          }
-        }
-      },
-      {
-        "__struct_id": 4,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chklore003"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 2
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Lore]</Start> \"Let's see if I can deciper this.\""
-          }
-        }
-      },
-      {
-        "__struct_id": 5,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Leave it for now."
-          }
-        }
-      },
-      {
-        "__struct_id": 6,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_arcane001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 6
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 5
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_bookxp002"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Spend some time studying the material."
-          }
-        }
-      },
-      {
-        "__struct_id": 7,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1018,7 +623,48 @@
         }
       },
       {
-        "__struct_id": 8,
+        "__struct_id": 4,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
+          }
+        }
+      },
+      {
+        "__struct_id": 5,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1071,22 +717,11 @@
         },
         "Index": {
           "type": "dword",
-          "value": 7
+          "value": 5
         }
       },
       {
         "__struct_id": 1,
-        "Active": {
-          "type": "resref",
-          "value": "scc_count002"
-        },
-        "Index": {
-          "type": "dword",
-          "value": 4
-        }
-      },
-      {
-        "__struct_id": 2,
         "Active": {
           "type": "resref",
           "value": ""

@@ -14,7 +14,6 @@ void main()
  //string sAbortScript = "cutabort" + IntToString(nCutNum);
 
  object oArea=GetArea(oPC);
- string sArea=GetTag(oArea);
  location lJump;
 
  //if(CutGetIsMainPC(oPC))
@@ -30,7 +29,7 @@ void main()
    // CutRestore* functions which should still work after the cutscene has been aborted).
    //ExecuteScript(sAbortScript, GetModule());
 
-   /*if (GetTag(oArea)=="ar_zektower001")
+   if (GetTag(oArea)=="ar_zektower001")
     {
      CutDisableCutscene(nCutNum,0.0,0.0,RESTORE_TYPE_NONE);
      ExecuteScript("s_cutscene001",oArea);
@@ -40,31 +39,11 @@ void main()
     {
      CutDisableCutscene(nCutNum,0.0,0.0,RESTORE_TYPE_NONE);
      ExecuteScript("s_cutscene002",oArea);
-    }*/
-
-   if (sArea=="ar_dryad001")
-    {
-     object oTalA=GetObjectByTag("cultist101");
-     object oTalB=GetObjectByTag("cultist102");
-     object oTalC=GetObjectByTag("cultist103");
-
-
-     if (GetIsObjectValid(oTalA) && !GetIsDead(oTalA))
-      ApplyEffectToObject(DURATION_TYPE_INSTANT,EffectDeath(),oTalA);
-
-     if (GetIsObjectValid(oTalB) && !GetIsDead(oTalB))
-      ApplyEffectToObject(DURATION_TYPE_INSTANT,EffectDeath(),oTalB);
-
-     if (GetIsObjectValid(oTalC) && !GetIsDead(oTalC))
-      ApplyEffectToObject(DURATION_TYPE_INSTANT,EffectDeath(),oTalC);
-
-     CutDisableCutscene(nCutNum,0.0,0.0,RESTORE_TYPE_NORMAL);
-     ExecuteScript("s_cutscene002",oArea);
     }
 
-   else if (sArea=="ar_sharpwood009")
+   else if (GetTag(oArea)=="ar_udarkd004")
     {
-     CutDisableCutscene(nCutNum,0.0,0.0,RESTORE_TYPE_NORMAL);
+     CutDisableCutscene(nCutNum,0.0,0.0,RESTORE_TYPE_NONE);
      ExecuteScript("s_cutscene003",oArea);
     }
 

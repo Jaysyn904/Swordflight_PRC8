@@ -48,36 +48,6 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_tracker001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 2
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": "scc_gund001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
@@ -93,7 +63,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_henchchk001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -106,7 +76,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Tracks can be found on the forest floor here. They appear to represent a wide variety of different creatures."
+            "0": "You notice some tracks left in the dirt here, left by various creatures moving about here. Unfortunately you lack sufficient competence as a tracker to learn anything particularly useful from them."
           }
         }
       },
@@ -143,22 +113,18 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 0
+                "value": 1
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": "sca_tracker005"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -166,12 +132,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": "gund001"
+          "value": ""
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Still lots made by goblins and worgs, but traces of many other critters here, too. What you'd expect as we're almost in the center of the woods, so a crossroads of sorts. Gnolls, werewolves, giant spiders, probably a few other things. Goblins are the only ones I care about.\""
+            "0": "You notice some tracks left in the dirt here, which you identify as having been left by driders."
           }
         }
       },
@@ -223,7 +189,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_tracker001"
+          "value": "sca_tracker007"
         },
         "Sound": {
           "type": "resref",
@@ -236,7 +202,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Closer examination of the tracks indicates that some have been left by goblinoid creatures, some by wolves or wolf-like animals, some by werewolves, some by gnolls, and some by giant spiders. Fainter traces possibly represent other creatures, who left insufficient evidence to be identified. Apparently a lot of different creatures pass through these woods."
+            "0": "Studying the tracks closely, you note that they lead to a nearby point on the ground where some digging recently took place. Digging here yourself, you come across some miscellaneous valuables apparently buried by the driders. Most likely the driders who did this were among those you recently fought and killed, so if you had not found this cache, its contents would have gone to waste."
           }
         }
       },
@@ -301,7 +267,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Tracks can be found on the forest floor here. Examination has found tracks left by goblinoids, worgs, gnolls, werewolves, and giant spiders."
+            "0": "These tracks led to a cache of valuables buried by driders."
           }
         }
       }
@@ -309,7 +275,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 159
+    "value": 133
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -388,63 +354,6 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"Gund, what do you make of these tracks?\""
-          }
-        }
-      },
-      {
-        "__struct_id": 2,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
                 "value": 2
               },
               "IsChild": {
@@ -491,6 +400,17 @@
       },
       {
         "__struct_id": 1,
+        "Active": {
+          "type": "resref",
+          "value": "scc_tracker001"
+        },
+        "Index": {
+          "type": "dword",
+          "value": 1
+        }
+      },
+      {
+        "__struct_id": 2,
         "Active": {
           "type": "resref",
           "value": ""

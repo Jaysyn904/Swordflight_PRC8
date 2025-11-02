@@ -10,11 +10,11 @@
   },
   "EndConverAbort": {
     "type": "resref",
-    "value": "nw_walk_wp"
+    "value": "sce_count001"
   },
   "EndConversation": {
     "type": "resref",
-    "value": "nw_walk_wp"
+    "value": "sce_count001"
   },
   "EntryList": {
     "type": "list",
@@ -48,6 +48,36 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
+                "value": "scc_insight001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 6
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 3
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
                 "value": ""
               },
               "Index": {
@@ -76,7 +106,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Written on this sign is the following: \"Right is Wrong.\" It says nothing else, and seems to have no purpose beyond conveying the above message."
+            "0": "Written on this placard is the following: \"Advance to claim your reward from Lolth. Beware, if your interests are not aligned with hers, the path will be deadly.\""
           }
         }
       },
@@ -109,22 +139,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkwis003"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 4
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": "scc_mnk001"
+                "value": "scc_evlchs001"
               },
               "Index": {
                 "type": "dword",
@@ -136,10 +151,10 @@
               }
             },
             {
-              "__struct_id": 2,
+              "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_evlchs002"
               },
               "Index": {
                 "type": "dword",
@@ -162,12 +177,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": "garad001"
+          "value": "zarala001"
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"What is that supposed to mean? As I understand it, some monks are fond of meditating on paradoxical statements, so maybe it's something along those lines, since this place is seemingly a home for undead monks.\""
+            "0": "\"Lolth is a deity of chaos and evil, so I suspect that navigating the magical barrier ahead will be difficult in inverse proportion to how much one is committed to those principles, perhaps to evil especially.\""
           }
         }
       },
@@ -200,11 +215,26 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_evlchs001"
               },
               "Index": {
                 "type": "dword",
-                "value": 3
+                "value": 5
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_evlchs002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 4
               },
               "IsChild": {
                 "type": "byte",
@@ -223,12 +253,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": "garad001"
+          "value": "zarala001"
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Well, you are our expert on silly monkish nonsense. Not sure it has anything to do with us, whatever it's supposed to mean.\""
+            "0": "\"Lolth is a deity of chaos and evil, so I suspect that navigating the magical barrier ahead will be difficult in inverse proportion to how much one is committed to those principles, perhaps to evil especially.\""
           }
         }
       },
@@ -261,11 +291,26 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_evlchs001"
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 8
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_evlchs002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 7
               },
               "IsChild": {
                 "type": "byte",
@@ -284,12 +329,12 @@
         },
         "Speaker": {
           "type": "cexostring",
-          "value": "garad001"
+          "value": "zarala001"
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"You're probably right. Makes no sense to put it here otherwise. Not that a lot of what monks do makes any sense.\""
+            "0": "\"That's what I would guess as well.\""
           }
         }
       },
@@ -334,7 +379,52 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Written on this sign is the following: \"Right is Wrong.\" It says nothing else, and seems to have no purpose beyond conveying the above message."
+            "0": "You should have Zarala with you when interacting with this object."
+          }
+        }
+      },
+      {
+        "__struct_id": 5,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": []
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Written on this placard is the following: \"Advance to claim your reward from Lolth. Beware, if your interests are not aligned with hers, the path will be deadly.\""
           }
         }
       }
@@ -342,7 +432,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 188
+    "value": 304
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -395,7 +485,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_count001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -404,7 +494,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": ""
+            "0": "\"A deadly path? Sounds ominous.\""
           }
         }
       },
@@ -445,12 +535,53 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I don't know. Perhaps looking around will provide some context. Possibly it also has nothing to do with us.\""
+            "0": "\"It could be dangerous for one such as myself to proceed, then. I will have to consider carefully if it should be attempted.\""
           }
         }
       },
       {
         "__struct_id": 2,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Probably not a problem for me then. Perhaps I shall proceed.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 3,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -493,7 +624,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_rwrd001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -502,12 +633,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartAction>[Monk]</Start> \"Perhaps, though even by the standards of those sorts of paradoxical statements, it doesn't really seem to fit in this context.\""
+            "0": "\"A reward? Sounds promising.\""
           }
         }
       },
       {
-        "__struct_id": 3,
+        "__struct_id": 4,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -543,12 +674,53 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "\"It could be dangerous for one such as myself to proceed, then. I will have to consider carefully if it should be attempted.\""
           }
         }
       },
       {
-        "__struct_id": 4,
+        "__struct_id": 5,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Probably not a problem for me then. Perhaps I shall proceed.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 6,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -600,12 +772,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartAction>[Wisdom]</Start> \"I suspect it has something to do with opening the door before us.\""
+            "0": "<StartAction>[Insight]</Start> \"A reward at the end of a potentially deadly path? Lolth is a deity of chaos and evil, so I suspect that navigating the magical barrier ahead will be difficult in inverse proportion to how much one is committed to those principles, perhaps to evil especially.\""
           }
         }
       },
       {
-        "__struct_id": 5,
+        "__struct_id": 7,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -641,7 +813,48 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Leave."
+            "0": "\"It could be dangerous for one such as myself to proceed, then. I will have to consider carefully if it should be attempted.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 8,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Probably not a problem for me then. Perhaps I shall proceed.\""
           }
         }
       }
@@ -658,11 +871,22 @@
         },
         "Index": {
           "type": "dword",
-          "value": 4
+          "value": 5
         }
       },
       {
         "__struct_id": 1,
+        "Active": {
+          "type": "resref",
+          "value": "scc_zarchk001"
+        },
+        "Index": {
+          "type": "dword",
+          "value": 4
+        }
+      },
+      {
+        "__struct_id": 2,
         "Active": {
           "type": "resref",
           "value": ""

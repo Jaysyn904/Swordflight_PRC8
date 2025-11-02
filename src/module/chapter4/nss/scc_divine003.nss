@@ -10,7 +10,10 @@ int StartingConditional()
 		return TRUE;
 
 	if(GetHasTemplate(TEMPLATE_ARCHLICH, GetPCSpeaker()) >= 1)
-		return TRUE;		
+		return TRUE;
+		
+	if(GetHasTemplate(TEMPLATE_BAELNORN, GetPCSpeaker()) >= 1)
+		return TRUE;				
 	
 	return FALSE;
 }

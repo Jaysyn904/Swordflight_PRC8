@@ -4,7 +4,7 @@ void main()
 {
  object oPC=GetPCSpeaker();
  object oItem=GetItemInSlot(INVENTORY_SLOT_RIGHTHAND,oPC);
- //int nUpgrade=GetLocalInt(OBJECT_SELF,"UPGRADE")+1;
+ int nUpgrade=GetLocalInt(OBJECT_SELF,"UPGRADE")+1;
  string sID=GetLocalString(OBJECT_SELF,"ACTIVEITEM");
  itemproperty itShape=ItemPropertyDamageBonusVsRace(IP_CONST_RACIALTYPE_UNDEAD,IP_CONST_DAMAGETYPE_DIVINE,IP_CONST_DAMAGEBONUS_1d4);
 
@@ -18,11 +18,11 @@ void main()
  else
   {
    IPSafeAddItemProperty(oItem,itShape,0.0,X2_IP_ADDPROP_POLICY_IGNORE_EXISTING);
-   GiveXPToCreature(oPC,80);
+   GiveXPToCreature(oPC,60);
    AssignCommand(oPC,ActionPlayAnimation(ANIMATION_FIREFORGET_VICTORY2));
    PlaySound("sim_bonholy");
    location lPC=GetLocation(oPC);
    ApplyEffectAtLocation(DURATION_TYPE_INSTANT,EffectVisualEffect(VFX_IMP_BREACH),lPC);
-   //SetLocalInt(OBJECT_SELF,"UPGRADE",nUpgrade);
+   SetLocalInt(OBJECT_SELF,"UPGRADE",nUpgrade);
   }
 }

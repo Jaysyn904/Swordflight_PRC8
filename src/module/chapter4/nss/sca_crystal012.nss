@@ -3,39 +3,17 @@
 void main()
 {
  object oPC=GetPCSpeaker();
- object oRing=GetItemPossessedBy(oPC,"arcring001");
- string sName=GetName(oRing);
- string sID=GetStringLeft(sName,4);
- effect eSpellA=EffectVisualEffect(VFX_FNF_SOUND_BURST);
- effect eSpellB=EffectVisualEffect(VFX_FNF_IMPLOSION);
- effect eSpellC=EffectVisualEffect(VFX_FNF_TIME_STOP);
- location lSelf=GetLocation(OBJECT_SELF);
- int nEnhance=GetLocalInt(OBJECT_SELF,"ENHANCEMENT");
+ object oZar=GetObjectByTag("zarala001");
+ object oZcloak=GetItemPossessedBy(oZar,"zarcloak001");
+ int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
+ effect eEnhance=EffectVisualEffect(VFX_FNF_ELECTRIC_EXPLOSION);
 
- if (!GetIsObjectValid(oRing))
+ if (nDone==FALSE)
   {
-   ActionPauseConversation();
-   SpeakString("You must keep the ring in your possession.");
-  }
-
- else if (nEnhance >= 1)
-  {
-   SpeakString("You have already conferred this enhancement, or an equivalent one.");
-  }
-
- else
-  {
-   IPSafeAddItemProperty(oRing,ItemPropertySkillBonus(SKILL_LORE,4),0.0,X2_IP_ADDPROP_POLICY_IGNORE_EXISTING);
-   GiveXPToCreature(oPC,50);
-   SetLocalInt(OBJECT_SELF,"ENHANCEMENT",1);
-
-   if (sID=="Bard")
-    ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eSpellA,lSelf);
-
-   else if (sID=="Sorc")
-    ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eSpellB,lSelf);
-
-   else
-    ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eSpellC,lSelf);
+   IPSafeAddItemProperty(oZcloak,ItemPropertyHaste());
+   IPSafeAddItemProperty(oZcloak,ItemPropertySkillBonus(SKILL_PERFORM,12));
+   GiveXPToCreature(oPC,25);
+   SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
+   DelayCommand(3.0,ApplyEffectAtLocation(DURATION_TYPE_INSTANT,eEnhance,GetLocation(oZar)));
   }
 }

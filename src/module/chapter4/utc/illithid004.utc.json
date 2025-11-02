@@ -14,7 +14,7 @@
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 32.0
+    "value": 27.0
   },
   "ClassList": {
     "type": "list",
@@ -242,21 +242,6 @@
                 "type": "byte",
                 "value": 0
               }
-            },
-            {
-              "__struct_id": 3,
-              "Spell": {
-                "type": "word",
-                "value": 450
-              },
-              "SpellFlags": {
-                "type": "byte",
-                "value": 1
-              },
-              "SpellMetaMagic": {
-                "type": "byte",
-                "value": 0
-              }
             }
           ]
         },
@@ -268,21 +253,6 @@
               "Spell": {
                 "type": "word",
                 "value": 1
-              },
-              "SpellFlags": {
-                "type": "byte",
-                "value": 1
-              },
-              "SpellMetaMagic": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Spell": {
-                "type": "word",
-                "value": 36
               },
               "SpellFlags": {
                 "type": "byte",
@@ -392,21 +362,6 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 322
-              },
-              "SpellFlags": {
-                "type": "byte",
-                "value": 1
-              },
-              "SpellMetaMagic": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Spell": {
-                "type": "word",
                 "value": 133
               },
               "SpellFlags": {
@@ -422,7 +377,7 @@
               "__struct_id": 3,
               "Spell": {
                 "type": "word",
-                "value": 137
+                "value": 156
               },
               "SpellFlags": {
                 "type": "byte",
@@ -498,21 +453,6 @@
         "MemorizedList4": {
           "type": "list",
           "value": [
-            {
-              "__struct_id": 3,
-              "Spell": {
-                "type": "word",
-                "value": 31
-              },
-              "SpellFlags": {
-                "type": "byte",
-                "value": 1
-              },
-              "SpellMetaMagic": {
-                "type": "byte",
-                "value": 0
-              }
-            },
             {
               "__struct_id": 3,
               "Spell": {
@@ -658,21 +598,6 @@
               "Spell": {
                 "type": "word",
                 "value": 164
-              },
-              "SpellFlags": {
-                "type": "byte",
-                "value": 1
-              },
-              "SpellMetaMagic": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Spell": {
-                "type": "word",
-                "value": 168
               },
               "SpellFlags": {
                 "type": "byte",
@@ -897,7 +822,7 @@
   },
   "CRAdjust": {
     "type": "int",
-    "value": 1
+    "value": -4
   },
   "CurrentHitPoints": {
     "type": "short",
@@ -919,7 +844,7 @@
   },
   "Dex": {
     "type": "byte",
-    "value": 20
+    "value": 18
   },
   "Disarmable": {
     "type": "byte",
@@ -933,27 +858,6 @@
         "EquippedRes": {
           "type": "resref",
           "value": "illithidrobe001"
-        }
-      },
-      {
-        "__struct_id": 4,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "nw_it_mboots006"
-        }
-      },
-      {
-        "__struct_id": 64,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "wisemantle002"
-        }
-      },
-      {
-        "__struct_id": 512,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "holysymbol005"
         }
       },
       {
@@ -1744,6 +1648,21 @@
         "Value": {
           "type": "int",
           "value": 2
+        }
+      },
+      {
+        "__struct_id": 0,
+        "Name": {
+          "type": "cexostring",
+          "value": "NORMALSUMMON"
+        },
+        "Type": {
+          "type": "dword",
+          "value": 1
+        },
+        "Value": {
+          "type": "int",
+          "value": 1
         }
       }
     ]

@@ -3,6 +3,7 @@
 //Based on "nw_d1_templeheal"
 //Slightly modified to prevent potions from being given to henchman,
 //and to increase # of henchmen healed (just in case).
+
 #include "prc_inc_racial"
 
 void FakeRestore(object oTarget);

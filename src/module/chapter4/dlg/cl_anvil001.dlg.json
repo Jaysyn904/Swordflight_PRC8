@@ -60,7 +60,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Deleted scc/sca_anvil013,007, sca_takegold001-003, from Ch.2 version"
+            "0": "Deleted scc/sca_anvil009,013,007, sca_takegold003, from Ch.2 version"
           }
         }
       },
@@ -93,96 +93,6 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "x2_con_ws_haverh"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 72
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil101"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 51
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil102"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 30
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 7
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 4,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 4
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 5,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 6,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
@@ -198,7 +108,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_count002"
         },
         "Sound": {
           "type": "resref",
@@ -211,7 +121,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Tools and materials appropriate for the smithing of enchanted items are laid out on this anvil. If sufficiently skilled, You could use them in attempts to upgrade your equipped weapon, armor or shield in various ways. You must have an item of the appropriate type equipped to have the option of upgrading it, and, once you have chosen what to upgrade, you must avoid unequipping or switching out your equipped item until you are finished with it (i.e., until in the course of selecting conversational options you choose one returning you to this paragraph) or risk sabotaging the upgrade process. Since the quantity of relevant materials is limited, you will be able to make no more than six upgrades in total to any number of weapons, armor, or shields. Note that unsuccessful attempts count against this limit! Manufacture of ammunition has a separate limit of seven."
+            "0": "Tools and materials are laid out on this anvil, near the Duergar merchant, perhaps to make last minute adjustments or customizations to some of the weapons and armor sold. If you had appropriate skills, you might be able to do some crafting yourself, if the Duergar gave permission."
           }
         }
       },
@@ -235,7 +145,11 @@
         },
         "Quest": {
           "type": "cexostring",
-          "value": ""
+          "value": "j_craftanvil"
+        },
+        "QuestEntry": {
+          "type": "dword",
+          "value": 2
         },
         "RepliesList": {
           "type": "list",
@@ -244,11 +158,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "x2_con_ws_haverh"
               },
               "Index": {
                 "type": "dword",
-                "value": 3
+                "value": 73
               },
               "IsChild": {
                 "type": "byte",
@@ -257,6 +171,66 @@
             },
             {
               "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil101"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 52
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil102"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 31
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 8
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 4,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 5
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 5,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -269,12 +243,27 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 6,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": "sca_smith001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -287,7 +276,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You find a work belt chained to the anvil which might help with your crafting."
+            "0": "Tools and materials are laid out on this anvil. You can use them in attempts to upgrade your equipped weapon, armor or shield in various ways. You must have an item of the appropriate type equipped to have the option of upgrading it, and, once you have chosen what to upgrade, you must avoid unequipping or switching out your equipped item until you are finished with it (i.e., until in the course of selecting conversational options you choose one returning you to this paragraph) or risk sabotaging the upgrade process. Keep in mind that you must pay for materials, and this money may be lost if your skills prove insufficient. In addition, due to limited supplies, you can make no more than ten upgrades in total to any number of weapons, armor, or shields (only successful upgrades count against this limit - you can reuse materials from botched attempts). Manufacture of ammunition has a separate limit. After hitting this limit, you will be able to make no more upgrades unless Thorik restocks."
           }
         }
       },
@@ -324,7 +313,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 6
+                "value": 4
               },
               "IsChild": {
                 "type": "byte",
@@ -339,7 +328,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 3
               },
               "IsChild": {
                 "type": "byte",
@@ -350,7 +339,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_smith001"
         },
         "Sound": {
           "type": "resref",
@@ -363,7 +352,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "The number of upgrades made to weapons, armor, or shields is <CUSTOM403> out of a maximum of 6. The number of stacks of ammunition or throwing weapons made is <CUSTOM404> out of a maximum of 7."
+            "0": "You find a belt near the anvil which might help with your crafting. Of course, Thorik will doubtless want this item returned when you are finished with it, but it should help you for the time being."
           }
         }
       },
@@ -400,15 +389,11 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 7
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
@@ -419,7 +404,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 8
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -443,7 +428,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You have manufactured the maximum of 7 stacks of ammunition, exhausting the available materials. No more may be made at this time."
+            "0": "The number of upgrades made to weapons, armor, or shields is <CUSTOM403> out of a maximum of 10. The number of stacks of ammunition or throwing weapons made is <CUSTOM404> out of a maximum of 10."
           }
         }
       },
@@ -476,101 +461,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_anvil103"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 24
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil103"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 21
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil103"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 18
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil103"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 15
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 4,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil103"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 12
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 5,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil103"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 9
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 6,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 83
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -579,6 +474,21 @@
               "LinkComment": {
                 "type": "cexostring",
                 "value": ""
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 9
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
               }
             }
           ]
@@ -598,7 +508,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You may attempt to craft especially potent ammunition or throwing weapons. Due to limited materials, you can make no more than 10 stacks of ammuniton or throwing weapons, after which this option will no longer be available. This limit is independent of the regular upgrade limit for weapons, armor and shield (i.e., you can make 10 improvements to these, and also make 10 stacks of ammo). You must also have enough money on hand for crafting options to be available."
+            "0": "You have manufactured the maximum of 10 stacks of ammunition, exhausting the available materials. No more may be made at this time."
           }
         }
       },
@@ -631,30 +541,26 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_gold002"
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 25
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_gold002"
               },
               "Index": {
                 "type": "dword",
-                "value": 11
+                "value": 22
               },
               "IsChild": {
                 "type": "byte",
@@ -665,7 +571,52 @@
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_gold002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 19
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": "scc_gold001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 16
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 4,
+              "Active": {
+                "type": "resref",
+                "value": "scc_gold001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 13
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 5,
+              "Active": {
+                "type": "resref",
+                "value": "scc_gold001"
               },
               "Index": {
                 "type": "dword",
@@ -675,12 +626,31 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 6,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 84
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil028"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -693,7 +663,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced shuriken."
+            "0": "You may attempt to craft especially potent ammunition or throwing weapons. Due to limited materials, you can make no more than 10 stacks of ammuniton or throwing weapons, after which this option will no longer be available. This limit is independent of the regular upgrade limit for weapons, armor and shield (i.e., you can make 10 improvements to these, and also make 10 stacks of ammo). You must also have enough money on hand for crafting options to be available."
           }
         }
       },
@@ -730,7 +700,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
@@ -749,7 +719,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 14
+                "value": 12
               },
               "IsChild": {
                 "type": "byte",
@@ -764,7 +734,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 13
+                "value": 11
               },
               "IsChild": {
                 "type": "byte",
@@ -775,7 +745,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil027"
+          "value": "sca_anvil028"
         },
         "Sound": {
           "type": "resref",
@@ -788,7 +758,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced throwing axes."
+            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced shuriken."
           }
         }
       },
@@ -825,7 +795,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
@@ -844,7 +814,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 17
+                "value": 15
               },
               "IsChild": {
                 "type": "byte",
@@ -859,7 +829,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 16
+                "value": 14
               },
               "IsChild": {
                 "type": "byte",
@@ -870,7 +840,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil026"
+          "value": "sca_anvil027"
         },
         "Sound": {
           "type": "resref",
@@ -883,7 +853,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced darts."
+            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced throwing axes."
           }
         }
       },
@@ -920,7 +890,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
@@ -939,7 +909,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 20
+                "value": 18
               },
               "IsChild": {
                 "type": "byte",
@@ -954,7 +924,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 19
+                "value": 17
               },
               "IsChild": {
                 "type": "byte",
@@ -965,7 +935,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil025"
+          "value": "sca_anvil026"
         },
         "Sound": {
           "type": "resref",
@@ -978,7 +948,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced bullets."
+            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced darts."
           }
         }
       },
@@ -1015,7 +985,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
@@ -1034,7 +1004,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 23
+                "value": 21
               },
               "IsChild": {
                 "type": "byte",
@@ -1049,7 +1019,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 22
+                "value": 20
               },
               "IsChild": {
                 "type": "byte",
@@ -1060,7 +1030,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil024"
+          "value": "sca_anvil025"
         },
         "Sound": {
           "type": "resref",
@@ -1073,7 +1043,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced bolts."
+            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced bullets."
           }
         }
       },
@@ -1110,11 +1080,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
@@ -1125,7 +1099,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 26
+                "value": 24
               },
               "IsChild": {
                 "type": "byte",
@@ -1140,7 +1114,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 25
+                "value": 23
               },
               "IsChild": {
                 "type": "byte",
@@ -1151,7 +1125,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_anvil024"
         },
         "Sound": {
           "type": "resref",
@@ -1164,7 +1138,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> Your crafting skills prove insufficient to accomplish this task."
+            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced bolts."
           }
         }
       },
@@ -1201,15 +1175,11 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
@@ -1220,7 +1190,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 29
+                "value": 27
               },
               "IsChild": {
                 "type": "byte",
@@ -1235,7 +1205,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 28
+                "value": 26
               },
               "IsChild": {
                 "type": "byte",
@@ -1246,7 +1216,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil023"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -1259,7 +1229,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced arrows."
+            "0": "<StartCheck>[Failure]</Start> Your crafting skills prove insufficient to accomplish this task."
           }
         }
       },
@@ -1292,26 +1262,30 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_anvil012"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 46
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": "scc_anvil019"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 43
+                "value": 30
               },
               "IsChild": {
                 "type": "byte",
@@ -1322,86 +1296,22 @@
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
-                "value": "scc_anvil020"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 40
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil021"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 37
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 4,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil022"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 34
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 5,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil014"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 31
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 6,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 83
+                "value": 29
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_anvil023"
         },
         "Sound": {
           "type": "resref",
@@ -1414,7 +1324,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Choose the upgrade to your <CUSTOM402> will attempt from those available. You can attempt to increase your shield's enchancement to +5 (if it is less), or custom fit it (reducing encumbrance), as well as applying resistance to some (no more than 2) elements. You cannot apply a property the shield already possesses, and cannot exceed the upgrade limit. Due to these factors, it is possible no options will be available."
+            "0": "<StartCheck>[Sucess]</Start> You have successfully crafted some ehanced arrows."
           }
         }
       },
@@ -1447,30 +1357,26 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_anvil012"
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 47
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_anvil019"
               },
               "Index": {
                 "type": "dword",
-                "value": 33
+                "value": 44
               },
               "IsChild": {
                 "type": "byte",
@@ -1481,7 +1387,52 @@
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_anvil020"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 41
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil021"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 38
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 4,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil022"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 35
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 5,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil014"
               },
               "Index": {
                 "type": "dword",
@@ -1491,12 +1442,31 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 6,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 84
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil014"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -1509,7 +1479,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start>  You have successfully upgraded your <CUSTOM402>."
+            "0": "Choose the upgrade to your <CUSTOM402> will attempt from those available. You can attempt to increase your shield's enchancement to +4 (if it is less), or custom fit it (reducing encumbrance), as well as applying resistance to some (no more than 2) elements. You cannot apply a property the shield already possesses, and must have sufficient money on hand to pay for what you propose to do. Due to these factors, as well as the possibility of hitting the upgrade limit, it is possible no options will be available."
           }
         }
       },
@@ -1546,7 +1516,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -1565,7 +1535,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 36
+                "value": 34
               },
               "IsChild": {
                 "type": "byte",
@@ -1580,7 +1550,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 35
+                "value": 33
               },
               "IsChild": {
                 "type": "byte",
@@ -1591,7 +1561,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil022"
+          "value": "sca_anvil014"
         },
         "Sound": {
           "type": "resref",
@@ -1641,7 +1611,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -1660,7 +1630,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 39
+                "value": 37
               },
               "IsChild": {
                 "type": "byte",
@@ -1675,7 +1645,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 38
+                "value": 36
               },
               "IsChild": {
                 "type": "byte",
@@ -1686,7 +1656,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil021"
+          "value": "sca_anvil022"
         },
         "Sound": {
           "type": "resref",
@@ -1736,7 +1706,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -1755,7 +1725,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 42
+                "value": 40
               },
               "IsChild": {
                 "type": "byte",
@@ -1770,7 +1740,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 41
+                "value": 39
               },
               "IsChild": {
                 "type": "byte",
@@ -1781,7 +1751,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil020"
+          "value": "sca_anvil021"
         },
         "Sound": {
           "type": "resref",
@@ -1831,7 +1801,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -1850,7 +1820,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 45
+                "value": 43
               },
               "IsChild": {
                 "type": "byte",
@@ -1865,7 +1835,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 44
+                "value": 42
               },
               "IsChild": {
                 "type": "byte",
@@ -1876,7 +1846,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil019"
+          "value": "sca_anvil020"
         },
         "Sound": {
           "type": "resref",
@@ -1926,22 +1896,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 48
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -1953,6 +1908,21 @@
               }
             },
             {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 46
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
@@ -1960,7 +1930,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 47
+                "value": 45
               },
               "IsChild": {
                 "type": "byte",
@@ -1971,7 +1941,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_anvil019"
         },
         "Sound": {
           "type": "resref",
@@ -1984,7 +1954,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> Your crafting skills prove insufficient to accomplish this task."
+            "0": "<StartCheck>[Success]</Start>  You have successfully upgraded your <CUSTOM402>."
           }
         }
       },
@@ -2021,7 +1991,22 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 49
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -2033,21 +2018,6 @@
               }
             },
             {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 50
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
@@ -2055,7 +2025,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 49
+                "value": 48
               },
               "IsChild": {
                 "type": "byte",
@@ -2066,7 +2036,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil012"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -2079,7 +2049,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start>  You have successfully upgraded your <CUSTOM402>."
+            "0": "<StartCheck>[Failure]</Start> Your crafting skills prove insufficient to accomplish this task."
           }
         }
       },
@@ -2112,26 +2082,30 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_anvil010"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 67
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": "scc_anvil015"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 64
+                "value": 51
               },
               "IsChild": {
                 "type": "byte",
@@ -2142,86 +2116,22 @@
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
-                "value": "scc_anvil016"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 61
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil017"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 58
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 4,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil018"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 55
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 5,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil011"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 52
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 6,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 83
+                "value": 50
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_anvil012"
         },
         "Sound": {
           "type": "resref",
@@ -2234,7 +2144,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Choose the upgrade to your <CUSTOM402> you will attempt from those available. You can attempt to increase your armor's enchancement to +5 (if it is less), or custom fit it (reducing encumbrance),  as well as applying resistance to some (no more than 2) elements. You cannot apply a property the armor already possesses, and cannot exceed the upgrade limit. Due to these factors it is possible no options will be available."
+            "0": "<StartCheck>[Success]</Start>  You have successfully upgraded your <CUSTOM402>."
           }
         }
       },
@@ -2267,30 +2177,26 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_anvil010"
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 68
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_anvil015"
               },
               "Index": {
                 "type": "dword",
-                "value": 54
+                "value": 65
               },
               "IsChild": {
                 "type": "byte",
@@ -2301,7 +2207,52 @@
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_anvil016"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 62
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil017"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 59
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 4,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil018"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 56
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 5,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil011"
               },
               "Index": {
                 "type": "dword",
@@ -2311,12 +2262,31 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 6,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 84
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil011"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -2329,7 +2299,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start>  You have successfully upgraded your <CUSTOM402>."
+            "0": "Choose the upgrade to your <CUSTOM402> you will attempt from those available. You can attempt to increase your armor's enchancement to +4 (if it is less), or custom fit it (reducing encumbrance),  as well as applying resistance to some (no more than 2) elements. You cannot apply a property the armor already possesses, and must have sufficient money on hand to pay for what you propose to do. Due to these factors, as well as the possibility of hitting the upgrade limit, it is possible no options will be available."
           }
         }
       },
@@ -2366,7 +2336,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -2385,7 +2355,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 57
+                "value": 55
               },
               "IsChild": {
                 "type": "byte",
@@ -2400,7 +2370,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 56
+                "value": 54
               },
               "IsChild": {
                 "type": "byte",
@@ -2411,7 +2381,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil018"
+          "value": "sca_anvil011"
         },
         "Sound": {
           "type": "resref",
@@ -2461,7 +2431,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -2480,7 +2450,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 60
+                "value": 58
               },
               "IsChild": {
                 "type": "byte",
@@ -2495,7 +2465,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 59
+                "value": 57
               },
               "IsChild": {
                 "type": "byte",
@@ -2506,7 +2476,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil017"
+          "value": "sca_anvil018"
         },
         "Sound": {
           "type": "resref",
@@ -2556,7 +2526,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -2575,7 +2545,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 63
+                "value": 61
               },
               "IsChild": {
                 "type": "byte",
@@ -2590,7 +2560,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 62
+                "value": 60
               },
               "IsChild": {
                 "type": "byte",
@@ -2601,7 +2571,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil016"
+          "value": "sca_anvil017"
         },
         "Sound": {
           "type": "resref",
@@ -2651,7 +2621,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -2670,7 +2640,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 66
+                "value": 64
               },
               "IsChild": {
                 "type": "byte",
@@ -2685,7 +2655,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 65
+                "value": 63
               },
               "IsChild": {
                 "type": "byte",
@@ -2696,7 +2666,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil015"
+          "value": "sca_anvil016"
         },
         "Sound": {
           "type": "resref",
@@ -2746,22 +2716,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 69
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -2773,6 +2728,21 @@
               }
             },
             {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 67
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
@@ -2780,7 +2750,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 68
+                "value": 66
               },
               "IsChild": {
                 "type": "byte",
@@ -2791,7 +2761,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_anvil015"
         },
         "Sound": {
           "type": "resref",
@@ -2804,7 +2774,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> Your crafting skills prove insufficient to accomplish this task."
+            "0": "<StartCheck>[Success]</Start>  You have successfully upgraded your <CUSTOM402>."
           }
         }
       },
@@ -2841,7 +2811,22 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 70
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -2853,21 +2838,6 @@
               }
             },
             {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 71
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
@@ -2875,7 +2845,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 70
+                "value": 69
               },
               "IsChild": {
                 "type": "byte",
@@ -2886,7 +2856,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil010"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -2899,7 +2869,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start>  You have successfully upgraded your <CUSTOM402>."
+            "0": "<StartCheck>[Failure]</Start> Your crafting skills prove insufficient to accomplish this task."
           }
         }
       },
@@ -2932,26 +2902,30 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_anvil006"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 78
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": "scc_anvil004"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 76
+                "value": 72
               },
               "IsChild": {
                 "type": "byte",
@@ -2962,41 +2936,22 @@
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
-                "value": "scc_anvil008"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 73
+                "value": 71
               },
               "IsChild": {
                 "type": "byte",
                 "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 83
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
               }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_anvil010"
         },
         "Sound": {
           "type": "resref",
@@ -3009,107 +2964,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Choose the upgrade to your <CUSTOM402> you will attempt. As this is a missile weapon, you can attempt to increase its Attack Bonus to +5 (if it is less), increase critical damage, or increase its Mighty Bonus to +7 (if it is less). You cannot apply a property the weapon already possesses, and cannot exceed the upgrade limit. Due to these factors, it is possible no options will be available."
+            "0": "<StartCheck>[Success]</Start>  You have successfully upgraded your <CUSTOM402>."
           }
         }
       },
       {
         "__struct_id": 30,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 0
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "RepliesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 95
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 75
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 74
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_anvil008"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Speaker": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Success]</Start> You have successfully upgraded your <CUSTOM402>."
-          }
-        }
-      },
-      {
-        "__struct_id": 31,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -3137,11 +2997,121 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
+                "value": "scc_anvil006"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 79
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil004"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 77
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil008"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 74
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 84
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Choose the upgrade to your <CUSTOM402> you will attempt. As this is a missile weapon, you can attempt to increase its Attack Bonus to +4 (if it is less), increase critical damage, or increase its Mighty Bonus to +7 (if it is less). You cannot apply a property the weapon already possesses, and must have sufficient money on hand to pay for what you propose to do. Due to these factors, as well as the possibility of hitting the upgrade limit, it is possible no options will be available."
+          }
+        }
+      },
+      {
+        "__struct_id": 31,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 0
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -3160,15 +3130,11 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 82
+                "value": 76
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
@@ -3179,7 +3145,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 77
+                "value": 75
               },
               "IsChild": {
                 "type": "byte",
@@ -3190,7 +3156,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil004"
+          "value": "sca_anvil008"
         },
         "Sound": {
           "type": "resref",
@@ -3240,11 +3206,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 80
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
@@ -3255,7 +3225,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 83
               },
               "IsChild": {
                 "type": "byte",
@@ -3274,7 +3244,102 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 79
+                "value": 78
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_anvil004"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Success]</Start> You have successfully upgraded your <CUSTOM402>."
+          }
+        }
+      },
+      {
+        "__struct_id": 33,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 81
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 96
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 80
               },
               "IsChild": {
                 "type": "byte",
@@ -3303,7 +3368,7 @@
         }
       },
       {
-        "__struct_id": 33,
+        "__struct_id": 34,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -3335,7 +3400,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -3354,7 +3419,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 82
+                "value": 83
               },
               "IsChild": {
                 "type": "byte",
@@ -3369,7 +3434,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 81
+                "value": 82
               },
               "IsChild": {
                 "type": "byte",
@@ -3394,142 +3459,6 @@
           "type": "cexolocstring",
           "value": {
             "0": "<StartCheck>[Success]</Start> You have successfully upgraded your <CUSTOM402>."
-          }
-        }
-      },
-      {
-        "__struct_id": 34,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "RepliesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 90
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil003"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 88
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil004"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 86
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 3,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 85
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 4,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil005"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 84
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 5,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 83
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Speaker": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Choose the upgrade to your <CUSTOM402> you will attempt from those available. You can attempt to increase your weapon's enchancement to +5 (if it is less), increase the chance of critical hits or the damage done by them, or increase its effectiveness against particular types of monsters. You cannot apply a property the weapon already possesses, and cannot exceed the upgrade limit. Due to these factors it is possible no options will be available."
           }
         }
       },
@@ -3562,64 +3491,97 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_anvil001"
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 91
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_anvil003"
               },
               "Index": {
                 "type": "dword",
-                "value": 94
+                "value": 89
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
+                "value": "scc_anvil004"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 87
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 86
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 4,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil005"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 85
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 5,
+              "Active": {
+                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 93
+                "value": 84
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil005"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -3632,7 +3594,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> You have successfully upgraded your <CUSTOM402>."
+            "0": "Choose the upgrade to your <CUSTOM402> you will attempt from those available. You can attempt to increase your weapon's enchancement to +4 (if it is less), increase the chance of critical hits or the damage done by them, or increase its effectiveness against particular types of monsters. You cannot apply a property the weapon already possesses, and must have sufficient money on hand to pay for what you propose to do. Due to these factors, as well as the possibility of hitting the upgrade limit, it is possible no options will be available."
           }
         }
       },
@@ -3669,7 +3631,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -3688,7 +3650,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 94
+                "value": 95
               },
               "IsChild": {
                 "type": "byte",
@@ -3707,7 +3669,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 93
+                "value": 94
               },
               "IsChild": {
                 "type": "byte",
@@ -3722,7 +3684,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil002"
+          "value": "sca_anvil005"
         },
         "Sound": {
           "type": "resref",
@@ -3772,7 +3734,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -3791,7 +3753,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 94
+                "value": 95
               },
               "IsChild": {
                 "type": "byte",
@@ -3810,18 +3772,22 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 87
+                "value": 94
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             }
           ]
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil004"
+          "value": "sca_anvil002"
         },
         "Sound": {
           "type": "resref",
@@ -3871,7 +3837,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
@@ -3890,7 +3856,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 94
+                "value": 95
               },
               "IsChild": {
                 "type": "byte",
@@ -3909,7 +3875,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 89
+                "value": 88
               },
               "IsChild": {
                 "type": "byte",
@@ -3920,7 +3886,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil003"
+          "value": "sca_anvil004"
         },
         "Sound": {
           "type": "resref",
@@ -3970,11 +3936,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 92
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
@@ -4004,7 +3974,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 91
+                "value": 90
               },
               "IsChild": {
                 "type": "byte",
@@ -4015,7 +3985,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_anvil003"
         },
         "Sound": {
           "type": "resref",
@@ -4028,7 +3998,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Failure]</Start> Your crafting skills prove insufficient to accomplish this task."
+            "0": "<StartCheck>[Success]</Start> You have successfully upgraded your <CUSTOM402>."
           }
         }
       },
@@ -4065,7 +4035,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 93
               },
               "IsChild": {
                 "type": "byte",
@@ -4080,11 +4050,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 94
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
@@ -4095,7 +4069,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 93
+                "value": 92
               },
               "IsChild": {
                 "type": "byte",
@@ -4106,7 +4080,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -4119,7 +4093,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Success]</Start> You have successfully upgraded your <CUSTOM402>."
+            "0": "<StartCheck>[Failure]</Start> Your crafting skills prove insufficient to accomplish this task."
           }
         }
       },
@@ -4156,15 +4130,11 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 95
+                "value": 96
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
@@ -4175,7 +4145,22 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 96
+                "value": 95
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 94
               },
               "IsChild": {
                 "type": "byte",
@@ -4186,7 +4171,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_anvil001"
         },
         "Sound": {
           "type": "resref",
@@ -4199,7 +4184,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "You will need to equip something else, as throwing weapons cannot be upgraded. If you like to use them, try the option to make special ammunition."
+            "0": "<StartCheck>[Success]</Start> You have successfully upgraded your <CUSTOM402>."
           }
         }
       },
@@ -4236,6 +4221,25 @@
               },
               "Index": {
                 "type": "dword",
+                "value": 96
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
                 "value": 97
               },
               "IsChild": {
@@ -4260,7 +4264,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Tools and materials appropriate for the smithing of enchanted items had been laid out on this anvil, but you have used up all of them. There is nothing more that can be done here."
+            "0": "You will need to equip something else, as throwing weapons cannot be upgraded. If you like to use them, try the option to make special ammunition."
           }
         }
       }
@@ -4268,7 +4272,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 1848
+    "value": 2091
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -4338,63 +4342,6 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 2
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Take up the Crafting Assistance Belt. <StartAction>[This item will make you proficient with all weapons, shields and armor, in case you want to enhance an item you cannot normally equip. Note that, as it is provided solely as a crafting convenience, it will be destroyed upon closing this conversation so that it can only be used in proximity to this anvil.]</Start>"
-          }
-        }
-      },
-      {
-        "__struct_id": 2,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
           "value": []
         },
         "Quest": {
@@ -4417,68 +4364,7 @@
         }
       },
       {
-        "__struct_id": 3,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Upgrade Something."
-          }
-        }
-      },
-      {
-        "__struct_id": 4,
+        "__struct_id": 2,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -4521,7 +4407,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil104"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -4530,12 +4416,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Check the number of upgrades you can make."
+            "0": "Take up the Crafting Assistance Belt. <StartAction>[This item will make you proficient with all weapons, shields and armor, in case you want to enhance an item you cannot normally equip. Note that,  as it is provided solely as a crafting convenience, it will be destroyed upon closing this conversation so that it can only be used in proximity to this anvil.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 5,
+        "__struct_id": 3,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -4576,7 +4462,68 @@
         }
       },
       {
-        "__struct_id": 6,
+        "__struct_id": 4,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_count001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 2
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Upgrade Something."
+          }
+        }
+      },
+      {
+        "__struct_id": 5,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -4604,7 +4551,105 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 1
+                "value": 4
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_anvil104"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Check the number of upgrades you can make."
+          }
+        }
+      },
+      {
+        "__struct_id": 6,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
+          }
+        }
+      },
+      {
+        "__struct_id": 7,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_count001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 2
               },
               "IsChild": {
                 "type": "byte",
@@ -4637,7 +4682,7 @@
         }
       },
       {
-        "__struct_id": 7,
+        "__struct_id": 8,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -4665,7 +4710,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -4680,7 +4725,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -4709,47 +4754,6 @@
         }
       },
       {
-        "__struct_id": 8,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Leave."
-          }
-        }
-      },
-      {
         "__struct_id": 9,
         "Animation": {
           "type": "dword",
@@ -4769,82 +4773,6 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkcftw002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 6
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 11
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_anvil105"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Shuriken. <StartAction>[Moderate Difficulty.]</Start>"
-          }
-        }
-      },
-      {
-        "__struct_id": 10,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
           "value": []
         },
         "Quest": {
@@ -4867,87 +4795,7 @@
         }
       },
       {
-        "__struct_id": 11,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_anvil103"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 5
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 4
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Craft additional ammuntion or throwing weapons."
-          }
-        }
-      },
-      {
-        "__struct_id": 12,
+        "__struct_id": 10,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -4990,7 +4838,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 11
+                "value": 12
               },
               "IsChild": {
                 "type": "byte",
@@ -5009,7 +4857,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil105"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -5018,12 +4866,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Throwing Axes. <StartAction>[Moderate Difficulty.]</Start>"
+            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Shuriken. <StartAction>[Moderate Difficulty. Attempt costs 1250 gold.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 13,
+        "__struct_id": 11,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5064,7 +4912,7 @@
         }
       },
       {
-        "__struct_id": 14,
+        "__struct_id": 12,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5092,7 +4940,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -5111,7 +4959,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -5144,7 +4992,7 @@
         }
       },
       {
-        "__struct_id": 15,
+        "__struct_id": 13,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5187,7 +5035,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 11
+                "value": 12
               },
               "IsChild": {
                 "type": "byte",
@@ -5206,7 +5054,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil105"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -5215,12 +5063,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Darts. <StartAction>[Moderate Difficulty.]</Start>"
+            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Throwing Axes. <StartAction>[Moderate Difficulty. Attempt costs 1250 gold.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 16,
+        "__struct_id": 14,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5261,7 +5109,7 @@
         }
       },
       {
-        "__struct_id": 17,
+        "__struct_id": 15,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5289,7 +5137,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -5308,7 +5156,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -5341,7 +5189,7 @@
         }
       },
       {
-        "__struct_id": 18,
+        "__struct_id": 16,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5384,7 +5232,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 11
+                "value": 12
               },
               "IsChild": {
                 "type": "byte",
@@ -5403,7 +5251,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil105"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -5412,12 +5260,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Bullets. <StartAction>[Moderate Difficulty.]</Start>"
+            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Darts. <StartAction>[Moderate Difficulty. Attempt costs 1250 gold.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 19,
+        "__struct_id": 17,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5458,7 +5306,7 @@
         }
       },
       {
-        "__struct_id": 20,
+        "__struct_id": 18,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5486,7 +5334,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -5505,7 +5353,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -5538,7 +5386,7 @@
         }
       },
       {
-        "__struct_id": 21,
+        "__struct_id": 19,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5581,7 +5429,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 11
+                "value": 12
               },
               "IsChild": {
                 "type": "byte",
@@ -5600,7 +5448,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil105"
+          "value": "sca_takegold002"
         },
         "Sound": {
           "type": "resref",
@@ -5609,12 +5457,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Bolts. <StartAction>[Moderate Difficulty.]</Start>"
+            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Bullets. <StartAction>[Moderate Difficulty. Attempt costs 1875 gold.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 22,
+        "__struct_id": 20,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5655,7 +5503,7 @@
         }
       },
       {
-        "__struct_id": 23,
+        "__struct_id": 21,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5683,7 +5531,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -5702,7 +5550,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -5735,7 +5583,7 @@
         }
       },
       {
-        "__struct_id": 24,
+        "__struct_id": 22,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5763,7 +5611,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 12
+                "value": 11
               },
               "IsChild": {
                 "type": "byte",
@@ -5778,11 +5626,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 11
+                "value": 12
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             }
           ]
@@ -5793,7 +5645,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil105"
+          "value": "sca_takegold002"
         },
         "Sound": {
           "type": "resref",
@@ -5802,12 +5654,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Arrows. <StartAction>[Moderate Difficulty.]</Start>"
+            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Bolts. <StartAction>[Moderate Difficulty. Attempt costs 1875 gold.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 25,
+        "__struct_id": 23,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5848,7 +5700,7 @@
         }
       },
       {
-        "__struct_id": 26,
+        "__struct_id": 24,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5876,7 +5728,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -5895,7 +5747,200 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 5
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Craft additional ammuntion or throwing weapons."
+          }
+        }
+      },
+      {
+        "__struct_id": 25,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcftw002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 13
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 12
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_takegold002"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Craft Weapon]</Start> Craft Enhanced Arrows. <StartAction>[Moderate Difficulty. Attempt costs 1875 gold.]</Start>"
+          }
+        }
+      },
+      {
+        "__struct_id": 26,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
+          }
+        }
+      },
+      {
+        "__struct_id": 27,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_anvil103"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 6
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -5928,7 +5973,7 @@
         }
       },
       {
-        "__struct_id": 27,
+        "__struct_id": 28,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -5952,11 +5997,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_count001"
               },
               "Index": {
                 "type": "dword",
-                "value": 1
+                "value": 2
               },
               "IsChild": {
                 "type": "byte",
@@ -5989,7 +6034,7 @@
         }
       },
       {
-        "__struct_id": 28,
+        "__struct_id": 29,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6030,7 +6075,7 @@
         }
       },
       {
-        "__struct_id": 29,
+        "__struct_id": 30,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6058,7 +6103,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
@@ -6077,7 +6122,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 4
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -6110,7 +6155,7 @@
         }
       },
       {
-        "__struct_id": 30,
+        "__struct_id": 31,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6138,7 +6183,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 13
+                "value": 14
               },
               "IsChild": {
                 "type": "byte",
@@ -6167,7 +6212,7 @@
         }
       },
       {
-        "__struct_id": 31,
+        "__struct_id": 32,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6195,7 +6240,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 14
+                "value": 15
               },
               "IsChild": {
                 "type": "byte",
@@ -6210,7 +6255,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 19
+                "value": 20
               },
               "IsChild": {
                 "type": "byte",
@@ -6229,7 +6274,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -6238,12 +6283,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Custom fit your shield. <StartAction>[Reduces weight and the chance of arcane spell failure, and provides a small bonus to several skills. High Difficulty. Warning: Does not increase existing bonuses of the same type so less useful on a shield already possessing one or more of the above.</Start>"
+            "0": "<StartCheck>[Craft Armor]</Start> Custom fit your shield. <StartAction>[Reduces weight and the chance of arcane spell failure, and provides a small bonus to several skills. High Difficulty. Attempt costs 1250 gold. Warning: Does not increase existing bonuses of the same type so less useful on a shield already possessing one or more of the above.</Start>"
           }
         }
       },
       {
-        "__struct_id": 32,
+        "__struct_id": 33,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6280,67 +6325,6 @@
           "type": "cexolocstring",
           "value": {
             "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 33,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 13
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Try to give your <CUSTOM402> additional upgrades."
           }
         }
       },
@@ -6369,128 +6353,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkcfta002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 15
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 19
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_anvil009"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Coat your shield with fire resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single shield.]</Start>"
-          }
-        }
-      },
-      {
-        "__struct_id": 35,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 36,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 13
+                "value": 14
               },
               "IsChild": {
                 "type": "byte",
@@ -6523,7 +6390,7 @@
         }
       },
       {
-        "__struct_id": 37,
+        "__struct_id": 35,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6566,7 +6433,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 19
+                "value": 20
               },
               "IsChild": {
                 "type": "byte",
@@ -6585,7 +6452,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -6594,12 +6461,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Coat your shield with electricity resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single shield.]</Start>"
+            "0": "<StartCheck>[Craft Armor]</Start> Coat your shield with fire resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. Attempt costs 1250 gold. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single shield.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 38,
+        "__struct_id": 36,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6640,7 +6507,7 @@
         }
       },
       {
-        "__struct_id": 39,
+        "__struct_id": 37,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6668,7 +6535,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 13
+                "value": 14
               },
               "IsChild": {
                 "type": "byte",
@@ -6701,7 +6568,7 @@
         }
       },
       {
-        "__struct_id": 40,
+        "__struct_id": 38,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6744,7 +6611,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 19
+                "value": 20
               },
               "IsChild": {
                 "type": "byte",
@@ -6763,7 +6630,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -6772,12 +6639,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Coat your shield with cold resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single shield.]</Start>"
+            "0": "<StartCheck>[Craft Armor]</Start> Coat your shield with electricity resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. Attempt costs 1250 gold. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single shield.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 41,
+        "__struct_id": 39,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6818,7 +6685,7 @@
         }
       },
       {
-        "__struct_id": 42,
+        "__struct_id": 40,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6846,7 +6713,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 13
+                "value": 14
               },
               "IsChild": {
                 "type": "byte",
@@ -6879,7 +6746,7 @@
         }
       },
       {
-        "__struct_id": 43,
+        "__struct_id": 41,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6922,7 +6789,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 19
+                "value": 20
               },
               "IsChild": {
                 "type": "byte",
@@ -6941,7 +6808,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -6950,12 +6817,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Coat your shield with acid resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single shield.]</Start>"
+            "0": "<StartCheck>[Craft Armor]</Start> Coat your shield with cold resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. Attempt costs 1250 gold. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single shield.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 44,
+        "__struct_id": 42,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -6996,7 +6863,7 @@
         }
       },
       {
-        "__struct_id": 45,
+        "__struct_id": 43,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -7024,7 +6891,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 13
+                "value": 14
               },
               "IsChild": {
                 "type": "byte",
@@ -7057,7 +6924,7 @@
         }
       },
       {
-        "__struct_id": 46,
+        "__struct_id": 44,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -7081,11 +6948,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkcfta003"
+                "value": "scc_chkcfta002"
               },
               "Index": {
                 "type": "dword",
-                "value": 20
+                "value": 19
               },
               "IsChild": {
                 "type": "byte",
@@ -7100,11 +6967,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 19
+                "value": 20
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             }
           ]
@@ -7115,7 +6986,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -7124,12 +6995,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Increase Enhancement to +5. <StartAction>[Moderate Difficulty.]</Start>"
+            "0": "<StartCheck>[Craft Armor]</Start> Coat your shield with acid resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. Attempt costs 1250 gold. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single shield.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 47,
+        "__struct_id": 45,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -7170,7 +7041,7 @@
         }
       },
       {
-        "__struct_id": 48,
+        "__struct_id": 46,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -7198,7 +7069,181 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 13
+                "value": 14
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Try to give your <CUSTOM402> additional upgrades."
+          }
+        }
+      },
+      {
+        "__struct_id": 47,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcfta003"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 21
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 20
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_takegold002"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Craft Armor]</Start> Increase Enhancement to +4. <StartAction>[Moderate Difficulty. Attempt costs 1875 gold.]</Start>"
+          }
+        }
+      },
+      {
+        "__struct_id": 48,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
+          }
+        }
+      },
+      {
+        "__struct_id": 49,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 14
               },
               "IsChild": {
                 "type": "byte",
@@ -7231,7 +7276,7 @@
         }
       },
       {
-        "__struct_id": 49,
+        "__struct_id": 50,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -7268,67 +7313,6 @@
           "type": "cexolocstring",
           "value": {
             "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 50,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 21
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Try to give your <CUSTOM402> additional upgrades."
           }
         }
       },
@@ -7361,11 +7345,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 21
+                "value": 22
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             }
           ]
@@ -7376,7 +7364,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil102"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -7385,7 +7373,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Attempt to upgrade your armor."
+            "0": "Try to give your <CUSTOM402> additional upgrades."
           }
         }
       },
@@ -7414,11 +7402,68 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkcfta003"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
                 "value": 22
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_anvil102"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Attempt to upgrade your armor."
+          }
+        }
+      },
+      {
+        "__struct_id": 53,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcfta003"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 23
               },
               "IsChild": {
                 "type": "byte",
@@ -7433,7 +7478,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
@@ -7452,7 +7497,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -7461,12 +7506,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Custom fit your armor. <StartAction>[Reduces weight and the chance of arcane spell failure, and provides a small bonus to several skills. High Difficulty. Does not increase existing bonuses of the same type so less useful on armor already possessing one or more of the above.</Start>"
+            "0": "<StartCheck>[Craft Armor]</Start> Custom fit your armor. <StartAction>[Reduces weight and the chance of arcane spell failure, and provides a small bonus to several skills. High Difficulty. Attempt costs 1250 gold. Warning: Does not increase existing bonuses of the same type so less useful on armor already possessing one or more of the above.</Start>"
           }
         }
       },
       {
-        "__struct_id": 53,
+        "__struct_id": 54,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -7503,67 +7548,6 @@
           "type": "cexolocstring",
           "value": {
             "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 54,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 21
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Try to give your <CUSTOM402> additional upgrades."
           }
         }
       },
@@ -7592,128 +7576,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkcfta002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 23
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 27
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_anvil009"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Coat your armor with fire resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single suit of armor.]</Start>"
-          }
-        }
-      },
-      {
-        "__struct_id": 56,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 57,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 21
+                "value": 22
               },
               "IsChild": {
                 "type": "byte",
@@ -7746,7 +7613,7 @@
         }
       },
       {
-        "__struct_id": 58,
+        "__struct_id": 56,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -7789,7 +7656,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
@@ -7808,7 +7675,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -7817,12 +7684,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Coat your armor with electricity resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single suit of armor.]</Start>"
+            "0": "<StartCheck>[Craft Armor]</Start> Coat your armor with fire resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. Attempt costs 1250 gold. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single suit of armor.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 59,
+        "__struct_id": 57,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -7863,7 +7730,7 @@
         }
       },
       {
-        "__struct_id": 60,
+        "__struct_id": 58,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -7891,7 +7758,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 21
+                "value": 22
               },
               "IsChild": {
                 "type": "byte",
@@ -7924,7 +7791,7 @@
         }
       },
       {
-        "__struct_id": 61,
+        "__struct_id": 59,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -7967,7 +7834,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
@@ -7986,7 +7853,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -7995,12 +7862,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Coat your armor with cold resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single suit of armor.]</Start>"
+            "0": "<StartCheck>[Craft Armor]</Start> Coat your armor with electricity resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. Attempt costs 1250 gold. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single suit of armor.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 62,
+        "__struct_id": 60,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -8041,7 +7908,7 @@
         }
       },
       {
-        "__struct_id": 63,
+        "__struct_id": 61,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -8069,7 +7936,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 21
+                "value": 22
               },
               "IsChild": {
                 "type": "byte",
@@ -8102,7 +7969,7 @@
         }
       },
       {
-        "__struct_id": 64,
+        "__struct_id": 62,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -8145,7 +8012,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
@@ -8164,7 +8031,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -8173,12 +8040,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Coat your armor with acid resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single suit of armor.]</Start>"
+            "0": "<StartCheck>[Craft Armor]</Start> Coat your armor with cold resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. Attempt costs 1250 gold. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single suit of armor.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 65,
+        "__struct_id": 63,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -8219,7 +8086,7 @@
         }
       },
       {
-        "__struct_id": 66,
+        "__struct_id": 64,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -8247,7 +8114,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 21
+                "value": 22
               },
               "IsChild": {
                 "type": "byte",
@@ -8276,6 +8143,123 @@
           "type": "cexolocstring",
           "value": {
             "0": "Try to give your <CUSTOM402> additional upgrades."
+          }
+        }
+      },
+      {
+        "__struct_id": 65,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcfta002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 27
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 28
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_takegold001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Craft Armor]</Start> Coat your armor with acid resistant materials. <StartAction>[Provides Damage Resistance of 5 against the indicated element. Moderate Difficulty. Attempt costs 1250 gold. You cannot apply more than two types of damge resistance, including any, even non-elemental, it already possessed before your crafting, to a single suit of armor.]</Start>"
+          }
+        }
+      },
+      {
+        "__struct_id": 66,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
           }
         }
       },
@@ -8304,11 +8288,72 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 22
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Try to give your <CUSTOM402> additional upgrades."
+          }
+        }
+      },
+      {
+        "__struct_id": 68,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
                 "value": "scc_chkcfta003"
               },
               "Index": {
                 "type": "dword",
-                "value": 28
+                "value": 29
               },
               "IsChild": {
                 "type": "byte",
@@ -8323,7 +8368,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 27
+                "value": 28
               },
               "IsChild": {
                 "type": "byte",
@@ -8338,7 +8383,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold002"
         },
         "Sound": {
           "type": "resref",
@@ -8347,12 +8392,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Armor]</Start> Increase Enhancement to +5. <StartAction>[High Difficulty.]</Start>"
+            "0": "<StartCheck>[Craft Armor]</Start> Increase Enhancement to +4. <StartAction>[High Difficulty. Attempt costs 1875 gold.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 68,
+        "__struct_id": 69,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -8393,7 +8438,7 @@
         }
       },
       {
-        "__struct_id": 69,
+        "__struct_id": 70,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -8421,7 +8466,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 21
+                "value": 22
               },
               "IsChild": {
                 "type": "byte",
@@ -8454,7 +8499,7 @@
         }
       },
       {
-        "__struct_id": 70,
+        "__struct_id": 71,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -8491,67 +8536,6 @@
           "type": "cexolocstring",
           "value": {
             "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 71,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 21
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Try to give your <CUSTOM402> additional upgrades."
           }
         }
       },
@@ -8580,215 +8564,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "x2_con_throwing"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 41
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": "x2_con_ws_ismele"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 34
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": "x2_con_ws_israng"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 29
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_anvil101"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Attempt to upgrade your weapon."
-          }
-        }
-      },
-      {
-        "__struct_id": 73,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkcftw002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 30
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 32
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_anvil009"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Make the weapon Mighty +7. <StartAction>[Moderate Difficulty.]</Start>"
-          }
-        }
-      },
-      {
-        "__struct_id": 74,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 75,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "x2_con_ws_israng"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 29
+                "value": 22
               },
               "IsChild": {
                 "type": "byte",
@@ -8821,7 +8601,7 @@
         }
       },
       {
-        "__struct_id": 76,
+        "__struct_id": 73,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -8845,7 +8625,94 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkcftw003"
+                "value": "x2_con_throwing"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 42
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "x2_con_ws_ismele"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 35
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": "x2_con_ws_israng"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 30
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_anvil101"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Attempt to upgrade your weapon."
+          }
+        }
+      },
+      {
+        "__struct_id": 74,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcftw002"
               },
               "Index": {
                 "type": "dword",
@@ -8864,7 +8731,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 39
+                "value": 33
               },
               "IsChild": {
                 "type": "byte",
@@ -8883,7 +8750,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -8892,12 +8759,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Increase Critical Damage. <StartAction>[Applies Massive Criticals 1d8. High Difficulty.]</Start>"
+            "0": "<StartCheck>[Craft Weapon]</Start> Make the weapon Mighty +7. <StartAction>[Moderate Difficulty. Attempt costs 1250 gold.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 77,
+        "__struct_id": 75,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -8938,120 +8805,7 @@
         }
       },
       {
-        "__struct_id": 78,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkcftw003"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 33
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 32
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_anvil009"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Increase Attack Bonus to +5. <StartAction>[High Difficulty.]</Start>"
-          }
-        }
-      },
-      {
-        "__struct_id": 79,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 80,
+        "__struct_id": 76,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9079,7 +8833,298 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 29
+                "value": 30
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Try to give your <CUSTOM402> additional upgrades."
+          }
+        }
+      },
+      {
+        "__struct_id": 77,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcftw003"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 32
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 40
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_takegold001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Craft Weapon]</Start> Increase Critical Damage. <StartAction>[Applies Massive Criticals 1d8. High Difficulty. Attempt costs 1250 gold.]</Start>"
+          }
+        }
+      },
+      {
+        "__struct_id": 78,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
+          }
+        }
+      },
+      {
+        "__struct_id": 79,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcftw003"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 34
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 33
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_takegold002"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Craft Weapon]</Start> Increase Attack Bonus to +4. <StartAction>[High Difficulty. Attempt costs 1875 gold.]</Start>"
+          }
+        }
+      },
+      {
+        "__struct_id": 80,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
+          }
+        }
+      },
+      {
+        "__struct_id": 81,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "x2_con_ws_israng"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 30
               },
               "IsChild": {
                 "type": "byte",
@@ -9112,7 +9157,7 @@
         }
       },
       {
-        "__struct_id": 81,
+        "__struct_id": 82,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9153,7 +9198,7 @@
         }
       },
       {
-        "__struct_id": 82,
+        "__struct_id": 83,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9181,7 +9226,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 29
+                "value": 30
               },
               "IsChild": {
                 "type": "byte",
@@ -9214,7 +9259,7 @@
         }
       },
       {
-        "__struct_id": 83,
+        "__struct_id": 84,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9238,11 +9283,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_count001"
               },
               "Index": {
                 "type": "dword",
-                "value": 1
+                "value": 2
               },
               "IsChild": {
                 "type": "byte",
@@ -9271,82 +9316,6 @@
           "type": "cexolocstring",
           "value": {
             "0": "Reconsider and upgrade something else."
-          }
-        }
-      },
-      {
-        "__struct_id": 84,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_chkcftw002"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 35
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 39
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_anvil009"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Inscribe the weapon with holy runes, making it more effective against the undead. <StartAction>[Provides 1d4 Divine damage bonus against Undead. Moderate Difficulty. Warning: Redundant and useless on a weapon that provides equal or greater damage of the same type against the same monster.]</Start>"
           }
         }
       },
@@ -9394,7 +9363,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 39
+                "value": 40
               },
               "IsChild": {
                 "type": "byte",
@@ -9413,7 +9382,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold002"
         },
         "Sound": {
           "type": "resref",
@@ -9422,7 +9391,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Coat the weapon with cold iron, making it more deadly against extraplanar foes. <StartAction>[Provides 1d4 Magical damage bonus against Outsiders. Moderate Difficulty. Warning: Redundant and useless on a weapon that provides equal or greater damage of the same type against the same monster.]</Start>"
+            "0": "<StartCheck>[Craft Weapon]</Start> Inscribe the weapon with holy runes, making it more effective against the undead. <StartAction>[Provides 1d4 Divine damage bonus against Undead. Moderate Difficulty. Attempt Costs 1875 gold. Warning: Redundant and useless on a weapon that provides equal or greater damage of the same type against the same monster.]</Start>"
           }
         }
       },
@@ -9451,7 +9420,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_chkcftw003"
+                "value": "scc_chkcftw002"
               },
               "Index": {
                 "type": "dword",
@@ -9470,7 +9439,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 39
+                "value": 40
               },
               "IsChild": {
                 "type": "byte",
@@ -9489,7 +9458,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold002"
         },
         "Sound": {
           "type": "resref",
@@ -9498,53 +9467,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Increase Critical Damage. <StartAction>[Applies Massive Criticals 1d8. High Difficulty.]</Start>"
+            "0": "<StartCheck>[Craft Weapon]</Start> Coat the weapon with cold iron, making it more deadly against extraplanar foes. <StartAction>[Provides 1d4 Magical damage bonus against Outsiders. Moderate Difficulty. Attempt Costs 1875 gold. Warning: Redundant and useless on a weapon that provides equal or greater damage of the same type against the same monster.]</Start>"
           }
         }
       },
       {
         "__struct_id": 87,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Leave."
-          }
-        }
-      },
-      {
-        "__struct_id": 88,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9587,7 +9515,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 39
+                "value": 40
               },
               "IsChild": {
                 "type": "byte",
@@ -9606,7 +9534,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -9615,12 +9543,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> <CUSTOM401>, increasing the chance of critical hits. <StartAction>[Gives weapon the Keen property. High Difficulty.]</Start>"
+            "0": "<StartCheck>[Craft Weapon]</Start> Increase Critical Damage. <StartAction>[Applies Massive Criticals 1d8. High Difficulty. Attempt costs 1250 gold.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 89,
+        "__struct_id": 88,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9661,7 +9589,7 @@
         }
       },
       {
-        "__struct_id": 90,
+        "__struct_id": 89,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9689,7 +9617,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 40
+                "value": 39
               },
               "IsChild": {
                 "type": "byte",
@@ -9704,11 +9632,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 39
+                "value": 40
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             }
           ]
@@ -9719,7 +9651,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_anvil009"
+          "value": "sca_takegold001"
         },
         "Sound": {
           "type": "resref",
@@ -9728,12 +9660,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartCheck>[Craft Weapon]</Start> Increase Enhancement to +5. <StartAction>[High Difficulty.]</Start>"
+            "0": "<StartCheck>[Craft Weapon]</Start> <CUSTOM401>, increasing the chance of critical hits. <StartAction>[Gives weapon the Keen property. High Difficulty. Attempt costs 1250 gold.]</Start>"
           }
         }
       },
       {
-        "__struct_id": 91,
+        "__struct_id": 90,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9774,7 +9706,120 @@
         }
       },
       {
+        "__struct_id": 91,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkcftw003"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 41
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 40
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_takegold002"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartCheck>[Craft Weapon]</Start> Increase Enhancement to +4. <StartAction>[High Difficulty. Attempt costs 1875 gold].</Start>"
+          }
+        }
+      },
+      {
         "__struct_id": 92,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
+          }
+        }
+      },
+      {
+        "__struct_id": 93,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9802,7 +9847,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 34
+                "value": 35
               },
               "IsChild": {
                 "type": "byte",
@@ -9835,7 +9880,7 @@
         }
       },
       {
-        "__struct_id": 93,
+        "__struct_id": 94,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9876,7 +9921,7 @@
         }
       },
       {
-        "__struct_id": 94,
+        "__struct_id": 95,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9904,7 +9949,7 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 34
+                "value": 35
               },
               "IsChild": {
                 "type": "byte",
@@ -9937,7 +9982,7 @@
         }
       },
       {
-        "__struct_id": 95,
+        "__struct_id": 96,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -9961,11 +10006,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_count001"
               },
               "Index": {
                 "type": "dword",
-                "value": 1
+                "value": 2
               },
               "IsChild": {
                 "type": "byte",
@@ -9994,47 +10039,6 @@
           "type": "cexolocstring",
           "value": {
             "0": "Upgrade something else."
-          }
-        }
-      },
-      {
-        "__struct_id": 96,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Leave."
           }
         }
       },
@@ -10088,11 +10092,11 @@
         "__struct_id": 0,
         "Active": {
           "type": "resref",
-          "value": "scc_anvil009"
+          "value": "scc_count001"
         },
         "Index": {
           "type": "dword",
-          "value": 42
+          "value": 2
         }
       },
       {

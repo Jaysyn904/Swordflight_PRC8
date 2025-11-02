@@ -1,8 +1,14 @@
-//Check if PC is a Blackguard.
 int StartingConditional()
 {
- if (GetLevelByClass(CLASS_TYPE_BLACKGUARD,GetPCSpeaker()) >= 1)
-  return TRUE;
+ object oPC=GetPCSpeaker();
+ int nBlk=GetLevelByClass(CLASS_TYPE_BLACKGUARD,oPC);
+ int nAlign=GetAlignmentGoodEvil(oPC);
 
- return FALSE;
+ if (nBlk < 1)
+  return FALSE;
+
+ if (nAlign==ALIGNMENT_GOOD)
+  return FALSE;
+
+ return TRUE;
 }

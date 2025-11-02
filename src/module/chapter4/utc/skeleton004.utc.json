@@ -14,7 +14,7 @@
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 34.0
+    "value": 27.0
   },
   "ClassList": {
     "type": "list",
@@ -27,7 +27,7 @@
         },
         "ClassLevel": {
           "type": "short",
-          "value": 31
+          "value": 27
         }
       }
     ]
@@ -42,15 +42,15 @@
   },
   "Conversation": {
     "type": "resref",
-    "value": "c_undead003"
+    "value": "c_minion001"
   },
   "CRAdjust": {
     "type": "int",
-    "value": -13
+    "value": -15
   },
   "CurrentHitPoints": {
     "type": "short",
-    "value": 310
+    "value": 270
   },
   "DecayTime": {
     "type": "dword",
@@ -88,7 +88,14 @@
         "__struct_id": 2,
         "EquippedRes": {
           "type": "resref",
-          "value": "speedchain002"
+          "value": "nw_aarcl012"
+        }
+      },
+      {
+        "__struct_id": 8,
+        "EquippedRes": {
+          "type": "resref",
+          "value": "x0_it_mbracer002"
         }
       },
       {
@@ -109,7 +116,7 @@
         "__struct_id": 64,
         "EquippedRes": {
           "type": "resref",
-          "value": "x2_it_mcloak005"
+          "value": "nw_maarcl105"
         }
       },
       {
@@ -117,6 +124,28 @@
         "EquippedRes": {
           "type": "resref",
           "value": "nw_it_mring010"
+        }
+      },
+      {
+        "__struct_id": 256,
+        "Dropable": {
+          "type": "byte",
+          "value": 1
+        },
+        "EquippedRes": {
+          "type": "resref",
+          "value": "royalwillring004"
+        }
+      },
+      {
+        "__struct_id": 512,
+        "Dropable": {
+          "type": "byte",
+          "value": 1
+        },
+        "EquippedRes": {
+          "type": "resref",
+          "value": "toughamulet004"
         }
       },
       {
@@ -217,13 +246,6 @@
         "Feat": {
           "type": "word",
           "value": 584
-        }
-      },
-      {
-        "__struct_id": 1,
-        "Feat": {
-          "type": "word",
-          "value": 755
         }
       },
       {
@@ -394,7 +416,7 @@
   },
   "Gender": {
     "type": "byte",
-    "value": 0
+    "value": 1
   },
   "GoodEvil": {
     "type": "byte",
@@ -402,7 +424,7 @@
   },
   "HitPoints": {
     "type": "short",
-    "value": 310
+    "value": 270
   },
   "Int": {
     "type": "byte",
@@ -479,11 +501,11 @@
   },
   "MaxHitPoints": {
     "type": "short",
-    "value": 341
+    "value": 297
   },
   "NaturalAC": {
     "type": "byte",
-    "value": 12
+    "value": 10
   },
   "NoPermDeath": {
     "type": "byte",
@@ -491,7 +513,7 @@
   },
   "PaletteID": {
     "type": "byte",
-    "value": 31
+    "value": 45
   },
   "PerceptionRange": {
     "type": "byte",
@@ -583,7 +605,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 16
+          "value": 14
         }
       },
       {
@@ -597,14 +619,14 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 34
+          "value": 30
         }
       },
       {
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 4
+          "value": 0
         }
       },
       {
@@ -646,7 +668,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 2
+          "value": 0
         }
       },
       {
@@ -758,7 +780,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 4
+          "value": 0
         }
       },
       {
@@ -830,7 +852,7 @@
   },
   "Str": {
     "type": "byte",
-    "value": 28
+    "value": 26
   },
   "Subrace": {
     "type": "cexostring",
@@ -868,21 +890,6 @@
         "Value": {
           "type": "int",
           "value": 2
-        }
-      },
-      {
-        "__struct_id": 0,
-        "Name": {
-          "type": "cexostring",
-          "value": "X2_SPECIAL_COMBAT_AI_SCRIPT"
-        },
-        "Type": {
-          "type": "dword",
-          "value": 3
-        },
-        "Value": {
-          "type": "cexostring",
-          "value": "sai_skeleton001"
         }
       }
     ]

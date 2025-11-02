@@ -3,11 +3,10 @@ void main()
  object oPC=GetPCSpeaker();
  object oItem=GetFirstItemInInventory(oPC);
  int nItem=0;
- //int nXP=GetJournalQuestExperience("j_dryad");
- int nReward=200; //nXP/8;
- int nCount;
+ int nXP=GetJournalQuestExperience("j_dryad");
+ int nReward=nXP/3;
 
- while (oItem != OBJECT_INVALID && nItem < 3)
+ while (oItem != OBJECT_INVALID)
   {
    if (GetTag(oItem)=="feywood001")
     {
@@ -20,7 +19,7 @@ void main()
 
  if (nItem > 2)
   {
-   CreateItemOnObject("dryadclub003",oPC);
+   CreateItemOnObject("dryadclub002",oPC);
    GiveXPToCreature(oPC,nReward);
   }
 

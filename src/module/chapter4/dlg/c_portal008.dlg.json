@@ -52,21 +52,6 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
                 "value": 0
               },
               "IsChild": {
@@ -91,7 +76,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "A glowing portal stands before you. You can go back through it to return to the Prime Material Plane at any time."
+            "0": "Looking into this portal, you can see the Underdark cavern you came from, but as you watch, it begins to fade. It does not appear that it would be possible to return through here, at least not in the portal's current state."
           }
         }
       }
@@ -99,7 +84,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 27
+    "value": 43
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -145,48 +130,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Stay here."
-          }
-        }
-      },
-      {
-        "__struct_id": 1,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_jump001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": "as_mg_telepout1"
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "Enter the portal."
+            "0": "Leave."
           }
         }
       }

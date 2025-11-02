@@ -1,22 +1,52 @@
 void main()
 {
  object oPC=GetLastDisturbed();
+ int nAsc=GetAssociateType(oPC);
  object oItem=GetInventoryDisturbItem();
  string sTag=GetTag(oItem);
  int nDist=GetInventoryDisturbType();
- int nAsc=GetAssociateType(oPC);
- //int nDone=GetLocalInt(OBJECT_SELF,"ONCEDONE");
+ int nCount=GetLocalInt(OBJECT_SELF,"TAKECOUNT")+1;
+ effect eVis=EffectVisualEffect(VFX_IMP_NEGATIVE_ENERGY);
+
 
  if (nAsc != ASSOCIATE_TYPE_NONE)
      {
       oPC=GetMaster(oPC);
      }
 
- int nQuest=GetLocalInt(oPC,"NW_JOURNAL_ENTRYj_ghostread");
+ int nAlign=GetAlignmentGoodEvil(oPC);
+ int nGood=GetGoodEvilValue(oPC);
+ int nEvil=100-nGood;
+ int nXP=1200+nEvil+d100();
+ effect eHit=EffectDamage(nGood,DAMAGE_TYPE_DIVINE);
 
- if (nDist==INVENTORY_DISTURB_TYPE_REMOVED && sTag=="bgbook001" && nQuest==1)
+ if (nDist==INVENTORY_DISTURB_TYPE_REMOVED)
   {
-    AddJournalQuestEntry("j_ghostread",2,oPC);
-    SetLocalInt(OBJECT_SELF,"ONCEDONE",TRUE);
+   if (nCount < 6)
+    {
+     SendMessageToPC(oPC,"You have retrieved an item guarded by Lolth's foul magic.");
+     GiveXPToCreature(oPC,50);
+     SetLocalInt(OBJECT_SELF,"TAKECOUNT",nCount);
+    }
+
+   if (sTag=="lolthorb001")
+    {
+     SpeakString("As you take this strange orb, it vanishes in a burst of magical energy.");
+
+     if (nAlign==ALIGNMENT_EVIL)
+      {
+       SendMessageToPC(oPC,"You have absorbed magical energy from this orb, making you more powerful.");
+       GiveXPToCreature(oPC,nXP);
+      }
+
+     else
+      {
+       SendMessageToPC(oPC,"The energy released from this orb hurts you.");
+       ApplyEffectToObject(DURATION_TYPE_INSTANT,eHit,oPC);
+      }
+
+     ApplyEffectToObject(DURATION_TYPE_INSTANT,eVis,oPC);
+     DestroyObject(oItem);
+    }
   }
 }

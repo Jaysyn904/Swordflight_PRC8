@@ -1,8 +1,17 @@
+#include "s_library002"
+
 void main()
 {
- object oMove=GetObjectByTag("wp_zarala003");
- float fDist=GetDistanceBetween(OBJECT_SELF,oMove);
+ object oSelf=OBJECT_SELF;
+ object oPC=GetPCSpeaker();
+ string sTag=GetTag(OBJECT_SELF);
+ object oMod=GetModule();
+ int nXP=GetJournalQuestExperience("j_zrescue");
 
- if (fDist > 1.0)
-  ActionMoveToObject(oMove);
+ SetPlotFlag(oSelf,FALSE);
+ SetImmortal(oSelf,FALSE);
+ HireHench(oPC);
+ SetLocalInt(oMod,"ZARALA",TRUE);
+ SetLocalFloat(oMod,"MAINQUEST",2.4);
+ GiveXPToCreature(oPC,nXP);
 }

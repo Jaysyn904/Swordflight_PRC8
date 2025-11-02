@@ -11,7 +11,7 @@ void main()
    oItem=GetItemActivated();
 
    SetLocalObject(oPC,"CONFIGITEM",oItem);
-   AssignCommand(oPC,ActionStartConversation(OBJECT_SELF,"c_itemconfig007"));
+   AssignCommand(oPC,ActionStartConversation(OBJECT_SELF,"c_itemconfig009"));
   }
 
  /*else if (nEvent == X2_ITEM_EVENT_ACQUIRE)

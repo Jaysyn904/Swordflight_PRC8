@@ -1,13 +1,13 @@
 int StartingConditional()
 {
  object oZar=GetObjectByTag("zarala001");
- object oGar=GetObjectByTag("garad001");
+ object oSchnel=GetObjectByTag("schnella001");
 
- if (GetAssociateType(oZar) != ASSOCIATE_TYPE_HENCHMAN)
-  return TRUE;
+ if (GetAssociateType(oZar) == ASSOCIATE_TYPE_HENCHMAN)
+  return FALSE;
 
- if (GetAssociateType(oGar) != ASSOCIATE_TYPE_HENCHMAN)
-  return TRUE;
+ if (GetAssociateType(oSchnel) == ASSOCIATE_TYPE_HENCHMAN)
+  return FALSE;
 
- return FALSE;
+ return TRUE;
 }

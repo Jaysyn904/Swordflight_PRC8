@@ -7,32 +7,12 @@ void IdentifyAll(object oObject, object oMaster);
 void main()
 {
  object oPC = GetMaster(OBJECT_SELF);
- object oHenchB=GetObjectByTag("garad001");
- object oHenchC=GetObjectByTag("gund001");
- object oHenchD=GetObjectByTag("chelys001");
- object oHenchE=GetObjectByTag("korzob001");
- object oHenchF=GetObjectByTag("broadfoot002");
 
   if (GetGold(GetPCSpeaker()) >= 125)
   {
    TakeGoldFromCreature(125,GetPCSpeaker(),TRUE);
    IdentifyAll(oPC, oPC);
    IdentifyAll(OBJECT_SELF, oPC);
-
-   if (GetAssociateType(oHenchB) == ASSOCIATE_TYPE_HENCHMAN)
-    IdentifyAll(oHenchB,oPC);
-
-   if (GetAssociateType(oHenchC) == ASSOCIATE_TYPE_HENCHMAN)
-    IdentifyAll(oHenchC,oPC);
-
-   if (GetAssociateType(oHenchD) == ASSOCIATE_TYPE_HENCHMAN)
-    IdentifyAll(oHenchD,oPC);
-
-   if (GetAssociateType(oHenchE) == ASSOCIATE_TYPE_HENCHMAN)
-    IdentifyAll(oHenchE,oPC);
-
-   if (GetAssociateType(oHenchF) == ASSOCIATE_TYPE_HENCHMAN)
-    IdentifyAll(oHenchF,oPC);
   }
 
  else

@@ -48,7 +48,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_vitiare001"
+                "value": "scc_oncedone001"
               },
               "Index": {
                 "type": "dword",
@@ -63,7 +63,7 @@
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_duergar003"
               },
               "Index": {
                 "type": "dword",
@@ -121,7 +121,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Welcome to Nashkel. Here for a room, or perhaps something to eat?\""
+            "0": "\"Surfacers are you? Don't see too many of those, but if you're gold's good, you're welcome here, even if you wouldn't be most anyplace else down here. I have high-quality weapons and armor for sale here, if you are interested.\""
           }
         }
       },
@@ -154,7 +154,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_gold001"
+                "value": "scc_chkcftw104"
               },
               "Index": {
                 "type": "dword",
@@ -197,7 +197,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Renting a room will cost 16 gold a day.\""
+            "0": "\"Well I suppose if you pay me for the privilege it's just another thing to sell...at least if you actually have appropriate skills. It would be too painful to watch you abusing good tools and materials otherwise.\""
           }
         }
       },
@@ -230,7 +230,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_vitiare001"
+                "value": "scc_oncedone001"
               },
               "Index": {
                 "type": "dword",
@@ -249,30 +249,76 @@
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_dwarf001"
               },
               "Index": {
                 "type": "dword",
-                "value": 6
+                "value": 12
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
               "__struct_id": 2,
               "Active": {
                 "type": "resref",
+                "value": "scc_dwarf001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 11
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": "scc_dwarf003"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 10
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 4,
+              "Active": {
+                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 0
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             }
           ]
@@ -292,7 +338,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Here's the key to Room 4, Go up the stairs, turn the corner and it will be the door on the left.\""
+            "0": "\"If you can't make them yourself, you'll need to buy them. Care to look at what I have on offer then?\""
           }
         }
       },
@@ -325,11 +371,26 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
+                "value": "scc_gold001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 6
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 7
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -353,7 +414,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"You've already purchased the key to Room 4. Don't you remember?\""
+            "0": "\"Give me 8000 gold and I'll let you use my anvil and tools. There will be an additional charge for the materials you use in crafting, but that will vary depending on what you do so we'll handle it when the time comes. Keep in mind I've only got materials there for about ten or so upgrades, so that's all you'll be doing, but if you really do know what you're doing you can do still do a lot. Still interested?\""
           }
         }
       },
@@ -386,7 +447,159 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_insight001"
+                "value": "scc_oncedone001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 7
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_dwarf001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 12
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": "scc_dwarf001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 11
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": "scc_dwarf003"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 10
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 4,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "The Duergar merchants pockets the gold. \"Fine, the anvil, and the tools and materials on it, will be waiting for you whenever you're ready to use them. We'll see if you actually do know anything about crafting weapons and armor. Of course, you can still buy stuff from me as well.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 5,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_duergar003"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 13
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_dwarf001"
               },
               "Index": {
                 "type": "dword",
@@ -398,10 +611,10 @@
               }
             },
             {
-              "__struct_id": 1,
+              "__struct_id": 2,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_dwarf001"
               },
               "Index": {
                 "type": "dword",
@@ -413,10 +626,10 @@
               }
             },
             {
-              "__struct_id": 2,
+              "__struct_id": 3,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_dwarf003"
               },
               "Index": {
                 "type": "dword",
@@ -428,7 +641,7 @@
               }
             },
             {
-              "__struct_id": 3,
+              "__struct_id": 4,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -459,102 +672,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I've heard of this Vitiare, but haven't seen him in here very often. A good thing too, based on his reputation! We don't need that sort around here. From what I hear, though, he is fond of a drink, and I've occasionally seen him wandering about town with a bottle of ale in hand. Doesn't get them here, though.\""
-          }
-        }
-      },
-      {
-        "__struct_id": 5,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": "j_vitiare"
-        },
-        "QuestEntry": {
-          "type": "dword",
-          "value": 3
-        },
-        "RepliesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 15
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 14
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 2,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 13
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_rwrd002"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Speaker": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"Well, presumably the Belching Dragon tavern. It's my main competition. Come to think of it, I've heard people talking about seeing Vitiare there frequently these days. Perhaps someone there could tell you something.\""
+            "0": "\"There are a few merchants in the Underdark who trade with the surface, but I'm not one of them. Can't help you with that.\""
           }
         }
       },
@@ -587,7 +705,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_vitiare001"
+                "value": "scc_oncedone001"
               },
               "Index": {
                 "type": "dword",
@@ -606,7 +724,7 @@
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_duergar003"
               },
               "Index": {
                 "type": "dword",
@@ -629,7 +747,140 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 17
+                "value": 15
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": "scc_dwarf001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 14
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 4,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_count001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"One of our cousins from near the surface it seems? Don't know how you got down here, where your kind doesn't belong, and I wouldn't normally want to do business with your type, but by the rules of this market anyone is welcome if <his/her> gold is good. So...I have high-quality weapons and armor for sale here, if you are interested.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 7,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": "scc_oncedone001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 8
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_duergar003"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 2
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 16
               },
               "IsChild": {
                 "type": "byte",
@@ -644,11 +895,15 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 16
+                "value": 0
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             }
           ]
@@ -668,7 +923,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Welcome back. What can I do for you?\""
+            "0": "\"High quality weapons and armor for sale here.\""
           }
         }
       }
@@ -676,7 +931,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 346
+    "value": 568
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -722,7 +977,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I don't need anythig just now. I may be back.\""
+            "0": "\"Maybe some other time.\""
           }
         }
       },
@@ -763,7 +1018,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Something to eat sounds good.\""
+            "0": "\"I might be. Let's take a look at what you have.\""
           }
         }
       },
@@ -790,21 +1045,6 @@
           "value": [
             {
               "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_inn001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 3
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            },
-            {
-              "__struct_id": 1,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -835,53 +1075,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I'd like a room.\""
+            "0": "\"It seems you have an anvil set up for smithing work. Would you perhaps allow me to use it for my own crafting?\""
           }
         }
       },
       {
         "__struct_id": 3,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"That's too expensive. Forget it.\""
-          }
-        }
-      },
-      {
-        "__struct_id": 4,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -924,7 +1123,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_inn001"
+          "value": ""
         },
         "Sound": {
           "type": "resref",
@@ -933,7 +1132,64 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I'll take it. Here's 16 gold.\""
+            "0": "\"I don't really have any crafting skills, so I suppose it is not worth it. Nevermind.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 4,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 3
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"I have crafting skills. How much do you want in return for letting me put them to work?\""
           }
         }
       },
@@ -957,7 +1213,27 @@
         },
         "EntriesList": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 2
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
         },
         "Quest": {
           "type": "cexostring",
@@ -974,94 +1250,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Ok, I'll head up then.\""
+            "0": "\"I'm not ready to pay that much right now. Perhaps later.\""
           }
         }
       },
       {
         "__struct_id": 6,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_store001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"I'd like something to eat, as well.\""
-          }
-        }
-      },
-      {
-        "__struct_id": 7,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"Oh, yeah. Never mind.\""
-          }
-        }
-      },
-      {
-        "__struct_id": 8,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1100,52 +1294,15 @@
         },
         "Quest": {
           "type": "cexostring",
-          "value": ""
+          "value": "j_craftanvil"
         },
-        "Script": {
-          "type": "resref",
-          "value": "sca_oncedone001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"Running an inn and tavern, you must see a lot of the people who pass through this town. Do you know anything about a thief named Vitiare? I am trying to locate him.\""
-          }
-        }
-      },
-      {
-        "__struct_id": 9,
-        "Animation": {
+        "QuestEntry": {
           "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
           "value": 1
         },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_duergar005"
         },
         "Sound": {
           "type": "resref",
@@ -1154,53 +1311,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Guess I'll have to go look elsewhere, then. Thanks for your time.\""
+            "0": "\"Yes, here's 8000 gold.\""
           }
         }
       },
       {
-        "__struct_id": 10,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_store001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"Guess I'll have to look elsewhere, then. In the meantime, I could use a drink myself. Let's see what you have.\""
-          }
-        }
-      },
-      {
-        "__struct_id": 11,
+        "__struct_id": 7,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1224,30 +1340,11 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_inn001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 3
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 1
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
@@ -1266,7 +1363,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_oncedone001"
         },
         "Sound": {
           "type": "resref",
@@ -1275,12 +1372,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Guess I'll have to look elsewhere, then. In any case, I'd like a room.\""
+            "0": "\"Another thing: I'm trying to find my way back to the surface. Do you know any way I could reach it?\""
           }
         }
       },
       {
-        "__struct_id": 12,
+        "__struct_id": 8,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1323,7 +1420,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_oncedone001"
         },
         "Sound": {
           "type": "resref",
@@ -1332,12 +1429,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "<StartAction>[Insight]</Start> \"If not here, then where else could he obtain bottles of ale?\""
+            "0": "\"Actually, I'm trying to find a way back to the surface. Do you know any way I could reach it?\""
           }
         }
       },
       {
-        "__struct_id": 13,
+        "__struct_id": 9,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1373,7 +1470,191 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I'll have to go look into that, then.\""
+            "0": "\"I see. I'll be on my way then.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 10,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_store001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Very well, let's look at your goods then.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 11,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_store001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Very well, let's look at your goods then. I'd expect even our grey kin to be good smiths.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 12,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_store001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Very well, let's look at your goods then, even though I doubt they are better than what we 'surfacers' could make.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 13,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Very well. It seems you have an anvil set up for smithing work. Would you perhaps allow me to use it for my own crafting?\""
           }
         }
       },
@@ -1414,133 +1695,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I'll have to look into that. In the meantime, I could use a drink myself. Let's see what you have.\""
+            "0": "\"I'd expect even our grey kin to be good smiths. I'll take a look.\""
           }
         }
       },
       {
         "__struct_id": 15,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": "scc_inn001"
-              },
-              "Index": {
-                "type": "dword",
-                "value": 3
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            },
-            {
-              "__struct_id": 1,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 1
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"I'll have to look into that. For now, I'd like a room.\""
-          }
-        }
-      },
-      {
-        "__struct_id": 16,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"Nothing at the moment.\""
-          }
-        }
-      },
-      {
-        "__struct_id": 17,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -1576,7 +1736,48 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I'd like something to drink, and perhaps a meal.\""
+            "0": "\"I doubt it's better than what we 'surfacers' could make, but I'll take a look.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 16,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_store001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Let's take a look at what you have.\""
           }
         }
       }
@@ -1593,11 +1794,22 @@
         },
         "Index": {
           "type": "dword",
-          "value": 6
+          "value": 7
         }
       },
       {
         "__struct_id": 1,
+        "Active": {
+          "type": "resref",
+          "value": "scc_dwarf001"
+        },
+        "Index": {
+          "type": "dword",
+          "value": 6
+        }
+      },
+      {
+        "__struct_id": 2,
         "Active": {
           "type": "resref",
           "value": ""

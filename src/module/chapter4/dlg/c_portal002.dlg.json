@@ -91,7 +91,68 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Looking through this portal, you can see the place in the Prime Material from which you came. Going through the portal should return you there. However, having used up the item that transported you here, it is not clear that you would have any way to return to this plane. It would therefore be best to complete any business you have here first before returning."
+            "0": "A glowing portal stands before. Looking through, you see an alien landscape, rocky and with lava running through it. Presumably it leads to somewhere in the Abyss, given the Tanar'ri about."
+          }
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 2
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "A glowing portal stands before. Looking through, you see an alien landscape, rocky and with lava running through it. Presumably it leads to somewhere in the Abyss, given the Tanar'ri about. It seems to be somehow connected to the nearby pillar. It would be best to investigate that first."
           }
         }
       }
@@ -99,7 +160,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 76
+    "value": 88
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -177,16 +238,57 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_jump002"
+          "value": "sca_jump001"
         },
         "Sound": {
           "type": "resref",
-          "value": "as_mg_telepout1"
+          "value": "as_mg_telepin1"
         },
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "Enter the portal and depart this realm."
+            "0": "Enter the portal."
+          }
+        }
+      },
+      {
+        "__struct_id": 2,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
           }
         }
       }
@@ -197,6 +299,17 @@
     "value": [
       {
         "__struct_id": 0,
+        "Active": {
+          "type": "resref",
+          "value": "scc_count001"
+        },
+        "Index": {
+          "type": "dword",
+          "value": 1
+        }
+      },
+      {
+        "__struct_id": 1,
         "Active": {
           "type": "resref",
           "value": ""

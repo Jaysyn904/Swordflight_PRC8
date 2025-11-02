@@ -4,7 +4,6 @@ void main()
  object oItem=GetFirstItemInInventory(oPC);
  int nPrice=GetJournalQuestExperience("j_magicmaterial");
  int nItem=0;
- int nXP=5;
 
  while (oItem != OBJECT_INVALID)
   {
@@ -20,5 +19,5 @@ void main()
   }
 
  GiveGoldToCreature(oPC,nPrice*nItem);
- GiveXPToCreature(oPC,nItem*nXP);
+ GiveXPToCreature(oPC,nItem*2);
 }

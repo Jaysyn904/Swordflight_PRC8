@@ -1,12 +1,10 @@
-//Check if PC has a particular item
 int StartingConditional()
 {
  object oPC=GetPCSpeaker();
- string sTag=GetLocalString(OBJECT_SELF,"MYITEM");
- object oItem=GetItemPossessedBy(oPC,sTag);
+ string sItem=GetLocalString(OBJECT_SELF,"MYITEM");
 
- if (GetIsObjectValid(oItem))
-  return TRUE;
+ if (GetItemPossessedBy(oPC,sItem)==OBJECT_INVALID)
+  return FALSE;
 
- return FALSE;
+ return TRUE;
 }

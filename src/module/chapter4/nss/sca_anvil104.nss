@@ -5,13 +5,13 @@ void main()
  string sUpgrade;
  string sAmmo;
 
- if (nUpgrade > 6)
-  sUpgrade=IntToString(6);
+ if (nUpgrade > 10)
+  sUpgrade=IntToString(10);
  else
   sUpgrade=IntToString(nUpgrade);
 
- if (nAmmo > 7)
-  sAmmo=IntToString(7);
+ if (nAmmo > 10)
+  sAmmo=IntToString(10);
  else
   sAmmo=IntToString(nAmmo);
 

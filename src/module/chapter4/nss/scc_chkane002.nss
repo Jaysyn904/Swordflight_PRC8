@@ -7,7 +7,7 @@ int StartingConditional()
  int nLevel=GetHitDice(oPC);
  int nCharm=GetEasyMark(OBJECT_SELF,oPC);
  float fAdjustA=IntToFloat(nLevel)/2.0;
- //float fAdjustB=IntToFloat(nLevel)/7.5;
+ //float fAdjustB=IntToFloat(nLevel)/7.5; //5.5
  int nAdjustA=FloatToInt(fAdjustA);
  int nAdjustB=d3();//FloatToInt(fAdjustB)+1;
 

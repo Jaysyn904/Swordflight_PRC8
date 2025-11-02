@@ -24,10 +24,10 @@ void main()
 						+GetLevelByClass(CLASS_TYPE_BLOODCLAW_MASTER, oPC)
 						+GetLevelByClass(CLASS_TYPE_NENTYAR_HUNTER, oPC);
  int nLevel=GetHitDice(oPC);
- //float fAdjustA=IntToFloat(nLevel)/7.5;
- //int nAdjustA=FloatToInt(fAdjustA)+1;
- int nDiff=GetLocalInt(OBJECT_SELF,"BASEDC");
- int nDC=(nLevel+nDiff); //+nAdjustA
+ float fAdjustA=IntToFloat(nLevel)/7.5;
+ int nAdjustA=FloatToInt(fAdjustA)+1;
+ int nDiff=GetLocalInt(OBJECT_SELF,"BASEDC"); //13
+ int nDC=(nLevel+nAdjustA+nDiff);
  int nBonus=nSpot+nClassBonus;
 
  if (!GetIsPC(oPC))
@@ -36,7 +36,7 @@ void main()
  if (nDone==TRUE)
   return;
 
- if (MyPRCGetRacialType(oPC)==RACIAL_TYPE_DWARF && GetIsAreaAboveGround(GetArea(OBJECT_SELF))==AREA_UNDERGROUND)
+ if (MyPRCGetRacialType(oPC)==RACIAL_TYPE_DWARF && !GetIsAreaAboveGround(GetArea(OBJECT_SELF)))
   {
    nDC=nDC-2;
   }
@@ -44,7 +44,7 @@ void main()
  if ((d20()+nBonus) >= nDC)
   {
    CreateObject(OBJECT_TYPE_PLACEABLE,sTrack,lPC);
-   //CreateObject(OBJECT_TYPE_WAYPOINT,"wp_mapnote002",lPC);
+   CreateObject(OBJECT_TYPE_WAYPOINT,"wp_mapnote002",lPC);
    CreateObject(OBJECT_TYPE_PLACEABLE,"sparkmark001",lPC);
    FloatingTextStringOnCreature("You spot some tracks on the ground.",oPC);
    PlayVoiceChat(VOICE_CHAT_LOOKHERE,oPC);

@@ -14,7 +14,7 @@
   },
   "ChallengeRating": {
     "type": "float",
-    "value": 19.0
+    "value": 18.0
   },
   "ClassList": {
     "type": "list",
@@ -27,7 +27,7 @@
         },
         "ClassLevel": {
           "type": "short",
-          "value": 18
+          "value": 16
         }
       }
     ]
@@ -46,11 +46,11 @@
   },
   "CRAdjust": {
     "type": "int",
-    "value": -2
+    "value": -1
   },
   "CurrentHitPoints": {
     "type": "short",
-    "value": 162
+    "value": 160
   },
   "DecayTime": {
     "type": "dword",
@@ -68,7 +68,7 @@
   },
   "Dex": {
     "type": "byte",
-    "value": 22
+    "value": 20
   },
   "Disarmable": {
     "type": "byte",
@@ -77,13 +77,6 @@
   "Equip_ItemList": {
     "type": "list",
     "value": [
-      {
-        "__struct_id": 1,
-        "EquippedRes": {
-          "type": "resref",
-          "value": "nw_armhe010"
-        }
-      },
       {
         "__struct_id": 16384,
         "EquippedRes": {
@@ -153,13 +146,6 @@
         "__struct_id": 1,
         "Feat": {
           "type": "word",
-          "value": 22
-        }
-      },
-      {
-        "__struct_id": 1,
-        "Feat": {
-          "type": "word",
           "value": 26
         }
       },
@@ -206,7 +192,7 @@
   },
   "HitPoints": {
     "type": "short",
-    "value": 162
+    "value": 160
   },
   "Int": {
     "type": "byte",
@@ -240,7 +226,7 @@
   },
   "MaxHitPoints": {
     "type": "short",
-    "value": 162
+    "value": 160
   },
   "NaturalAC": {
     "type": "byte",
@@ -328,7 +314,7 @@
   },
   "ScriptUserDefine": {
     "type": "resref",
-    "value": "x2_def_userdef"
+    "value": "sk_uddevr001"
   },
   "SkillList": {
     "type": "list",
@@ -344,7 +330,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 11
+          "value": 9
         }
       },
       {
@@ -358,7 +344,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 21
+          "value": 19
         }
       },
       {
@@ -484,7 +470,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 21
+          "value": 19
         }
       },
       {
@@ -498,7 +484,7 @@
         "__struct_id": 0,
         "Rank": {
           "type": "byte",
-          "value": 21
+          "value": 19
         }
       },
       {
@@ -657,6 +643,26 @@
   "TemplateResRef": {
     "type": "resref",
     "value": "devourer001"
+  },
+  "VarTable": {
+    "type": "list",
+    "value": [
+      {
+        "__struct_id": 0,
+        "Name": {
+          "type": "cexostring",
+          "value": "X2_USERDEFINED_ONSPAWN_EVENTS"
+        },
+        "Type": {
+          "type": "dword",
+          "value": 1
+        },
+        "Value": {
+          "type": "int",
+          "value": 2
+        }
+      }
+    ]
   },
   "WalkRate": {
     "type": "int",

@@ -2,7 +2,6 @@ void main()
 {
  object oMod=GetModule();
 
- SetLocalInt(oMod,"BASERSPWNLIMIT",30);
- SetLocalInt(oMod,"BASERSPWNPEN",25);
- SetLocalInt(OBJECT_SELF,"PCTALK",0);
+ SetLocalInt(oMod,"BASERSPWNLIMIT",48);
+ SetLocalInt(oMod,"BASERSPWNPEN",10);
 }

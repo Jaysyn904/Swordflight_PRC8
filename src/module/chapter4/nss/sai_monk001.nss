@@ -1,6 +1,7 @@
 //Special Monk AI Script
 //Slightly Modified version of HOU's "qx_ai_grim" (Grimgnaw's custom AI)
 
+#include "prc_inc_racial"
 #include "nw_i0_generic"
 
 void DoVoiceChat()
@@ -62,7 +63,7 @@ void main()
 
    if(fHP < 0.5)
     {
-        if(GetHasFeat(FEAT_WHOLENESS_OF_BODY) && GetRacialType(OBJECT_SELF) != RACIAL_TYPE_UNDEAD)
+        if(GetHasFeat(FEAT_WHOLENESS_OF_BODY) && MyPRCGetRacialType(OBJECT_SELF) != RACIAL_TYPE_UNDEAD)
         {
             //ActionUseFeat(FEAT_WHOLENESS_OF_BODY, OBJECT_SELF);
             ClearAllActions();

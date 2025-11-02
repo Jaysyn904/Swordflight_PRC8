@@ -6,7 +6,7 @@
   },
   "Appearance": {
     "type": "dword",
-    "value": 357
+    "value": 813
   },
   "AutoRemoveKey": {
     "type": "byte",
@@ -35,12 +35,12 @@
   "Description": {
     "type": "cexolocstring",
     "value": {
-      "0": "A heavy chest bound in iron. You hope it contains something valuable."
+      "0": "An ornately decorated chest. You hope it contains something valuable."
     }
   },
   "DisarmDC": {
     "type": "byte",
-    "value": 0
+    "value": 40
   },
   "Faction": {
     "type": "dword",
@@ -66,6 +66,41 @@
     "type": "byte",
     "value": 1
   },
+  "ItemList": {
+    "type": "list",
+    "value": [
+      {
+        "__struct_id": 0,
+        "InventoryRes": {
+          "type": "resref",
+          "value": "roguestone001"
+        },
+        "Repos_PosX": {
+          "type": "word",
+          "value": 0
+        },
+        "Repos_Posy": {
+          "type": "word",
+          "value": 0
+        }
+      },
+      {
+        "__struct_id": 1,
+        "InventoryRes": {
+          "type": "resref",
+          "value": "nw_it_gem012"
+        },
+        "Repos_PosX": {
+          "type": "word",
+          "value": 1
+        },
+        "Repos_Posy": {
+          "type": "word",
+          "value": 0
+        }
+      }
+    ]
+  },
   "KeyName": {
     "type": "cexostring",
     "value": ""
@@ -80,7 +115,7 @@
   },
   "Locked": {
     "type": "byte",
-    "value": 0
+    "value": 1
   },
   "LocName": {
     "type": "cexolocstring",
@@ -102,11 +137,11 @@
   },
   "OnDeath": {
     "type": "resref",
-    "value": "sob_treasure001"
+    "value": "sob_treasure003"
   },
   "OnDisarm": {
     "type": "resref",
-    "value": ""
+    "value": "sob_disarm001"
   },
   "OnHeartbeat": {
     "type": "resref",
@@ -126,7 +161,7 @@
   },
   "OnOpen": {
     "type": "resref",
-    "value": "sob_treasure001"
+    "value": "sob_treasure003"
   },
   "OnSpellCastAt": {
     "type": "resref",
@@ -150,7 +185,7 @@
   },
   "OpenLockDC": {
     "type": "byte",
-    "value": 30
+    "value": 40
   },
   "PaletteID": {
     "type": "byte",
@@ -162,7 +197,7 @@
   },
   "PortraitId": {
     "type": "word",
-    "value": 305
+    "value": 0
   },
   "Ref": {
     "type": "byte",
@@ -186,7 +221,7 @@
   },
   "TrapDetectDC": {
     "type": "byte",
-    "value": 0
+    "value": 15
   },
   "TrapDisarmable": {
     "type": "byte",
@@ -194,7 +229,7 @@
   },
   "TrapFlag": {
     "type": "byte",
-    "value": 0
+    "value": 1
   },
   "TrapOneShot": {
     "type": "byte",
@@ -202,7 +237,7 @@
   },
   "TrapType": {
     "type": "byte",
-    "value": 0
+    "value": 7
   },
   "Type": {
     "type": "byte",

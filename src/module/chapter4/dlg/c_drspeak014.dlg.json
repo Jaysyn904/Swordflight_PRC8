@@ -39,11 +39,31 @@
         },
         "Quest": {
           "type": "cexostring",
-          "value": ""
+          "value": "j_derdist"
+        },
+        "QuestEntry": {
+          "type": "dword",
+          "value": 1
         },
         "RepliesList": {
           "type": "list",
-          "value": []
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
         },
         "Script": {
           "type": "resref",
@@ -60,7 +80,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "A quick look reveals nothing of interest beyond this door."
+            "0": "This door can only be opened by a key or other special means."
           }
         }
       }
@@ -68,7 +88,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 10
+    "value": 14
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -76,7 +96,49 @@
   },
   "ReplyList": {
     "type": "list",
-    "value": []
+    "value": [
+      {
+        "__struct_id": 0,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "Leave."
+          }
+        }
+      }
+    ]
   },
   "StartingList": {
     "type": "list",

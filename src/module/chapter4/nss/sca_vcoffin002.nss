@@ -31,9 +31,9 @@ void main()
    else
     GiveXPToCreature(oPC,nXP);
 
-   /*if (sID=="101")
+   if (sID=="101")
     {
      CreateItemOnObject("xerxtoken001",oPC);
-    }*/
+    }
   }
 }

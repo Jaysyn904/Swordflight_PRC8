@@ -63,7 +63,7 @@
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
-                "value": "scc_zarchk002"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -310,7 +310,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_open006"
+          "value": "sca_open001"
         },
         "Sound": {
           "type": "resref",
@@ -356,7 +356,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_zarchk002"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -436,7 +436,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_zarchk002"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -466,7 +466,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_rwrdonce001"
+          "value": "sca_rwrdonce002"
         },
         "Sound": {
           "type": "resref",
@@ -512,7 +512,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_zarchk002"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -596,7 +596,7 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_zarchk002"
+                "value": ""
               },
               "Index": {
                 "type": "dword",
@@ -650,12 +650,57 @@
             "0": "You have determined that the field could be brought down by striking it with a spell dealing electrical damage."
           }
         }
+      },
+      {
+        "__struct_id": 8,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": []
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "You should have Zarala with you when interacting with this object."
+          }
+        }
       }
     ]
   },
   "NumWords": {
     "type": "dword",
-    "value": 325
+    "value": 336
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -1202,6 +1247,17 @@
         "__struct_id": 0,
         "Active": {
           "type": "resref",
+          "value": "scc_zarchk001"
+        },
+        "Index": {
+          "type": "dword",
+          "value": 8
+        }
+      },
+      {
+        "__struct_id": 1,
+        "Active": {
+          "type": "resref",
           "value": "scc_count002"
         },
         "Index": {
@@ -1210,7 +1266,7 @@
         }
       },
       {
-        "__struct_id": 1,
+        "__struct_id": 2,
         "Active": {
           "type": "resref",
           "value": "scc_count001"
@@ -1221,7 +1277,7 @@
         }
       },
       {
-        "__struct_id": 2,
+        "__struct_id": 3,
         "Active": {
           "type": "resref",
           "value": ""

@@ -1,84 +1,47 @@
+//Applies Random EnhancementS to Weapon & possibility of some randomized loot
 const int EVENT_USER_DEFINED_PRESPAWN = 1510;
 const int EVENT_USER_DEFINED_POSTSPAWN = 1511;
 
 void main()
 {
  int nUser=GetUserDefinedEventNumber();
- object oWeapon;
- int nRndA=Random(3)+1;
- int nRndB=Random(5)+1;
- int nRndC=Random(10)+1;
- int nRndD=Random(23)+1;
+ object oWeapon=GetItemInSlot(INVENTORY_SLOT_RIGHTHAND);
  int nLevel=GetHitDice(OBJECT_SELF);
- int nMod=((nLevel/10)+d3());
+ effect eUvis=ExtraordinaryEffect(EffectUltravision());
+ string sID=GetTag(OBJECT_SELF);
+ int nRndA=Random(4)+1;
+ int nRndB=Random(5)+1;
+ int nRndC=Random(23)+1;
+ int nRndD=Random(7)+1;
  object oPouch;
+ string sArea=GetTag(GetArea(OBJECT_SELF));
 
- if (nUser == EVENT_USER_DEFINED_POSTSPAWN)
+ if (nLevel > 20)
+  nRndA=nRndA+d2();
+
+ if (GetStringLeft(sID,4)=="drow" || GetStringLeft(sID,6)=="drider")
   {
-   switch(nRndA)
+    ApplyEffectToObject(DURATION_TYPE_PERMANENT,eUvis,OBJECT_SELF);
+  }
+
+ AddItemProperty(DURATION_TYPE_PERMANENT,ItemPropertyEnhancementBonus(nRndA),oWeapon);
+ AddItemProperty(DURATION_TYPE_PERMANENT,ItemPropertyACBonus(nRndB),oWeapon);
+ AddItemProperty(DURATION_TYPE_PERMANENT,ItemPropertyBonusSavingThrowVsX(IP_CONST_SAVEVS_UNIVERSAL,d3()),oWeapon);
+
+ /*
+ int nCount=GetLocalInt(GetModule(),"UMAP");
+ int nRndE=Random(11)+1+nCount;
+
+ if (nRndE < 8 && nCount < 5 && sArea != "ar_rndcave004")
     {
-     case 1:
-     oWeapon=CreateItemOnObject("nw_wswrp001",OBJECT_SELF); //Rapier
-     ActionEquipItem(oWeapon,INVENTORY_SLOT_RIGHTHAND);
-     SetDroppableFlag(oWeapon,FALSE);
-     break;
-
-     case 2:
-     oWeapon=CreateItemOnObject("nw_wblhw001",OBJECT_SELF); //Warhammer
-     ActionEquipItem(oWeapon,INVENTORY_SLOT_RIGHTHAND);
-     SetDroppableFlag(oWeapon,FALSE);
-     break;
-
-     case 3:
-     oWeapon=CreateItemOnObject("nw_waxbt001",OBJECT_SELF); //Battleaxe
-     ActionEquipItem(oWeapon,INVENTORY_SLOT_RIGHTHAND);
-     SetDroppableFlag(oWeapon,FALSE);
-     break;
-    }
-
-   AddItemProperty(DURATION_TYPE_PERMANENT,ItemPropertyEnhancementBonus(nMod),oWeapon);
-
-   switch (nRndB)
-    {
-     case 1:
-     AddItemProperty(DURATION_TYPE_PERMANENT,ItemPropertyDamageBonus(IP_CONST_DAMAGETYPE_ACID,IP_CONST_DAMAGEBONUS_1d6),oWeapon);
-     break;
-
-     case 2:
-     AddItemProperty(DURATION_TYPE_PERMANENT,ItemPropertyDamageBonus(IP_CONST_DAMAGETYPE_COLD,IP_CONST_DAMAGEBONUS_1d6),oWeapon);
-     break;
-
-     case 3:
-     AddItemProperty(DURATION_TYPE_PERMANENT,ItemPropertyDamageBonus(IP_CONST_DAMAGETYPE_FIRE,IP_CONST_DAMAGEBONUS_1d6),oWeapon);
-     break;
-
-     case 4:
-     AddItemProperty(DURATION_TYPE_PERMANENT,ItemPropertyDamageBonus(IP_CONST_DAMAGETYPE_ELECTRICAL,IP_CONST_DAMAGEBONUS_1d6),oWeapon);
-     break;
-
-     case 5:
-     AddItemProperty(DURATION_TYPE_PERMANENT,ItemPropertyDamageBonus(IP_CONST_DAMAGETYPE_SONIC,IP_CONST_DAMAGEBONUS_1d6),oWeapon);
-     break;
-    }
-
-   /*if (nRndC < 4)
-    {
-     SetLocalString(OBJECT_SELF,"X2_SPECIAL_COMBAT_AI_SCRIPT","sai_knockdown001");
-    }
-
-   else if (nRndC < 7)
-    {
-     SetLocalString(OBJECT_SELF,"X2_SPECIAL_COMBAT_AI_SCRIPT","sai_disarm001");
-    }
-
-   else
-    {
-     CreateItemOnObject("tboldaxe004",OBJECT_SELF,50); //Thunderbolt Axe +4
+     object oMap=CreateItemOnObject("umap002");
+     SetDroppableFlag(oMap,TRUE);
+     SetLocalInt(GetModule(),"UMAP",nCount+1);
     }*/
 
-  if (nRndC > 7)
-   {
-    switch (nRndD)
+ if (nRndD > 2)
+  {
+   switch (nRndC)
     {
      case 1:
      oPouch=CreateItemOnObject("goldpouch001");
@@ -96,12 +59,12 @@ void main()
      break;
 
      case 4:
-     oPouch=CreateItemOnObject("nw_it_medkit001");
+     oPouch=CreateItemOnObject("nw_it_medkit001"); //Healer's Kit +1
      SetDroppableFlag(oPouch,TRUE);
      break;
 
      case 5:
-     oPouch=CreateItemOnObject("nw_it_medkit002");
+     oPouch=CreateItemOnObject("nw_it_medkit002"); //Healer's Kit +3
      SetDroppableFlag(oPouch,TRUE);
      break;
 
@@ -212,6 +175,5 @@ void main()
      SetDroppableFlag(oPouch,TRUE);
      break;
     }
-   }
   }
 }

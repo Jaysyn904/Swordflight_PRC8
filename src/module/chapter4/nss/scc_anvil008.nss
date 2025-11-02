@@ -28,14 +28,14 @@ int StartingConditional()
  itemproperty itMight=ItemPropertyMaxRangeStrengthMod(2);
  int nProp=IPGetItemHasProperty(oItem,itMight,DURATION_TYPE_PERMANENT);*/
  int nMight=ReturnMightyBonus(oItem);
- //int nGold=GetGold(oPC);
+ int nGold=GetGold(oPC);
  int nUpgrade=GetLocalInt(OBJECT_SELF,"UPGRADE");
 
- if (nUpgrade > 6)
+ if (nUpgrade > 10)
   return FALSE;
 
- //if (nGold < 1250)
- //return FALSE;
+ if (nGold < 1250)
+  return FALSE;
 
  if (nMight < 7)
   return TRUE;

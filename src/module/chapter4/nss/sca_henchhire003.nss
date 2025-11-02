@@ -8,12 +8,10 @@ void main()
  object oPC=GetPCSpeaker();
  string sTag=GetTag(OBJECT_SELF);
  object oMod=GetModule();
- int nAlign=GetGoodEvilValue(oPC);
- object oTrig=GetNearestObjectByTag("tg_krzbspeak001");
 
- SetLocalString(oTrig,"MYSPEAKER","X");
  SetPlotFlag(oSelf,FALSE);
  SetImmortal(oSelf,FALSE);
+
  HireHench(oPC);
- SetLocalInt(oSelf,"PCTALK",1);
+ SetLocalInt(GetModule(),"SCHNELLAHIRE",TRUE);
 }

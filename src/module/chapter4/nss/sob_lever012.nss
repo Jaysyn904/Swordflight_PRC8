@@ -1,42 +1,66 @@
 void main()
 {
- object oPC=GetLastUsedBy();
- object oPlace=GetObjectByTag("wp_orcus002");
- location lPort=GetLocation(oPlace);
- object oPort=GetObjectByTag("pl_portal010");
- int nPort=GetLocalInt(OBJECT_SELF,"PORTAL");
- int nCount=GetLocalInt(OBJECT_SELF,"REWARDDONE");
+ object oSelf=OBJECT_SELF;
+ object oArea=GetArea(OBJECT_SELF);
+ location lSelf=GetLocation(OBJECT_SELF);
+ int nRedA=GetLocalInt(oArea,"RED");
+ int nYellowA=GetLocalInt(oArea,"YELLOW");
+ int nBlueA=GetLocalInt(oArea,"BLUE");
+ int nRedB=GetLocalInt(oSelf,"RED");
+ int nYellowB=GetLocalInt(oSelf,"YELLOW");
+ int nBlueB=GetLocalInt(oSelf,"BLUE");
+ int nDone=GetLocalInt(oSelf,"ONCEDONE");
 
- if (nPort==FALSE)
+ ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
+
+ if (nRedB==TRUE)
   {
-   ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
-   CreateObject(OBJECT_TYPE_PLACEABLE,"pl_portal010",lPort,TRUE);
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
-   SetLocalInt(OBJECT_SELF,"PORTAL",TRUE);
-   SpeakString("Operating the lever causes a portal to open nearby.");
-   SetLocalInt(OBJECT_SELF,"ONCEDONE2",FALSE);
+   DestroyObject(GetNearestObjectByTag("redshaft001"));
+   CreateObject(OBJECT_TYPE_PLACEABLE,"solyellow001",lSelf);
+   SetLocalInt(oSelf,"YELLOW",TRUE);
+   SetLocalInt(oSelf,"RED",FALSE);
+   SetLocalInt(oArea,"RED",nRedA-1);
+   SetLocalInt(oArea,"YELLOW",nYellowA+1);
+   SpeakString("The light surrounding this lever turns yellow.");
+  }
 
-   if (nCount < 1)
-    {
-     GiveXPToCreature(oPC,50);
-     SetLocalInt(OBJECT_SELF,"REWARDDONE",nCount+1);
-     SetMapPinEnabled(oPlace,1);
-     AddJournalQuestEntry("j_abyssE",1,oPC);
-    }
+ else if (nYellowB==TRUE)
+  {
+   DestroyObject(GetNearestObjectByTag("yellowshaft001"));
+   CreateObject(OBJECT_TYPE_PLACEABLE,"solblue001",lSelf);
+   SetLocalInt(oSelf,"BLUE",TRUE);
+   SetLocalInt(oSelf,"YELLOW",FALSE);
+   SetLocalInt(oArea,"YELLOW",nYellowA-1);
+   SetLocalInt(oArea,"BLUE",nBlueA+1);
+   SpeakString("The light surrounding this lever turns blue.");
+  }
+
+ else if (nBlueB==TRUE)
+  {
+   DestroyObject(GetNearestObjectByTag("blueshaft001"));
+   SetLocalInt(oSelf,"BLUE",FALSE);
+   SetLocalInt(oArea,"BLUE",nBlueA-1);
+   SpeakString("The light surrounding this lever disappears.");
   }
 
  else
   {
-   ActionPlayAnimation(ANIMATION_PLACEABLE_ACTIVATE);
-   DestroyObject(oPort);
-   ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
-   SetLocalInt(OBJECT_SELF,"PORTAL",FALSE);
-   SpeakString("The portal closes.");
+   CreateObject(OBJECT_TYPE_PLACEABLE,"solred001",lSelf);
+   SetLocalInt(oSelf,"RED",TRUE);
+   SetLocalInt(oArea,"RED",nRedA+1);
 
-   if (nCount < 2)
+   if (nDone==FALSE)
     {
-     GiveXPToCreature(oPC,25);
-     SetLocalInt(OBJECT_SELF,"REWARDDONE",nCount+1);
+     SpeakString("A red light appears around this lever.");
+     SetLocalInt(oSelf,"ONCEDONE",TRUE);
+    }
+
+   else
+    {
+     SpeakString("The light surrounding this lever turns red.");
     }
   }
+
+  ActionPlayAnimation(ANIMATION_PLACEABLE_DEACTIVATE);
 }
+

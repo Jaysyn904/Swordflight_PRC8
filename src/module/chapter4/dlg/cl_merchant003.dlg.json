@@ -48,7 +48,22 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": "scc_oncedone001"
+                "value": "scc_chkwis002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 5
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": "scc_chkapp002"
               },
               "Index": {
                 "type": "dword",
@@ -60,7 +75,26 @@
               }
             },
             {
-              "__struct_id": 1,
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
+                "value": "scc_oncedone001"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 7
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 3,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -75,7 +109,7 @@
               }
             },
             {
-              "__struct_id": 2,
+              "__struct_id": 4,
               "Active": {
                 "type": "resref",
                 "value": ""
@@ -106,7 +140,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I have a wide variety of arcane items for sale here, if that is of interest to you: potions, scrolls, wands, and other such things. I even have scrolls for exceptionally powerful spells like Cloudkill!\""
+            "0": "\"Surfacers? A strange sight down here, but I am always happy to make new customers. Welcome! If you travel much in the Underdark, you will surely need weaponry, and I sell weapons of the highest quality. Better than you will find anywhere else hereabouts, and much cheaper too! Armor, as well, that is also highly enhanced and cheap for its capabilities.\""
           }
         }
       },
@@ -139,15 +173,19 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_oncedone001"
               },
               "Index": {
                 "type": "dword",
-                "value": 5
+                "value": 7
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
@@ -197,7 +235,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"You do realize that most commonly accepted classification systems list Cloudkill as a fifth tier spell? I don't know where you're from, but there are plenty of places that aren't backwaters where fifth tier spells are considered quite powerful. Whole bands of dangerous creatures like goblins and kobolds and even ogres have been utterly decimated by a single casting of such spells.\""
+            "0": "\"Well, there is one possible downside, not one most of my customers would need to worry about, but as you are from the surface, I suppose you should be warned: most of the items I sell employ magic specific to the Underdark. If taken out to the surface and exposed to the light of the sun they will eventually cease to function and fall apart. But if you are going to be spending a signifcant amount of time down here, you could still find them to be quite useful. In the Underdark, or perhaps on the occasional planar excursion, they will serve you perfectly well.\""
           }
         }
       },
@@ -230,26 +268,68 @@
               "__struct_id": 0,
               "Active": {
                 "type": "resref",
-                "value": ""
+                "value": "scc_chkwis002"
               },
               "Index": {
                 "type": "dword",
-                "value": 6
+                "value": 5
               },
               "IsChild": {
                 "type": "byte",
-                "value": 0
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
               }
             },
             {
               "__struct_id": 1,
               "Active": {
                 "type": "resref",
+                "value": "scc_chkapp002"
+              },
+              "Index": {
+                "type": "dword",
+                "value": 2
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 2,
+              "Active": {
+                "type": "resref",
                 "value": ""
               },
               "Index": {
                 "type": "dword",
-                "value": 3
+                "value": 1
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 1
+              },
+              "LinkComment": {
+                "type": "cexostring",
+                "value": ""
+              }
+            },
+            {
+              "__struct_id": 3,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 0
               },
               "IsChild": {
                 "type": "byte",
@@ -264,7 +344,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": ""
+          "value": "sca_count001"
         },
         "Sound": {
           "type": "resref",
@@ -277,7 +357,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"You certainly seem to consider yourself quite powerful. I don't know whether that confidence is justified, but if it is I suppose it is possible I will not have anything of interest to you. But you won't know unless you look, will you?\""
+            "0": "\"One of our cousins from the surface? Few of my race would be pleased to find you here, but I am always happy to make new customers. Welcome! If you travel much in the Underdark, you will surely need weaponry, and I sell weapons of the highest quality. Better than you will find anywhere else hereabouts, and much cheaper too! Armor, as well, that is also highly enhanced and cheap for its capabilities.\""
           }
         }
       },
@@ -329,15 +409,11 @@
               },
               "Index": {
                 "type": "dword",
-                "value": 1
+                "value": 6
               },
               "IsChild": {
                 "type": "byte",
-                "value": 1
-              },
-              "LinkComment": {
-                "type": "cexostring",
-                "value": ""
+                "value": 0
               }
             },
             {
@@ -376,7 +452,83 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Back again, I see. Care to purchase some arcane items from the wide variety I have available?\""
+            "0": "\"Greetings, again. Are you interested in any of my weapons or armor? You won't find better.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 4,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "RepliesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 9
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 1,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 8
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Speaker": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Unfortunately, I cannot. Sadly, most on the surface are very prejudiced against my race, and our trade is not welcomed, so I have never had reason to travel there.\""
           }
         }
       }
@@ -384,7 +536,7 @@
   },
   "NumWords": {
     "type": "dword",
-    "value": 268
+    "value": 376
   },
   "PreventZoomIn": {
     "type": "byte",
@@ -430,7 +582,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Not interested right now, perhaps later.\""
+            "0": "\"Maybe some other time.\""
           }
         }
       },
@@ -471,7 +623,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Let's see what you have.\""
+            "0": "\"Let's take a look at what you have.\""
           }
         }
       },
@@ -519,7 +671,7 @@
         },
         "Script": {
           "type": "resref",
-          "value": "sca_oncedone001"
+          "value": "sca_rwrd002"
         },
         "Sound": {
           "type": "resref",
@@ -528,7 +680,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Cloudkill is considered a powerful spell around here? Just how much of a backwater is this?\""
+            "0": "<StartAction>[Appraise]</Start> \"Better and cheaper? Really? What's the catch?\""
           }
         }
       },
@@ -569,7 +721,7 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"I think I'll look around for some higher quality stuff first. I suppose I might return if I can't find any.\""
+            "0": "\"I couldn't employ them long term then. Think I'll pass.\""
           }
         }
       },
@@ -610,110 +762,12 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Well, no point in arguing about it. Let's just see what you have.\""
+            "0": "\"I couldn't employ them long term then. Well, I'll take a look anyway.\""
           }
         }
       },
       {
         "__struct_id": 5,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": [
-            {
-              "__struct_id": 0,
-              "Active": {
-                "type": "resref",
-                "value": ""
-              },
-              "Index": {
-                "type": "dword",
-                "value": 2
-              },
-              "IsChild": {
-                "type": "byte",
-                "value": 0
-              }
-            }
-          ]
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": ""
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"Fifth tier spells are powerful? Ogres are the biggest danger you can think of? Ha ha ha!\""
-          }
-        }
-      },
-      {
-        "__struct_id": 6,
-        "Animation": {
-          "type": "dword",
-          "value": 0
-        },
-        "AnimLoop": {
-          "type": "byte",
-          "value": 1
-        },
-        "Comment": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Delay": {
-          "type": "dword",
-          "value": 4294967295
-        },
-        "EntriesList": {
-          "type": "list",
-          "value": []
-        },
-        "Quest": {
-          "type": "cexostring",
-          "value": ""
-        },
-        "Script": {
-          "type": "resref",
-          "value": "sca_store001"
-        },
-        "Sound": {
-          "type": "resref",
-          "value": ""
-        },
-        "Text": {
-          "type": "cexolocstring",
-          "value": {
-            "0": "\"True enough. Let's see what you have.\""
-          }
-        }
-      },
-      {
-        "__struct_id": 7,
         "Animation": {
           "type": "dword",
           "value": 0
@@ -760,6 +814,104 @@
         },
         "Script": {
           "type": "resref",
+          "value": "sca_rwrd002"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "<StartAction>[Wisdom]</Start> \"Better and cheaper? Really? What's the catch?\""
+          }
+        }
+      },
+      {
+        "__struct_id": 6,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_store001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Let's take a look at what you have.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 7,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": [
+            {
+              "__struct_id": 0,
+              "Active": {
+                "type": "resref",
+                "value": ""
+              },
+              "Index": {
+                "type": "dword",
+                "value": 4
+              },
+              "IsChild": {
+                "type": "byte",
+                "value": 0
+              }
+            }
+          ]
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
           "value": "sca_oncedone001"
         },
         "Sound": {
@@ -769,7 +921,89 @@
         "Text": {
           "type": "cexolocstring",
           "value": {
-            "0": "\"Earlier you were talking as if Cloudkill of all things is considered a powerful spell around here? Just how much of a backwater is this village?\""
+            "0": "\"Actually, I'm trying to find a way back to the surface. Could you help me with that?\""
+          }
+        }
+      },
+      {
+        "__struct_id": 8,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": ""
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"I see. I'll be on my way then.\""
+          }
+        }
+      },
+      {
+        "__struct_id": 9,
+        "Animation": {
+          "type": "dword",
+          "value": 0
+        },
+        "AnimLoop": {
+          "type": "byte",
+          "value": 1
+        },
+        "Comment": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Delay": {
+          "type": "dword",
+          "value": 4294967295
+        },
+        "EntriesList": {
+          "type": "list",
+          "value": []
+        },
+        "Quest": {
+          "type": "cexostring",
+          "value": ""
+        },
+        "Script": {
+          "type": "resref",
+          "value": "sca_store001"
+        },
+        "Sound": {
+          "type": "resref",
+          "value": ""
+        },
+        "Text": {
+          "type": "cexolocstring",
+          "value": {
+            "0": "\"Very well, let's look at your goods then.\""
           }
         }
       }
@@ -791,6 +1025,17 @@
       },
       {
         "__struct_id": 1,
+        "Active": {
+          "type": "resref",
+          "value": "scc_elfblood001"
+        },
+        "Index": {
+          "type": "dword",
+          "value": 2
+        }
+      },
+      {
+        "__struct_id": 2,
         "Active": {
           "type": "resref",
           "value": ""
