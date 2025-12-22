@@ -15,7 +15,7 @@
 //:://////////////////////////////////////////////
 
 #include "NW_O2_CONINCLUDE"
-
+#include "prc_class_const"
 
 
 void CreateBastardSword(object oTarget, object oAdventurer)

@@ -27,7 +27,7 @@
   "DescIdentified": {
     "type": "cexolocstring",
     "value": {
-      "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
+      "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\n",
       "10": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
       "2": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
       "256": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
@@ -119,6 +119,99 @@
           "type": "word",
           "value": 63
         }
+      },
+      {
+        "__struct_id": 0,
+        "ChanceAppear": {
+          "type": "byte",
+          "value": 100
+        },
+        "CostTable": {
+          "type": "byte",
+          "value": 31
+        },
+        "CostValue": {
+          "type": "word",
+          "value": 20
+        },
+        "Param1": {
+          "type": "byte",
+          "value": 255
+        },
+        "Param1Value": {
+          "type": "byte",
+          "value": 0
+        },
+        "PropertyName": {
+          "type": "word",
+          "value": 94
+        },
+        "Subtype": {
+          "type": "word",
+          "value": 63
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ChanceAppear": {
+          "type": "byte",
+          "value": 100
+        },
+        "CostTable": {
+          "type": "byte",
+          "value": 32
+        },
+        "CostValue": {
+          "type": "word",
+          "value": 2
+        },
+        "Param1": {
+          "type": "byte",
+          "value": 255
+        },
+        "Param1Value": {
+          "type": "byte",
+          "value": 0
+        },
+        "PropertyName": {
+          "type": "word",
+          "value": 92
+        },
+        "Subtype": {
+          "type": "word",
+          "value": 63
+        }
+      },
+      {
+        "__struct_id": 0,
+        "ChanceAppear": {
+          "type": "byte",
+          "value": 100
+        },
+        "CostTable": {
+          "type": "byte",
+          "value": 32
+        },
+        "CostValue": {
+          "type": "word",
+          "value": 4
+        },
+        "Param1": {
+          "type": "byte",
+          "value": 255
+        },
+        "Param1Value": {
+          "type": "byte",
+          "value": 0
+        },
+        "PropertyName": {
+          "type": "word",
+          "value": 92
+        },
+        "Subtype": {
+          "type": "word",
+          "value": 63
+        }
       }
     ]
   },
@@ -137,5 +230,17 @@
   "TemplateResRef": {
     "type": "resref",
     "value": "curesevpot001"
+  },
+  "xModelPart1": {
+    "type": "word",
+    "value": 51
+  },
+  "xModelPart2": {
+    "type": "word",
+    "value": 22
+  },
+  "xModelPart3": {
+    "type": "word",
+    "value": 22
   }
 }

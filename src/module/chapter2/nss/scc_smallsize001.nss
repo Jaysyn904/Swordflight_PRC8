@@ -1,8 +1,10 @@
 //Check if PC is small or tiny creature
+#include "prc_inc_spells"
+
 int StartingConditional()
 {
  object oPC=GetPCSpeaker();
- int nSize=GetCreatureSize(oPC);
+ int nSize=PRCGetCreatureSize(oPC);
 
  if (nSize==CREATURE_SIZE_SMALL)
   return TRUE;

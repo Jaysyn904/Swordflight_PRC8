@@ -13,6 +13,9 @@ const int SPELL_BLACKLIGHT                  = 2091;
 const int SPELL_BARD_SONG 					= 411;
 const int SPELL_BARD_CURSE_SONG 			= 644;
 
+//:: Monk
+const int SPELL_MONK_ABUNDANT_STEP			= 17986;
+
 //:: Epic Level Handbook
 const int SPELL_EPIC_SWARM_OF_ARROWS		= 17996;
 
@@ -1410,6 +1413,10 @@ const int SPELL_PLANT_CONTROL						= 17992;
 const int SPELL_FOT_LEONALS_ROAR					= 17993;
 const int SPELL_FOT_LIONS_SWIFTNESS					= 17994;
 const int SPELL_FAVORED_OF_THE_COMPANIONS 			= 17995;
+
+//:: Magic Item Compendium
+const int SPELL_AROMA_OF_CURDLED_DEATH				= 17987;
+const int SPELL_ELIXIR_OF_THE_BEETLE				= 17987;
 
 //x
 const int SPELL_TENSERS_FLOATING_DISK               = 3849;

@@ -83,7 +83,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 19.0
+                "value": 20.0
               },
               "ResRef": {
                 "type": "resref",
@@ -510,7 +510,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 19.0
+                "value": 20.0
               },
               "ResRef": {
                 "type": "resref",
@@ -952,7 +952,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 19.0
+                "value": 20.0
               },
               "ResRef": {
                 "type": "resref",
@@ -1233,6 +1233,10 @@
           "type": "resref",
           "value": "brokenweapon001"
         },
+        "xModelPart1": {
+          "type": "word",
+          "value": 13
+        },
         "XOrientation": {
           "type": "float",
           "value": 1.0
@@ -1410,6 +1414,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "potionpack"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 3
               },
               "XOrientation": {
                 "type": "float",
@@ -1728,6 +1736,10 @@
                 "type": "resref",
                 "value": "nw_it_sparscr201"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -1983,6 +1995,10 @@
                 "type": "resref",
                 "value": "x2_it_sparscr503"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -2112,6 +2128,10 @@
                 "type": "resref",
                 "value": "nw_it_trap024"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 3
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -2240,6 +2260,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_medkit003"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -2372,6 +2396,10 @@
                 "type": "resref",
                 "value": "x1_wmgrenade002"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -2409,7 +2437,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 11783
+                "value": 15642
               },
               "Cursed": {
                 "type": "byte",
@@ -2723,6 +2751,10 @@
                 "type": "resref",
                 "value": "ojydostar003"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 41
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -2856,6 +2888,10 @@
                 "type": "resref",
                 "value": "regenpot001"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 37
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -2893,7 +2929,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 2181
+                "value": 500
               },
               "Cursed": {
                 "type": "byte",
@@ -2902,7 +2938,7 @@
               "DescIdentified": {
                 "type": "cexolocstring",
                 "value": {
-                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
+                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.",
                   "10": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "2": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "256": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
@@ -2971,11 +3007,104 @@
                     },
                     "Param1Value": {
                       "type": "byte",
-                      "value": 255
+                      "value": 0
                     },
                     "PropertyName": {
                       "type": "word",
                       "value": 15
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 31
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 20
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 94
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 4
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 2
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
                     },
                     "Subtype": {
                       "type": "word",
@@ -2994,7 +3123,7 @@
               },
               "StackSize": {
                 "type": "word",
-                "value": 7
+                "value": 1
               },
               "Stolen": {
                 "type": "byte",
@@ -3007,6 +3136,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "curesevpot001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 51
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 22
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 22
               },
               "XOrientation": {
                 "type": "float",

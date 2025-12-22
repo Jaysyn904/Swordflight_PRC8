@@ -921,21 +921,6 @@
                       "type": "byte",
                       "value": 0
                     }
-                  },
-                  {
-                    "__struct_id": 3,
-                    "Spell": {
-                      "type": "word",
-                      "value": 194
-                    },
-                    "SpellFlags": {
-                      "type": "byte",
-                      "value": 1
-                    },
-                    "SpellMetaMagic": {
-                      "type": "byte",
-                      "value": 0
-                    }
                   }
                 ]
               },
@@ -1293,6 +1278,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "darknpchelm001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 2
               },
               "XOrientation": {
                 "type": "float",
@@ -1759,6 +1748,82 @@
                 "type": "resref",
                 "value": "darknpcarmr001"
               },
+              "xArmorPart_Belt": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_LBice": {
+                "type": "word",
+                "value": 6
+              },
+              "xArmorPart_LFArm": {
+                "type": "word",
+                "value": 16
+              },
+              "xArmorPart_LFoot": {
+                "type": "word",
+                "value": 5
+              },
+              "xArmorPart_LHand": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_LShin": {
+                "type": "word",
+                "value": 14
+              },
+              "xArmorPart_LShou": {
+                "type": "word",
+                "value": 14
+              },
+              "xArmorPart_LThig": {
+                "type": "word",
+                "value": 12
+              },
+              "xArmorPart_Neck": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_Pelvi": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_RBice": {
+                "type": "word",
+                "value": 6
+              },
+              "xArmorPart_RFArm": {
+                "type": "word",
+                "value": 16
+              },
+              "xArmorPart_RFoot": {
+                "type": "word",
+                "value": 5
+              },
+              "xArmorPart_RHand": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_Robe": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_RShin": {
+                "type": "word",
+                "value": 14
+              },
+              "xArmorPart_RShou": {
+                "type": "word",
+                "value": 14
+              },
+              "xArmorPart_RThig": {
+                "type": "word",
+                "value": 12
+              },
+              "xArmorPart_Torso": {
+                "type": "word",
+                "value": 28
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -1796,7 +1861,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 59142
+                "value": 59006
               },
               "Cursed": {
                 "type": "byte",
@@ -1984,6 +2049,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "duermace004"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 22
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 24
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 14
               },
               "XOrientation": {
                 "type": "float",
@@ -2265,6 +2342,10 @@
                 "type": "resref",
                 "value": "duershields004"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 32
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -2506,6 +2587,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "batcloak004"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 3
               },
               "XOrientation": {
                 "type": "float",
@@ -2936,6 +3021,18 @@
                 "type": "resref",
                 "value": "nw_it_mpotion012"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 31
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 22
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 12
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -3069,6 +3166,10 @@
                 "type": "resref",
                 "value": "nw_it_medkit003"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -3115,7 +3216,7 @@
               "DescIdentified": {
                 "type": "cexolocstring",
                 "value": {
-                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
+                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\n",
                   "10": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "2": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "256": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
@@ -3207,6 +3308,99 @@
                       "type": "word",
                       "value": 63
                     }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 31
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 20
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 94
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 2
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 4
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
                   }
                 ]
               },
@@ -3233,6 +3427,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "curesevpot001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 51
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 22
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 22
               },
               "XOrientation": {
                 "type": "float",
@@ -3629,6 +3835,18 @@
                 "type": "resref",
                 "value": "divstrikewand002"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 34
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 24
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 34
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -3984,6 +4202,83 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
             }
           ]
         },
@@ -4038,6 +4333,82 @@
         "Wis": {
           "type": "byte",
           "value": 21
+        },
+        "xAppearance_Head": {
+          "type": "word",
+          "value": 1
+        },
+        "xArmorPart_RFoot": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Belt": {
+          "type": "word",
+          "value": 0
+        },
+        "xBodyPart_LBicep": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LFArm": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LFoot": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LHand": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LShin": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LShoul": {
+          "type": "word",
+          "value": 0
+        },
+        "xBodyPart_LThigh": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Neck": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Pelvis": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RBicep": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RFArm": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RHand": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RShin": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RShoul": {
+          "type": "word",
+          "value": 0
+        },
+        "xBodyPart_RThigh": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Torso": {
+          "type": "word",
+          "value": 1
         },
         "XOrientation": {
           "type": "float",
@@ -5132,6 +5503,10 @@
                 "type": "resref",
                 "value": "darknpchelm001"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 2
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -5783,6 +6158,82 @@
                 "type": "resref",
                 "value": "darknpcarmr002"
               },
+              "xArmorPart_Belt": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_LBice": {
+                "type": "word",
+                "value": 6
+              },
+              "xArmorPart_LFArm": {
+                "type": "word",
+                "value": 16
+              },
+              "xArmorPart_LFoot": {
+                "type": "word",
+                "value": 5
+              },
+              "xArmorPart_LHand": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_LShin": {
+                "type": "word",
+                "value": 14
+              },
+              "xArmorPart_LShou": {
+                "type": "word",
+                "value": 14
+              },
+              "xArmorPart_LThig": {
+                "type": "word",
+                "value": 12
+              },
+              "xArmorPart_Neck": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_Pelvi": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_RBice": {
+                "type": "word",
+                "value": 6
+              },
+              "xArmorPart_RFArm": {
+                "type": "word",
+                "value": 16
+              },
+              "xArmorPart_RFoot": {
+                "type": "word",
+                "value": 5
+              },
+              "xArmorPart_RHand": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_Robe": {
+                "type": "word",
+                "value": 5
+              },
+              "xArmorPart_RShin": {
+                "type": "word",
+                "value": 14
+              },
+              "xArmorPart_RShou": {
+                "type": "word",
+                "value": 14
+              },
+              "xArmorPart_RThig": {
+                "type": "word",
+                "value": 12
+              },
+              "xArmorPart_Torso": {
+                "type": "word",
+                "value": 39
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -5943,6 +6394,10 @@
                 "type": "resref",
                 "value": "brainbracers002"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 6
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -5980,7 +6435,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 124054
+                "value": 133021
               },
               "Cursed": {
                 "type": "byte",
@@ -6324,6 +6779,18 @@
                 "type": "resref",
                 "value": "necstaff002"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 34
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 51
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 14
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -6604,7 +7071,7 @@
               "DescIdentified": {
                 "type": "cexolocstring",
                 "value": {
-                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
+                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\n",
                   "10": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "2": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "256": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
@@ -6696,6 +7163,99 @@
                       "type": "word",
                       "value": 63
                     }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 31
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 20
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 94
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 2
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 4
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
                   }
                 ]
               },
@@ -6722,6 +7282,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "curesevpot001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 51
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 22
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 22
               },
               "XOrientation": {
                 "type": "float",
@@ -6951,6 +7523,10 @@
                 "type": "resref",
                 "value": "nw_it_sparscr809"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -7178,6 +7754,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_sparscr708"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -7502,6 +8082,83 @@
                 "type": "byte",
                 "value": 0
               }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
+            },
+            {
+              "__struct_id": 0,
+              "Rank": {
+                "type": "byte",
+                "value": 0
+              }
             }
           ]
         },
@@ -7556,6 +8213,82 @@
         "Wis": {
           "type": "byte",
           "value": 10
+        },
+        "xAppearance_Head": {
+          "type": "word",
+          "value": 1
+        },
+        "xArmorPart_RFoot": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Belt": {
+          "type": "word",
+          "value": 0
+        },
+        "xBodyPart_LBicep": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LFArm": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LFoot": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LHand": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LShin": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_LShoul": {
+          "type": "word",
+          "value": 0
+        },
+        "xBodyPart_LThigh": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Neck": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Pelvis": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RBicep": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RFArm": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RHand": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RShin": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_RShoul": {
+          "type": "word",
+          "value": 0
+        },
+        "xBodyPart_RThigh": {
+          "type": "word",
+          "value": 1
+        },
+        "xBodyPart_Torso": {
+          "type": "word",
+          "value": 1
         },
         "XOrientation": {
           "type": "float",
@@ -10402,7 +11135,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -10421,7 +11154,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -10440,7 +11173,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 27.0
               },
               "ResRef": {
                 "type": "resref",
@@ -10459,7 +11192,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 28.0
               },
               "ResRef": {
                 "type": "resref",
@@ -10680,7 +11413,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -10699,7 +11432,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -10718,7 +11451,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 27.0
               },
               "ResRef": {
                 "type": "resref",
@@ -10737,7 +11470,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 28.0
               },
               "ResRef": {
                 "type": "resref",
@@ -10756,7 +11489,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 30.0
+                "value": 33.0
               },
               "ResRef": {
                 "type": "resref",
@@ -10775,7 +11508,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 30.0
+                "value": 33.0
               },
               "ResRef": {
                 "type": "resref",
@@ -10996,7 +11729,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11015,7 +11748,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11034,7 +11767,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 27.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11053,7 +11786,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 28.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11274,7 +12007,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11293,7 +12026,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11312,7 +12045,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 27.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11331,7 +12064,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 28.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11350,7 +12083,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 30.0
+                "value": 33.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11369,7 +12102,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 30.0
+                "value": 33.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11590,7 +12323,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11609,7 +12342,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11628,7 +12361,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 27.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11647,7 +12380,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 28.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11666,7 +12399,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 30.0
+                "value": 33.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11685,7 +12418,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 30.0
+                "value": 33.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11921,7 +12654,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11940,7 +12673,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11959,7 +12692,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 27.0
               },
               "ResRef": {
                 "type": "resref",
@@ -11978,7 +12711,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 28.0
               },
               "ResRef": {
                 "type": "resref",
@@ -12259,7 +12992,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -12278,7 +13011,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -12297,7 +13030,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 27.0
               },
               "ResRef": {
                 "type": "resref",
@@ -12316,7 +13049,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 28.0
               },
               "ResRef": {
                 "type": "resref",
@@ -12537,7 +13270,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -12556,7 +13289,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 22.0
+                "value": 23.0
               },
               "ResRef": {
                 "type": "resref",
@@ -12575,7 +13308,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 27.0
               },
               "ResRef": {
                 "type": "resref",
@@ -12594,7 +13327,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 26.0
+                "value": 28.0
               },
               "ResRef": {
                 "type": "resref",
@@ -12613,7 +13346,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 30.0
+                "value": 33.0
               },
               "ResRef": {
                 "type": "resref",
@@ -12632,7 +13365,7 @@
               },
               "CR": {
                 "type": "float",
-                "value": 30.0
+                "value": 33.0
               },
               "ResRef": {
                 "type": "resref",
@@ -13766,6 +14499,10 @@
                 "type": "resref",
                 "value": "nw_it_medkit003"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -13803,7 +14540,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 1340
+                "value": 500
               },
               "Cursed": {
                 "type": "byte",
@@ -13812,7 +14549,7 @@
               "DescIdentified": {
                 "type": "cexolocstring",
                 "value": {
-                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
+                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\n",
                   "10": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "2": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "256": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
@@ -13900,6 +14637,99 @@
                       "type": "word",
                       "value": 63
                     }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 31
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 20
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 94
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 2
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 4
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
                   }
                 ]
               },
@@ -13913,7 +14743,7 @@
               },
               "StackSize": {
                 "type": "word",
-                "value": 4
+                "value": 1
               },
               "Stolen": {
                 "type": "byte",
@@ -13926,6 +14756,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "curesevpot001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 51
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 22
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 22
               },
               "XOrientation": {
                 "type": "float",
@@ -14065,6 +14907,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_mpotion011"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 31
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 13
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 33
               },
               "XOrientation": {
                 "type": "float",
@@ -16058,6 +16912,10 @@
                 "type": "resref",
                 "value": "undeadward001"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 70
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -16198,6 +17056,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "lmndblnkpot001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 24
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 21
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 71
               },
               "XOrientation": {
                 "type": "float",
@@ -16340,6 +17210,18 @@
                 "type": "resref",
                 "value": "dthwardpot001"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 26
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 21
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 71
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -16472,6 +17354,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "trueseegem001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 49
               },
               "XOrientation": {
                 "type": "float",
@@ -16836,6 +17722,10 @@
                 "type": "resref",
                 "value": "nw_it_spdvscr501"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -16967,6 +17857,10 @@
                 "type": "resref",
                 "value": "nw_it_spdvscr401"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -17097,6 +17991,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_spdvscr302"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -17321,6 +18219,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "x2_it_spdvscr402"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 0
               },
               "XOrientation": {
                 "type": "float",
@@ -17608,6 +18510,10 @@
                 "type": "resref",
                 "value": "x2_it_spdvscr308"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 0
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -17739,6 +18645,10 @@
                 "type": "resref",
                 "value": "nw_it_spdvscr701"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -17869,6 +18779,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_spdvscr702"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -18266,6 +19180,10 @@
                 "type": "resref",
                 "value": "xpevilbook001"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 9
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -18637,6 +19555,18 @@
                 "type": "resref",
                 "value": "nw_it_mpotion003"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 61
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 22
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 22
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -18776,6 +19706,18 @@
                 "type": "resref",
                 "value": "nw_it_mpotion011"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 31
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 13
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 33
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -18813,7 +19755,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 780
+                "value": 500
               },
               "Cursed": {
                 "type": "byte",
@@ -18822,7 +19764,7 @@
               "DescIdentified": {
                 "type": "cexolocstring",
                 "value": {
-                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
+                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\n",
                   "10": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "2": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "256": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
@@ -18910,6 +19852,99 @@
                       "type": "word",
                       "value": 63
                     }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 31
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 20
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 94
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 2
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 4
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
                   }
                 ]
               },
@@ -18923,7 +19958,7 @@
               },
               "StackSize": {
                 "type": "word",
-                "value": 2
+                "value": 1
               },
               "Stolen": {
                 "type": "byte",
@@ -18936,6 +19971,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "curesevpot001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 51
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 22
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 22
               },
               "XOrientation": {
                 "type": "float",
@@ -19065,6 +20112,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_medkit003"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -19289,6 +20340,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "x2_it_spdvscr402"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 0
               },
               "XOrientation": {
                 "type": "float",
@@ -19575,6 +20630,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "x2_it_spdvscr308"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 0
               },
               "XOrientation": {
                 "type": "float",
@@ -21434,7 +22493,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 780
+                "value": 500
               },
               "Cursed": {
                 "type": "byte",
@@ -21443,7 +22502,7 @@
               "DescIdentified": {
                 "type": "cexolocstring",
                 "value": {
-                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
+                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\n",
                   "10": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "2": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "256": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
@@ -21531,6 +22590,99 @@
                       "type": "word",
                       "value": 63
                     }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 31
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 20
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 94
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 2
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 4
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
                   }
                 ]
               },
@@ -21544,7 +22696,7 @@
               },
               "StackSize": {
                 "type": "word",
-                "value": 2
+                "value": 1
               },
               "Stolen": {
                 "type": "byte",
@@ -21557,6 +22709,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "curesevpot001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 51
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 22
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 22
               },
               "XOrientation": {
                 "type": "float",
@@ -21699,6 +22863,18 @@
                 "type": "resref",
                 "value": "freedompot001"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 23
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 21
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 71
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -21827,6 +23003,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_medkit003"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -21966,6 +23146,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_mpotion011"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 31
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 13
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 33
               },
               "XOrientation": {
                 "type": "float",
@@ -22519,6 +23711,82 @@
                 "type": "resref",
                 "value": "nw_maarcl034"
               },
+              "xArmorPart_Belt": {
+                "type": "word",
+                "value": 13
+              },
+              "xArmorPart_LBice": {
+                "type": "word",
+                "value": 3
+              },
+              "xArmorPart_LFArm": {
+                "type": "word",
+                "value": 3
+              },
+              "xArmorPart_LFoot": {
+                "type": "word",
+                "value": 5
+              },
+              "xArmorPart_LHand": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_LShin": {
+                "type": "word",
+                "value": 7
+              },
+              "xArmorPart_LShou": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_LThig": {
+                "type": "word",
+                "value": 14
+              },
+              "xArmorPart_Neck": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_Pelvi": {
+                "type": "word",
+                "value": 6
+              },
+              "xArmorPart_RBice": {
+                "type": "word",
+                "value": 3
+              },
+              "xArmorPart_RFArm": {
+                "type": "word",
+                "value": 3
+              },
+              "xArmorPart_RFoot": {
+                "type": "word",
+                "value": 5
+              },
+              "xArmorPart_RHand": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_Robe": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_RShin": {
+                "type": "word",
+                "value": 7
+              },
+              "xArmorPart_RShou": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_RThig": {
+                "type": "word",
+                "value": 14
+              },
+              "xArmorPart_Torso": {
+                "type": "word",
+                "value": 22
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -22647,6 +23915,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_trap016"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 2
               },
               "XOrientation": {
                 "type": "float",
@@ -23009,6 +24281,10 @@
                 "type": "resref",
                 "value": "nw_it_picks003"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -23266,6 +24542,82 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_maarcl005"
+              },
+              "xArmorPart_Belt": {
+                "type": "word",
+                "value": 7
+              },
+              "xArmorPart_LBice": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_LFArm": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_LFoot": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_LHand": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_LShin": {
+                "type": "word",
+                "value": 8
+              },
+              "xArmorPart_LShou": {
+                "type": "word",
+                "value": 18
+              },
+              "xArmorPart_LThig": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_Neck": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_Pelvi": {
+                "type": "word",
+                "value": 8
+              },
+              "xArmorPart_RBice": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_RFArm": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_RFoot": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_RHand": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_Robe": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_RShin": {
+                "type": "word",
+                "value": 8
+              },
+              "xArmorPart_RShou": {
+                "type": "word",
+                "value": 18
+              },
+              "xArmorPart_RThig": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_Torso": {
+                "type": "word",
+                "value": 13
               },
               "XOrientation": {
                 "type": "float",
@@ -23914,6 +25266,82 @@
                 "type": "resref",
                 "value": "shadowarmor002"
               },
+              "xArmorPart_Belt": {
+                "type": "word",
+                "value": 9
+              },
+              "xArmorPart_LBice": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_LFArm": {
+                "type": "word",
+                "value": 11
+              },
+              "xArmorPart_LFoot": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_LHand": {
+                "type": "word",
+                "value": 63
+              },
+              "xArmorPart_LShin": {
+                "type": "word",
+                "value": 8
+              },
+              "xArmorPart_LShou": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_LThig": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_Neck": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_Pelvi": {
+                "type": "word",
+                "value": 8
+              },
+              "xArmorPart_RBice": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_RFArm": {
+                "type": "word",
+                "value": 11
+              },
+              "xArmorPart_RFoot": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_RHand": {
+                "type": "word",
+                "value": 63
+              },
+              "xArmorPart_Robe": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_RShin": {
+                "type": "word",
+                "value": 8
+              },
+              "xArmorPart_RShou": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_RThig": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_Torso": {
+                "type": "word",
+                "value": 28
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -24132,6 +25560,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "mindcowl002"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 17
               },
               "XOrientation": {
                 "type": "float",
@@ -24390,6 +25822,10 @@
                 "type": "resref",
                 "value": "stealthshield003"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 12
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -24639,6 +26075,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "batcloak004"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 3
               },
               "XOrientation": {
                 "type": "float",
@@ -25011,6 +26451,18 @@
                 "type": "resref",
                 "value": "nw_it_mpotion012"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 31
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 22
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 12
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -25139,6 +26591,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_medkit004"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -25273,6 +26729,10 @@
                 "type": "resref",
                 "value": "regenpot001"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 37
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -25310,7 +26770,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 780
+                "value": 500
               },
               "Cursed": {
                 "type": "byte",
@@ -25319,7 +26779,7 @@
               "DescIdentified": {
                 "type": "cexolocstring",
                 "value": {
-                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
+                  "0": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\n",
                   "10": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "2": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
                   "256": "This is an alchemically enhanced and more portent version of a Cure Critical Wounds potion.\n\nNOTE: Though it appears to employ the standard Cure Critical Wounds spell (in order to trick henchmen into using it, if desired) use of this potion actually triggers a custom power that heals 60-100 damage (random) plus a small bonus based on the user's constitution (modifier X 2). So, for example, someone with 18 Constitution (modifier of 4) would get a bonus of 8 (a negative Constitution modifier imposes a slight penalty instead).",
@@ -25407,6 +26867,99 @@
                       "type": "word",
                       "value": 63
                     }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 31
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 20
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 94
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 2
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
+                  },
+                  {
+                    "__struct_id": 0,
+                    "ChanceAppear": {
+                      "type": "byte",
+                      "value": 100
+                    },
+                    "CostTable": {
+                      "type": "byte",
+                      "value": 32
+                    },
+                    "CostValue": {
+                      "type": "word",
+                      "value": 4
+                    },
+                    "Param1": {
+                      "type": "byte",
+                      "value": 255
+                    },
+                    "Param1Value": {
+                      "type": "byte",
+                      "value": 0
+                    },
+                    "PropertyName": {
+                      "type": "word",
+                      "value": 92
+                    },
+                    "Subtype": {
+                      "type": "word",
+                      "value": 63
+                    }
                   }
                 ]
               },
@@ -25420,7 +26973,7 @@
               },
               "StackSize": {
                 "type": "word",
-                "value": 2
+                "value": 1
               },
               "Stolen": {
                 "type": "byte",
@@ -25433,6 +26986,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "curesevpot001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 51
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 22
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 22
               },
               "XOrientation": {
                 "type": "float",
@@ -25597,6 +27162,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "undeadward001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 70
               },
               "XOrientation": {
                 "type": "float",
@@ -28796,6 +30365,10 @@
                 "type": "resref",
                 "value": "darkekey002"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 57
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -28928,6 +30501,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "darkekey003"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 59
               },
               "XOrientation": {
                 "type": "float",
@@ -29062,6 +30639,10 @@
                 "type": "resref",
                 "value": "darkekey004"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 56
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -29194,6 +30775,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "darkekey001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 58
               },
               "XOrientation": {
                 "type": "float",
@@ -29982,6 +31567,10 @@
                 "type": "resref",
                 "value": "x1_it_msmlmisc01"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 9
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -30080,6 +31669,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_msmlmisc19"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 35
               },
               "XOrientation": {
                 "type": "float",
@@ -30211,6 +31804,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "x1_wmgrenade001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 6
               },
               "XOrientation": {
                 "type": "float",
@@ -30597,6 +32194,10 @@
                 "type": "resref",
                 "value": "xparcbook009"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 3
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -30821,6 +32422,10 @@
                 "type": "resref",
                 "value": "nw_it_sparscr908"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -31044,6 +32649,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_sparscr809"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -32151,6 +33760,10 @@
                 "type": "resref",
                 "value": "x2_it_spdvscr801"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -32374,6 +33987,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_sparscr907"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -32898,6 +34515,82 @@
                 "type": "resref",
                 "value": "robedark002"
               },
+              "xArmorPart_Belt": {
+                "type": "word",
+                "value": 0
+              },
+              "xArmorPart_LBice": {
+                "type": "word",
+                "value": 15
+              },
+              "xArmorPart_LFArm": {
+                "type": "word",
+                "value": 3
+              },
+              "xArmorPart_LFoot": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_LHand": {
+                "type": "word",
+                "value": 8
+              },
+              "xArmorPart_LShin": {
+                "type": "word",
+                "value": 13
+              },
+              "xArmorPart_LShou": {
+                "type": "word",
+                "value": 6
+              },
+              "xArmorPart_LThig": {
+                "type": "word",
+                "value": 3
+              },
+              "xArmorPart_Neck": {
+                "type": "word",
+                "value": 1
+              },
+              "xArmorPart_Pelvi": {
+                "type": "word",
+                "value": 8
+              },
+              "xArmorPart_RBice": {
+                "type": "word",
+                "value": 15
+              },
+              "xArmorPart_RFArm": {
+                "type": "word",
+                "value": 3
+              },
+              "xArmorPart_RFoot": {
+                "type": "word",
+                "value": 4
+              },
+              "xArmorPart_RHand": {
+                "type": "word",
+                "value": 8
+              },
+              "xArmorPart_Robe": {
+                "type": "word",
+                "value": 33
+              },
+              "xArmorPart_RShin": {
+                "type": "word",
+                "value": 13
+              },
+              "xArmorPart_RShou": {
+                "type": "word",
+                "value": 6
+              },
+              "xArmorPart_RThig": {
+                "type": "word",
+                "value": 3
+              },
+              "xArmorPart_Torso": {
+                "type": "word",
+                "value": 50
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -32935,7 +34628,7 @@
               },
               "Cost": {
                 "type": "dword",
-                "value": 43709
+                "value": 45060
               },
               "Cursed": {
                 "type": "byte",
@@ -33224,6 +34917,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "icestaff001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 61
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 51
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 61
               },
               "XOrientation": {
                 "type": "float",
@@ -33588,6 +35293,10 @@
                 "type": "resref",
                 "value": "x1_wmgrenade007"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 5
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -33686,6 +35395,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_msmlmisc07"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 13
               },
               "XOrientation": {
                 "type": "float",
@@ -33815,6 +35528,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_medkit001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 1
               },
               "XOrientation": {
                 "type": "float",
@@ -33947,6 +35664,10 @@
                 "type": "resref",
                 "value": "x2_it_amt_spikes"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 87
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -34052,6 +35773,18 @@
                 "type": "resref",
                 "value": "x2_it_cfm_pbottl"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 28
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 73
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 71
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -34152,6 +35885,10 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "mask001"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 11
               },
               "XOrientation": {
                 "type": "float",
@@ -35620,6 +37357,10 @@
                 "type": "resref",
                 "value": "doveharp001"
               },
+              "xModelPart1": {
+                "type": "word",
+                "value": 4
+              },
               "XOrientation": {
                 "type": "float",
                 "value": 0.0
@@ -35758,6 +37499,18 @@
               "TemplateResRef": {
                 "type": "resref",
                 "value": "nw_it_mpotion011"
+              },
+              "xModelPart1": {
+                "type": "word",
+                "value": 31
+              },
+              "xModelPart2": {
+                "type": "word",
+                "value": 13
+              },
+              "xModelPart3": {
+                "type": "word",
+                "value": 33
               },
               "XOrientation": {
                 "type": "float",
